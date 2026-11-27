@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dicas da Cris — Curadoria de Achadinhos</title>
+  <meta name="description" content="Curadoria editorial de achadinhos da Shopee: casa, moda feminina e beleza, com transparência de afiliados e convite para o Grupo VIP no WhatsApp.">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilos.css">
+  <!--
+    Google Ads — ligar somente depois do deploy e da criação da tag.
+    1. No Google Ads, crie a tag AW-XXXXXXXXX e uma conversão de clique no botão "Ver oferta na Shopee".
+    2. Substitua AW-XXXXXXXXX (e o rótulo AW-XXXXXXXXX/YYYYYYYY) pelos IDs reais.
+    3. Descomente o bloco abaixo.
+    O clique já está preparado em app.js (função registrarCliqueShopee).
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-XXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-XXXXXXXXX');
+  </script>
+  -->
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-kicker">Dicas da Cris</span>
+        <span class="brand-name">Curadoria de Achadinhos</span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="index.html">Achadinhos</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="privacidade.html">Privacidade</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero wrap">
+      <h1>Achadinhos escolhidos com cuidado</h1>
+      <p>Uma vitrine curada de ofertas úteis de casa, moda feminina e beleza. Você compara aqui e, se quiser, abre a oferta na Shopee.</p>
+      <span class="atualizado" id="atualizado">Curadoria atualizada em 27/11/2026.</span>
+    </section>
+
+    <section class="wrap" aria-label="Grupo VIP no WhatsApp">
+      <div class="vip">
+        <div>
+          <h2>Grupo VIP de Achadinhos no WhatsApp</h2>
+          <p>Entre para receber a curadoria no celular. Assim, o mesmo clique que te trouxe até aqui também pode virar conversa contínua, sem pagar de novo pelo anúncio.</p>
+        </div>
+        <a class="btn-whats" id="link-vip" href="https://chat.whatsapp.com/C3e1MXDbZg7CptbeU1oMq3" target="_blank" rel="noopener">Entrar no grupo</a>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="filtros" id="filtros" role="toolbar" aria-label="Filtrar por categoria">
+        <button type="button" class="filtro" data-categoria="todos" aria-pressed="true">Todos</button>
+        <button type="button" class="filtro" data-categoria="casa-cozinha" aria-pressed="false">Casa &amp; Cozinha</button>
+        <button type="button" class="filtro" data-categoria="moda-feminina" aria-pressed="false">Moda Feminina</button>
+        <button type="button" class="filtro" data-categoria="beleza-organizacao" aria-pressed="false">Beleza &amp; Organização</button>
+      </div>
+
+      <section class="grade" id="grade">
+        <article class="card" data-categoria="casa-cozinha" data-id="58258562285">
+          <div class="card-foto"><img src="imagens/organizador-ovos.jpg" alt="Organizador de ovos para geladeira" width="800" height="800" loading="lazy"></div>
+          <div class="card-corpo">
+            <span class="cat-tag">Casa &amp; Cozinha</span>
+            <h3>Organizador de ovos para geladeira</h3>
+            <p class="resumo">Encaixa na prateleira e segura os ovos no lugar, sem aquele deslize no fundo da gaveta.</p>
+            <div class="preco"><span class="preco-atual">R$ 10,98</span></div>
+            <a class="btn-shopee" href="https://s.shopee.com.br/60T7GbOe3x" target="_blank" rel="sponsored nofollow noopener" data-cta="shopee" data-produto="58258562285">Ver oferta na Shopee</a>
+          </div>
+        </article>
+        <article class="card" data-categoria="casa-cozinha" data-id="23794353497">
+          <div class="card-foto"><img src="imagens/mixer-portatil.jpg" alt="Mixer elétrico portátil recarregável" width="800" height="800" loading="lazy"></div>
+          <div class="card-corpo">
+            <span class="cat-tag">Casa &amp; Cozinha</span>
+            <h3>Mixer elétrico portátil recarregável</h3>
+            <p class="resumo">Cabe na gaveta e resolve um café com leite ou uma clara sem ocupar a bancada.</p>
+            <div class="preco"><span class="preco-atual">R$ 16,99</span></div>
+            <a class="btn-shopee" href="https://s.shopee.com.br/5LDQTNRazB" target="_blank" rel="sponsored nofollow noopener" data-cta="shopee" data-produto="23794353497">Ver oferta na Shopee</a>
+          </div>
+        </article>
+        <article class="card" data-categoria="beleza-organizacao" data-id="elseve-glycolic-gloss-400ml">
+          <div class="card-foto"><img src="imagens/shampoo-elseve-glycolic.jpg" alt="Shampoo Elseve Glycolic Gloss 400 ml" width="800" height="800" loading="lazy"></div>
+          <div class="card-corpo">
+            <span class="cat-tag">Beleza &amp; Organização</span>
+            <h3>Shampoo Elseve Glycolic Gloss 400 ml</h3>
+            <p class="resumo">Da loja oficial da L'Oréal, com complexo de ácido glicólico para dar brilho gloss ao cabelo.</p>
+            <div class="preco"><span class="preco-atual">R$ 26,90</span><span class="preco-de">R$ 36,59</span></div>
+            <a class="btn-shopee" href="https://s.shopee.com.br/3g3z1Qk6Pu" target="_blank" rel="sponsored nofollow noopener" data-cta="shopee" data-produto="elseve-glycolic-gloss-400ml">Ver oferta na Shopee</a>
+          </div>
+        </article>
+        <article class="card" data-categoria="beleza-organizacao" data-id="58264684239">
+          <div class="card-foto"><img src="imagens/kit-hidrabene.jpg" alt="Kit Hidrabene clareador facial" width="800" height="800" loading="lazy"></div>
+          <div class="card-corpo">
+            <span class="cat-tag">Beleza &amp; Organização</span>
+            <h3>Kit Hidrabene clareador facial</h3>
+            <p class="resumo">Sabonete, protetor 70 FPS e sérum no mesmo kit, para montar a rotina sem caçar cada etapa.</p>
+            <div class="preco"><span class="preco-atual">R$ 79,90</span></div>
+            <a class="btn-shopee" href="https://s.shopee.com.br/3B8vu64wLY" target="_blank" rel="sponsored nofollow noopener" data-cta="shopee" data-produto="58264684239">Ver oferta na Shopee</a>
+          </div>
+        </article>
+        <article class="card" data-categoria="moda-feminina" data-id="58214472436">
+          <div class="card-foto"><img src="imagens/vestido-longo-lastex.jpg" alt="Vestido longo de verão com lastex" width="800" height="800" loading="lazy"></div>
+          <div class="card-corpo">
+            <span class="cat-tag">Moda Feminina</span>
+            <h3>Vestido longo de verão com lastex</h3>
+            <p class="resumo">Alças ajustáveis e lastex que acompanham o corpo, com cara de festa e preço de achadinho.</p>
+            <div class="preco"><span class="preco-atual">R$ 49,99</span></div>
+            <a class="btn-shopee" href="https://s.shopee.com.br/7fbYAY1Po8" target="_blank" rel="sponsored nofollow noopener" data-cta="shopee" data-produto="58214472436">Ver oferta na Shopee</a>
+          </div>
+        </article>
+        <article class="card" data-categoria="moda-feminina" data-id="23798891761">
+          <div class="card-foto"><img src="imagens/vestido-renda-forrado.jpg" alt="Vestido longo forrado com renda" width="800" height="800" loading="lazy"></div>
+          <div class="card-corpo">
+            <span class="cat-tag">Moda Feminina</span>
+            <h3>Vestido longo forrado com renda</h3>
+            <p class="resumo">Forro e renda no lugar certo: cai bem para um jantar ou uma festa sem transparência incômoda.</p>
+            <div class="preco"><span class="preco-atual">R$ 69,00</span></div>
+            <a class="btn-shopee" href="https://s.shopee.com.br/1qdlDq1HwL" target="_blank" rel="sponsored nofollow noopener" data-cta="shopee" data-produto="23798891761">Ver oferta na Shopee</a>
+          </div>
+        </article>
+        <article class="card" data-categoria="moda-feminina" data-id="22993817264">
+          <div class="card-foto"><img src="imagens/bolsa-bau-transversal.jpg" alt="Bolsa baú transversal com lenço" width="800" height="800" loading="lazy"></div>
+          <div class="card-corpo">
+            <span class="cat-tag">Moda Feminina</span>
+            <h3>Bolsa baú transversal com lenço</h3>
+            <p class="resumo">Média, estruturada e com alça tiracolo: serve para o dia a dia sem parecer bolsa de brinquedo.</p>
+            <div class="preco"><span class="preco-atual">R$ 39,88 a R$ 45,99</span></div>
+            <a class="btn-shopee" href="https://s.shopee.com.br/9Kjm88AIs7" target="_blank" rel="sponsored nofollow noopener" data-cta="shopee" data-produto="22993817264">Ver oferta na Shopee</a>
+          </div>
+        </article>
+        <article class="card" data-categoria="moda-feminina" data-id="48717239831">
+          <div class="card-foto"><img src="imagens/colar-letra-inicial.jpg" alt="Colar de letra inicial com zircônias" width="800" height="800" loading="lazy"></div>
+          <div class="card-corpo">
+            <span class="cat-tag">Moda Feminina</span>
+            <h3>Colar de letra inicial com zircônias</h3>
+            <p class="resumo">Semijoia com mix de banhos e zircônias: um detalhe delicado que fecha o look sem exagero.</p>
+            <div class="preco"><span class="preco-atual">R$ 69,93</span></div>
+            <a class="btn-shopee" href="https://s.shopee.com.br/5AuB66pJv4" target="_blank" rel="sponsored nofollow noopener" data-cta="shopee" data-produto="48717239831">Ver oferta na Shopee</a>
+          </div>
+        </article>
+      </section>
+      <p class="vazio" id="vazio">Nenhum achadinho nesta categoria no momento.</p>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="aviso-afiliado">Como afiliado Shopee, podemos receber comissão por compras qualificadas, sem custo extra para você.</p>
+      <div class="footer-links">
+        <a href="sobre.html">Sobre a curadoria</a>
+        <a href="privacidade.html">Política de Privacidade</a>
+        <a href="https://www.instagram.com/__dicasdacris/" target="_blank" rel="noopener">Instagram @__dicasdacris</a>
+      </div>
+      <p class="insta">Dicas da Cris — curadoria independente de ofertas. Não somos a Shopee e não fazemos a venda no site.</p>
+    </div>
+  </footer>
+  <script src="app.js" defer></script>
+</body>
+</html>
