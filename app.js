@@ -70,18 +70,13 @@
       localStorage.setItem(chave, JSON.stringify(dados));
     } catch (e) {}
 
-    /*
-     * Gancho de conversão do Google Ads.
-     * Quando a tag estiver ativa, troque AW-XXXXXXXXX e o rótulo da conversão,
-     * e descomente o bloco abaixo.
-     *
-     * if (typeof gtag === "function") {
-     *   gtag("event", "conversion", {
-     *     send_to: "AW-XXXXXXXXX/YYYYYYYY",
-     *     event_callback: function () {}
-     *   });
-     * }
-     */
+    if (typeof gtag === "function") {
+      gtag("event", "conversion", {
+        send_to: "AW-11485038760/1lk0CKmCmcEdEKiRv-Qq",
+        value: 0,
+        transport: "beacon"
+      });
+    }
   }
 
   document.addEventListener("click", function (ev) {
