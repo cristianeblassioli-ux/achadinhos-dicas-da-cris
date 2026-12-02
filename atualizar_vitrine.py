@@ -1556,6 +1556,36 @@ def _copiar_publicos(origem: Path, destino: Path) -> None:
     (destino / ".nojekyll").write_text("", encoding="utf-8")
 
 
+ARQUIVOS_SEARCH_CONSOLE = {
+    # 02/12: arquivo de verificação do prefixo de URL. Nunca remover. A nuvem (08:15) não tem seo/gsc.json, então o nome fica aqui.
+    "google89390765c9361e2d.html": "google-site-verification: google89390765c9361e2d.html",
+}
+
+
+def _preservar_arquivo_search_console(destino: Path) -> None:
+    """Mantém o arquivo HTML do Google Search Console na raiz do repo. Nunca apaga e regrava se souber o conteúdo."""
+    padrao = re.compile(r"^google[0-9a-f]{16}\.html$")
+    arquivos: dict[str, str] = dict(ARQUIVOS_SEARCH_CONSOLE)
+    gsc_path = PROJECT_ROOT / "seo" / "gsc.json"
+    if gsc_path.is_file():
+        try:
+            arquivos = (json.loads(gsc_path.read_text(encoding="utf-8")) or {}).get("arquivos") or {}
+        except Exception:
+            arquivos = {}
+    if destino.resolve() != PROJECT_ROOT.resolve():
+        for src in PROJECT_ROOT.glob("google*.html"):
+            if padrao.match(src.name) and src.is_file() and src.name not in arquivos:
+                try:
+                    arquivos[src.name] = src.read_text(encoding="utf-8").strip()
+                except Exception:
+                    pass
+    for nome, conteudo in arquivos.items():
+        if not padrao.match(nome) or not isinstance(conteudo, str) or not conteudo.strip():
+            continue
+        (destino / nome).write_text(conteudo.strip() + "\n", encoding="utf-8")
+    # o que já estava no destino (veio do git, caso da nuvem sem gsc.json) permanece; nada é removido
+
+
 def publicar_github() -> str:
     """Sincroniza os arquivos públicos (raiz da Cris + /lya/) e faz push se houver mudança real."""
     if CLONE_DIR.exists() and not (CLONE_DIR / ".git").exists():
@@ -1579,6 +1609,7 @@ def publicar_github() -> str:
     _copiar_publicos(PROJECT_ROOT, CLONE_DIR)
     if (LYA_DIR / "index.html").is_file() and (LYA_DIR / "produtos.json").is_file():
         _copiar_publicos(LYA_DIR, CLONE_DIR / "lya")
+    _preservar_arquivo_search_console(CLONE_DIR)
 
     git("add", "-A", cwd=CLONE_DIR)
     status = subprocess.run(
@@ -1729,6 +1760,13 @@ def atualizar_uma(marca: str, publicar: bool) -> tuple[int, bool]:
 
         PRODUTOS_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         INDEX_PATH.write_text(index_novo, encoding="utf-8")
+        try:
+            sys.path.insert(0, str(PROJECT_ROOT))
+            import seo_links as _S
+            rel = "lya/index.html" if marca == "lya" else "index.html"
+            INDEX_PATH.write_text(_S.aplicar_seo(INDEX_PATH.read_text(encoding="utf-8"), rel, raiz=PROJECT_ROOT), encoding="utf-8")
+        except Exception as exc:
+            log("SEO/FAQ da vitrine nao reaplicado (%s); o job das 08:30 cobre." % type(exc).__name__)
         gravar_historico(itens, [p["id"] for p in produtos])
         log(f"Arquivos locais da {marca} atualizados: produtos.json, index.html, histórico e imagens/.")
         return 0, True
