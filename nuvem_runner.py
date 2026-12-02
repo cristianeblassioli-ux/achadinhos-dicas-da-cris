@@ -39,6 +39,8 @@ def preparar():
     run("git", "clone", "-q", "--depth", "1", "--branch", "main", "https://github.com/%s.git" % REPO, str(VIT))
     shutil.rmtree(VIT / ".git")
     shutil.copy2(CODE / "atualizar_vitrine.py", VIT / "atualizar_vitrine.py")
+    if (CODE / "seo_links.py").is_file():
+        shutil.copy2(CODE / "seo_links.py", VIT / "seo_links.py")
     for nome in ("historico_pool.json", "historico_pool_lya.json"):
         src = CODE / "dados" / nome
         if src.is_file():
