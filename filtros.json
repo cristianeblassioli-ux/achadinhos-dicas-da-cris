@@ -394,5 +394,7 @@
   "cris": "CRIS",
   "lya": "CANTINHO"
  },
- "nota_marcas": "'lovito' foi tirado da lista de marcas nas vitrines: Lovito é a loja das roupas que o robô posta (itens da Lya/Cris)."
+ "nota_marcas": "'lovito' foi tirado da lista de marcas nas vitrines: Lovito é a loja das roupas que o robô posta (itens da Lya/Cris).",
+ "RE_PLUS": "\\bplus[\\s-]*size\\b|\\bplussize\\b|\\bplus\\b|\\btamanhos?\\s+grandes?\\b|\\bgordinhas?\\b|\\bextra\\s+grandes?\\b|\\bcurvy\\b|\\bmoda\\s+grande\\b|\\bgg\\s+plus\\b",
+ "nota_plus": "Trava plus size (Diego 24/11): Cris e Pérola são magrinhas; peça plus fica fora. Copiado de lovito/api/trava_plus.py (RX_MARKETING)."
 }

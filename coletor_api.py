@@ -112,6 +112,8 @@ class Filtros:
         if mc:
             return "marca_copia:" + mc
         if cat == "moda":
+            if re.search(self.c["RE_PLUS"], nm):
+                return "plus_size"
             if any(p in nm for p in self.c["PROIBIDOS"]):
                 return "proibido"
             if any(p in nm for p in self.c["NAO_CHIQUE"]):
