@@ -71,6 +71,24 @@ def main():
         e["GIT_SSH_COMMAND"] = SSH_CMD
         return e
     A.git_env = git_env_nuvem
+    _git_orig = A.git
+
+    def git_com_retry(*args, cwd):
+        """push rejeitado (outro worker, ex.: Comparador, publicou em main no mesmo instante): fetch + rebase e tenta de novo."""
+        if not args or args[0] != "push":
+            return _git_orig(*args, cwd=cwd)
+        import time as _t
+        for tent in range(5):
+            try:
+                return _git_orig(*args, cwd=cwd)
+            except subprocess.CalledProcessError as e:
+                if tent == 4 or "rejected" not in ((e.stderr or "") + (e.stdout or "")):
+                    raise
+                log("push rejeitado (main mudou); fetch+rebase e nova tentativa %d" % (tent + 2))
+                _t.sleep(2 + tent * 3)
+                _git_orig("fetch", "origin", "main", cwd=cwd)
+                _git_orig("rebase", "origin/main", cwd=cwd)
+    A.git = git_com_retry
     A.repo_remote = lambda: "git@github.com:%s.git" % REPO
     A.ids_cris_do_pacote_recente = lambda: set()  # o PC (pacote do dia) não existe aqui; a exclusão usa o produtos.json da Cris
 
