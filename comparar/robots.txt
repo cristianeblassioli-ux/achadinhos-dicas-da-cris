@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cristianeblassioli-ux.github.io/achadinhos-dicas-da-cris/comparar/sitemap.xml

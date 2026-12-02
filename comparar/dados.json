@@ -1,8 +1,10 @@
 {
- "atualizado_em": "2026-12-02T18:06:35-03:00",
- "indexavel": false,
- "total_itens": 20,
- "pares_shopee_ml": 12,
+ "atualizado_em": "2026-12-02T18:37:34-03:00",
+ "indexavel": true,
+ "total_itens": 32,
+ "pares_shopee_ml": 13,
+ "so_shopee": 8,
+ "so_ml": 11,
  "paginas": [
   "moda-feminina.html",
   "casa-e-cozinha.html",
@@ -11,7 +13,7 @@
  ],
  "itens": [
   {
-   "id": "33edb7b48f",
+   "id": "d94fdda036",
    "categoria": "moda",
    "titulo": "Calça Jeans Wide Leg Feminina Pantalona Larga Cintura Alta",
    "nivel": "equivalente",
@@ -21,7 +23,7 @@
    "shopee_link": "https://s.shopee.com.br/qlX8vn7R8"
   },
   {
-   "id": "9e8d0bffa6",
+   "id": "8225ce9759",
    "categoria": "moda",
    "titulo": "Calça Jeans Flare Feminina Cintura Alta Com Elastano",
    "nivel": "equivalente",
@@ -31,7 +33,7 @@
    "shopee_link": "https://s.shopee.com.br/1W1DwLFKqu"
   },
   {
-   "id": "dffa52f883",
+   "id": "8bd46fe3b4",
    "categoria": "moda",
    "titulo": "Calça Alfaiataria Feminina Wide Leg Social Cintura Alta",
    "nivel": "equivalente",
@@ -41,7 +43,7 @@
    "shopee_link": "https://s.shopee.com.br/4LLPJNQWSk"
   },
   {
-   "id": "f85dd3d4ea",
+   "id": "f6857a5865",
    "categoria": "moda",
    "titulo": "Calça Cargo Feminina Wide Leg Cintura Alta Jeans Stillger",
    "nivel": "equivalente",
@@ -51,7 +53,17 @@
    "shopee_link": "https://s.shopee.com.br/1BONXYGiTV"
   },
   {
-   "id": "665755546d",
+   "id": "38fe17c362",
+   "categoria": "moda",
+   "titulo": "Bolsa Feminina Baguete Média De Ombro Estilosa Casual",
+   "nivel": "equivalente",
+   "ml_preco": 39.9,
+   "ml_link": "https://meli.la/2SMhmKn",
+   "shopee_preco": 32.0,
+   "shopee_link": "https://s.shopee.com.br/1gKIvdLNyQ"
+  },
+  {
+   "id": "08de14c3ca",
    "categoria": "moda",
    "titulo": "Short Jeans Feminino Cintura Alta Cargo Com Lycra Hot Pants",
    "nivel": "equivalente",
@@ -61,7 +73,7 @@
    "shopee_link": "https://s.shopee.com.br/3LSs7YGnMh"
   },
   {
-   "id": "9009e1a5c2",
+   "id": "80170ada4a",
    "categoria": "moda",
    "titulo": "Conjunto Feminino Linho Calça Pantalona E Blusa Regata",
    "nivel": "equivalente",
@@ -71,7 +83,7 @@
    "shopee_link": "https://s.shopee.com.br/4fyFhzkuPi"
   },
   {
-   "id": "903a3970c9",
+   "id": "55a6b5bb11",
    "categoria": "moda",
    "titulo": "Bolsa Feminina Baguete De Ombro Com Detalhes Em Dourado",
    "nivel": "equivalente",
@@ -81,57 +93,47 @@
    "shopee_link": "https://s.shopee.com.br/W8gkUFDNS"
   },
   {
-   "id": "64f39f21d9",
+   "id": "0b909a48f8",
    "categoria": "moda",
-   "titulo": "Calça Jeans Feminina Wide Leg Cintura Alta Cargo Pantalona",
-   "nivel": "so_ml",
-   "ml_preco": 61.0,
-   "ml_link": "https://meli.la/2Fn1SQa",
-   "shopee_preco": null,
-   "shopee_link": null
+   "titulo": "Bolsa baú transversal com lenço",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 39.88,
+   "shopee_link": "https://s.shopee.com.br/9Kjm88AIs7"
   },
   {
-   "id": "647057fb5a",
+   "id": "d37cf3003f",
    "categoria": "moda",
-   "titulo": "Bolsa Feminina Baguete Média De Ombro Estilosa Casual",
-   "nivel": "so_ml",
-   "ml_preco": 39.9,
-   "ml_link": "https://meli.la/2SMhmKn",
-   "shopee_preco": null,
-   "shopee_link": null
+   "titulo": "Conjunto scrub jaleco uniforme casual sofisticado blusa",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 76.45,
+   "shopee_link": "https://s.shopee.com.br/50az8DBlBW"
   },
   {
-   "id": "5fcb55125b",
+   "id": "a07578ac2a",
    "categoria": "moda",
-   "titulo": "Calça Jeans Pantalona Wide Leg Feminina Cintura Alta Larga",
-   "nivel": "so_ml",
-   "ml_preco": 69.9,
-   "ml_link": "https://meli.la/1Myf5C9",
-   "shopee_preco": null,
-   "shopee_link": null
+   "titulo": "Vestido longo de verão com lastex",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 49.99,
+   "shopee_link": "https://s.shopee.com.br/7fbYAY1Po8"
   },
   {
-   "id": "93835efd5c",
+   "id": "79f7fdd7fa",
    "categoria": "moda",
-   "titulo": "Vestido Longo Tule Brilho Com Manga E Fenda Casamento",
-   "nivel": "so_ml",
-   "ml_preco": 125.0,
-   "ml_link": "https://meli.la/2H1Fb5q",
-   "shopee_preco": null,
-   "shopee_link": null
+   "titulo": "Colar de letra inicial com zircônias",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 69.93,
+   "shopee_link": "https://s.shopee.com.br/5AuB66pJv4"
   },
   {
-   "id": "87bcf43a27",
-   "categoria": "moda",
-   "titulo": "Calça Mom Jeans Feminina Cintura Alta Marmorizada",
-   "nivel": "so_ml",
-   "ml_preco": 59.9,
-   "ml_link": "https://meli.la/1UM9EnY",
-   "shopee_preco": null,
-   "shopee_link": null
-  },
-  {
-   "id": "4a7a9062d4",
+   "id": "3ead16e4f5",
    "categoria": "casa",
    "titulo": "Cesto Organizador De Roupa Bambu Dobrável Retangular Com Tampa Forro e Alças",
    "nivel": "equivalente",
@@ -141,7 +143,7 @@
    "shopee_link": "https://s.shopee.com.br/6VPtuYwmHB"
   },
   {
-   "id": "2170eb5ff0",
+   "id": "144fee0c0b",
    "categoria": "casa",
    "titulo": "Jogo Toalhas Banho Grossas Macias Algodão 4pç Absorventes",
    "nivel": "equivalente",
@@ -151,7 +153,7 @@
    "shopee_link": "https://s.shopee.com.br/LpGY49oDJ"
   },
   {
-   "id": "61b27e9e1c",
+   "id": "cb317436c5",
    "categoria": "casa",
    "titulo": "Sapateira Organizador Sapatos Empilhável Vertical 6 Andares",
    "nivel": "equivalente",
@@ -161,7 +163,57 @@
    "shopee_link": "https://s.shopee.com.br/7fbrHYqDbF"
   },
   {
-   "id": "cc7380641a",
+   "id": "46d62a674f",
+   "categoria": "casa",
+   "titulo": "Mixer elétrico portátil recarregável",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 16.99,
+   "shopee_link": "https://s.shopee.com.br/5LDQTNRazB"
+  },
+  {
+   "id": "0c65effed9",
+   "categoria": "casa",
+   "titulo": "Organizador de ovos para geladeira",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 10.98,
+   "shopee_link": "https://s.shopee.com.br/60T7GbOe3x"
+  },
+  {
+   "id": "9486083c1f",
+   "categoria": "casa",
+   "titulo": "Lixeira Quadrada Preta 16L Inteligente Automática com Sensor para Banheiro e",
+   "nivel": "so_ml",
+   "ml_preco": 66.98,
+   "ml_link": "https://meli.la/13bPRNk",
+   "shopee_preco": null,
+   "shopee_link": null
+  },
+  {
+   "id": "98ee4d6f03",
+   "categoria": "casa",
+   "titulo": "Cortina 3,00x2,50 Metros Blackout Blecaute Cinza Corta Luz Em Tecido Grosso",
+   "nivel": "so_ml",
+   "ml_preco": 75.9,
+   "ml_link": "https://meli.la/32YHFWj",
+   "shopee_preco": null,
+   "shopee_link": null
+  },
+  {
+   "id": "955209c955",
+   "categoria": "casa",
+   "titulo": "Aparelho De Jantar 30 Peças - Pratos, Copos E Talheres Transparente",
+   "nivel": "so_ml",
+   "ml_preco": 76.9,
+   "ml_link": "https://meli.la/2JaaUVs",
+   "shopee_preco": null,
+   "shopee_link": null
+  },
+  {
+   "id": "8b56c3c8ee",
    "categoria": "natal",
    "titulo": "Cascata Natal Com 8 Funções 400 Leds 10 Metros 110v Branco Quente Extensível",
    "nivel": "equivalente",
@@ -181,7 +233,47 @@
    "shopee_link": null
   },
   {
-   "id": "b17ba108cb",
+   "id": "9af37a563c",
+   "categoria": "natal",
+   "titulo": "Pisca Pisca Cascata Led 5 Metros Estrela Lua Decoração Natal Branco Quente",
+   "nivel": "so_ml",
+   "ml_preco": 68.59,
+   "ml_link": "https://meli.la/2YNmPEG",
+   "shopee_preco": null,
+   "shopee_link": null
+  },
+  {
+   "id": "b82fb1d8b4",
+   "categoria": "natal",
+   "titulo": "Cascata Natal Luz Fixa 400 Leds 10 Metros Branco Quente Extensível Macho",
+   "nivel": "so_ml",
+   "ml_preco": 62.9,
+   "ml_link": "https://meli.la/1T7hXki",
+   "shopee_preco": null,
+   "shopee_link": null
+  },
+  {
+   "id": "8216f7eb54",
+   "categoria": "natal",
+   "titulo": "Cascata Natal Luz Fixa 400 Leds 10 Metros 110v Branco Frio Extensível Macho",
+   "nivel": "so_ml",
+   "ml_preco": 64.9,
+   "ml_link": "https://meli.la/1tNLNXi",
+   "shopee_preco": null,
+   "shopee_link": null
+  },
+  {
+   "id": "2e120b115e",
+   "categoria": "natal",
+   "titulo": "Árvore de Natal Pinheiro 210 cm Com 1200 Galhos Realistas e 9 Bolas Vermelhas",
+   "nivel": "so_ml",
+   "ml_preco": 217.0,
+   "ml_link": "https://meli.la/2b9BC7P",
+   "shopee_preco": null,
+   "shopee_link": null
+  },
+  {
+   "id": "3760fdff9d",
    "categoria": "beleza",
    "titulo": "Kit Facial Kokeshi Completo 3 Passos Olhos de Gueixa, Pele de Porcelana e",
    "nivel": "mesmo",
@@ -189,6 +281,26 @@
    "ml_link": "https://meli.la/1KNvZvr",
    "shopee_preco": 53.47,
    "shopee_link": "https://s.shopee.com.br/4fyFi126U6"
+  },
+  {
+   "id": "fa92b8b7a7",
+   "categoria": "beleza",
+   "titulo": "Kit Hidrabene clareador facial",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 79.9,
+   "shopee_link": "https://s.shopee.com.br/3B8vu64wLY"
+  },
+  {
+   "id": "0f7bed0deb",
+   "categoria": "beleza",
+   "titulo": "Shampoo Elseve Glycolic Gloss 400 ml",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 26.9,
+   "shopee_link": "https://s.shopee.com.br/3g3z1Qk6Pu"
   },
   {
    "id": "bc0d04b6b9",
@@ -207,6 +319,16 @@
    "nivel": "so_ml",
    "ml_preco": 99.9,
    "ml_link": "https://meli.la/1ghU2a6",
+   "shopee_preco": null,
+   "shopee_link": null
+  },
+  {
+   "id": "36f7ca5bbf",
+   "categoria": "beleza",
+   "titulo": "Kit4 Body Splash Feminino Àrabe 200ml Alta Fixação",
+   "nivel": "so_ml",
+   "ml_preco": 64.99,
+   "ml_link": "https://meli.la/2Yvpc46",
    "shopee_preco": null,
    "shopee_link": null
   }
