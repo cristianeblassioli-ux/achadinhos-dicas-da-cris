@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-02T17:48:24-03:00",
+  "atualizado_em": "2026-12-02T18:51:30-03:00",
   "grupo_vip_whatsapp": "https://chat.whatsapp.com/C3e1MXDbZg7CptbeU1oMq3",
   "categorias": [
     {
@@ -39,34 +39,6 @@
       "link_produto": "",
       "exemplo": false,
       "fonte": "pacote_2026-12-03/perola"
-    },
-    {
-      "id": "22693731226",
-      "titulo": "Vestido Longo Com Cordao E Bojo Casual PRIMAVERA/VERÃO",
-      "categoria": "moda-feminina",
-      "resumo": "Vestido para o dia a dia ou uma ocasião, no caimento que aparece na foto oficial da loja.",
-      "preco": 88.0,
-      "preco_de": null,
-      "faixa_preco": "R$ 88,00",
-      "imagem": "imagens/vestido-longo-com-cordao-e-bojo-casual-primavera-22693731226.jpg",
-      "link_afiliado": "https://s.shopee.com.br/40iYV8RIyV",
-      "link_produto": "",
-      "exemplo": false,
-      "fonte": "pacote_2026-12-03/perola"
-    },
-    {
-      "id": "52809123526",
-      "titulo": "Calça Feminina Lovito Reta Alfaiataria PTNS69BX221",
-      "categoria": "moda-feminina",
-      "resumo": "Calça de moda feminina, no modelo e no caimento que aparecem na foto oficial da loja.",
-      "preco": 55.9,
-      "preco_de": null,
-      "faixa_preco": "R$ 55,90",
-      "imagem": "imagens/calca-feminina-lovito-reta-alfaiataria-ptns69bx2-52809123526.jpg",
-      "link_afiliado": "https://s.shopee.com.br/30pXLKA1Z5",
-      "link_produto": "",
-      "exemplo": false,
-      "fonte": "pacote_2026-11-16.bak_regra_antiga/perola"
     },
     {
       "id": "47202980302",
@@ -123,6 +95,62 @@
       "link_produto": "",
       "exemplo": false,
       "fonte": "pacote_2026-11-16.bak_regra_antiga/perola"
+    },
+    {
+      "id": "44755282100",
+      "titulo": "Bolsa Clutch Feminina Dourada Festa Casamento Elegante",
+      "categoria": "moda-feminina",
+      "resumo": "Acompanha o dia a dia com alça prática e o tamanho que você vê na foto da loja.",
+      "preco": 44.9,
+      "preco_de": null,
+      "faixa_preco": "R$ 44,90",
+      "imagem": "imagens/bolsa-clutch-feminina-dourada-festa-casamento-el-44755282100.jpg",
+      "link_afiliado": "https://s.shopee.com.br/1W1DSrevbK",
+      "link_produto": "https://shopee.com.br/product/386692262/44755282100",
+      "exemplo": false,
+      "fonte": "api-shopee:Lya/cantinho"
+    },
+    {
+      "id": "58216281875",
+      "titulo": "Bolsa Feminina Transversal e de Mão com Alça Ajustável",
+      "categoria": "moda-feminina",
+      "resumo": "Acompanha o dia a dia com alça prática e o tamanho que você vê na foto da loja.",
+      "preco": 30.98,
+      "preco_de": null,
+      "faixa_preco": "R$ 30,98 a R$ 44,99",
+      "imagem": "imagens/bolsa-feminina-transversal-e-de-mao-com-alca-aju-58216281875.jpg",
+      "link_afiliado": "https://s.shopee.com.br/7pvGDEWDxI",
+      "link_produto": "https://shopee.com.br/product/1859382891/58216281875",
+      "exemplo": false,
+      "fonte": "api-shopee:Lya/cantinho"
+    },
+    {
+      "id": "21966376963",
+      "titulo": "Os Novos Óculos anti-Azuis TR90 São De Alta Qualidade .",
+      "categoria": "moda-feminina",
+      "resumo": "Óculos de moda feminina, no modelo e no caimento que aparecem na foto oficial da loja.",
+      "preco": 25.99,
+      "preco_de": null,
+      "faixa_preco": "R$ 25,99",
+      "imagem": "imagens/os-novos-oculos-anti-azuis-tr90-sao-de-alta-qual-21966376963.jpg",
+      "link_afiliado": "https://s.shopee.com.br/4fyFiNFYh2",
+      "link_produto": "https://shopee.com.br/product/871722763/21966376963",
+      "exemplo": false,
+      "fonte": "api-shopee:Lya/cantinho"
+    },
+    {
+      "id": "22494936865",
+      "titulo": "Conjunto feminino colar duplo corrente cobra pingente gota",
+      "categoria": "moda-feminina",
+      "resumo": "Um detalhe delicado para fechar o look, no acabamento que aparece na foto da loja.",
+      "preco": 27.99,
+      "preco_de": null,
+      "faixa_preco": "R$ 27,99",
+      "imagem": "imagens/conjunto-feminino-colar-duplo-corrente-cobra-pin-22494936865.jpg",
+      "link_afiliado": "https://s.shopee.com.br/6L6RV5s4Rk",
+      "link_produto": "https://shopee.com.br/product/1580031867/22494936865",
+      "exemplo": false,
+      "fonte": "api-shopee:Lya/cantinho"
     }
   ],
   "marca": "lya"
