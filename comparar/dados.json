@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-02T19:00:28-03:00",
+ "atualizado_em": "2026-12-02T19:16:05-03:00",
  "indexavel": true,
  "total_itens": 32,
  "pares_shopee_ml": 13,
@@ -93,26 +93,6 @@
    "shopee_link": "https://s.shopee.com.br/W8gkUFDNS"
   },
   {
-   "id": "0b909a48f8",
-   "categoria": "moda",
-   "titulo": "Bolsa baú transversal com lenço",
-   "nivel": "so_shopee",
-   "ml_preco": null,
-   "ml_link": null,
-   "shopee_preco": 39.88,
-   "shopee_link": "https://s.shopee.com.br/9Kjm88AIs7"
-  },
-  {
-   "id": "a07578ac2a",
-   "categoria": "moda",
-   "titulo": "Vestido longo de verão com lastex",
-   "nivel": "so_shopee",
-   "ml_preco": null,
-   "ml_link": null,
-   "shopee_preco": 49.99,
-   "shopee_link": "https://s.shopee.com.br/7fbYAY1Po8"
-  },
-  {
    "id": "d37cf3003f",
    "categoria": "moda",
    "titulo": "Conjunto scrub jaleco uniforme casual sofisticado blusa",
@@ -131,6 +111,26 @@
    "ml_link": null,
    "shopee_preco": 69.93,
    "shopee_link": "https://s.shopee.com.br/5AuB66pJv4"
+  },
+  {
+   "id": "0b909a48f8",
+   "categoria": "moda",
+   "titulo": "Bolsa baú transversal com lenço",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 39.88,
+   "shopee_link": "https://s.shopee.com.br/9Kjm88AIs7"
+  },
+  {
+   "id": "a07578ac2a",
+   "categoria": "moda",
+   "titulo": "Vestido longo de verão com lastex",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 49.99,
+   "shopee_link": "https://s.shopee.com.br/7fbYAY1Po8"
   },
   {
    "id": "3ead16e4f5",
@@ -163,12 +163,32 @@
    "shopee_link": "https://s.shopee.com.br/7fbrHYqDbF"
   },
   {
+   "id": "955209c955",
+   "categoria": "casa",
+   "titulo": "Aparelho De Jantar 30 Peças - Pratos, Copos E Talheres Transparente",
+   "nivel": "so_ml",
+   "ml_preco": 76.9,
+   "ml_link": "https://meli.la/2JaaUVs",
+   "shopee_preco": null,
+   "shopee_link": null
+  },
+  {
    "id": "9486083c1f",
    "categoria": "casa",
    "titulo": "Lixeira Quadrada Preta 16L Inteligente Automática com Sensor para Banheiro e",
    "nivel": "so_ml",
    "ml_preco": 66.98,
    "ml_link": "https://meli.la/13bPRNk",
+   "shopee_preco": null,
+   "shopee_link": null
+  },
+  {
+   "id": "98ee4d6f03",
+   "categoria": "casa",
+   "titulo": "Cortina 3,00x2,50 Metros Blackout Blecaute Cinza Corta Luz Em Tecido Grosso",
+   "nivel": "so_ml",
+   "ml_preco": 75.9,
+   "ml_link": "https://meli.la/32YHFWj",
    "shopee_preco": null,
    "shopee_link": null
   },
@@ -183,16 +203,6 @@
    "shopee_link": "https://s.shopee.com.br/60T7GbOe3x"
   },
   {
-   "id": "98ee4d6f03",
-   "categoria": "casa",
-   "titulo": "Cortina 3,00x2,50 Metros Blackout Blecaute Cinza Corta Luz Em Tecido Grosso",
-   "nivel": "so_ml",
-   "ml_preco": 75.9,
-   "ml_link": "https://meli.la/32YHFWj",
-   "shopee_preco": null,
-   "shopee_link": null
-  },
-  {
    "id": "46d62a674f",
    "categoria": "casa",
    "titulo": "Mixer elétrico portátil recarregável",
@@ -203,16 +213,6 @@
    "shopee_link": "https://s.shopee.com.br/5LDQTNRazB"
   },
   {
-   "id": "955209c955",
-   "categoria": "casa",
-   "titulo": "Aparelho De Jantar 30 Peças - Pratos, Copos E Talheres Transparente",
-   "nivel": "so_ml",
-   "ml_preco": 76.9,
-   "ml_link": "https://meli.la/2JaaUVs",
-   "shopee_preco": null,
-   "shopee_link": null
-  },
-  {
    "id": "8b56c3c8ee",
    "categoria": "natal",
    "titulo": "Cascata Natal Com 8 Funções 400 Leds 10 Metros 110v Branco Quente Extensível",
@@ -221,6 +221,26 @@
    "ml_link": "https://meli.la/1hJr9LB",
    "shopee_preco": 74.9,
    "shopee_link": "https://s.shopee.com.br/1CQ9SxTVO"
+  },
+  {
+   "id": "1501d772da",
+   "categoria": "natal",
+   "titulo": "Cordão Strobo de Natal LuvinCo com 300 LEDs Branco Quente e Flash – 30m para",
+   "nivel": "so_ml",
+   "ml_preco": 599.9,
+   "ml_link": "https://meli.la/1W4MJKE",
+   "shopee_preco": null,
+   "shopee_link": null
+  },
+  {
+   "id": "2e120b115e",
+   "categoria": "natal",
+   "titulo": "Árvore de Natal Pinheiro 210 cm Com 1200 Galhos Realistas e 9 Bolas Vermelhas",
+   "nivel": "so_ml",
+   "ml_preco": 217.0,
+   "ml_link": "https://meli.la/2b9BC7P",
+   "shopee_preco": null,
+   "shopee_link": null
   },
   {
    "id": "b82fb1d8b4",
@@ -253,26 +273,6 @@
    "shopee_link": null
   },
   {
-   "id": "2e120b115e",
-   "categoria": "natal",
-   "titulo": "Árvore de Natal Pinheiro 210 cm Com 1200 Galhos Realistas e 9 Bolas Vermelhas",
-   "nivel": "so_ml",
-   "ml_preco": 217.0,
-   "ml_link": "https://meli.la/2b9BC7P",
-   "shopee_preco": null,
-   "shopee_link": null
-  },
-  {
-   "id": "1501d772da",
-   "categoria": "natal",
-   "titulo": "Cordão Strobo de Natal LuvinCo com 300 LEDs Branco Quente e Flash – 30m para",
-   "nivel": "so_ml",
-   "ml_preco": 599.9,
-   "ml_link": "https://meli.la/1W4MJKE",
-   "shopee_preco": null,
-   "shopee_link": null
-  },
-  {
    "id": "3760fdff9d",
    "categoria": "beleza",
    "titulo": "Kit Facial Kokeshi Completo 3 Passos Olhos de Gueixa, Pele de Porcelana e",
@@ -293,16 +293,6 @@
    "shopee_link": null
   },
   {
-   "id": "36f7ca5bbf",
-   "categoria": "beleza",
-   "titulo": "Kit4 Body Splash Feminino Àrabe 200ml Alta Fixação",
-   "nivel": "so_ml",
-   "ml_preco": 64.99,
-   "ml_link": "https://meli.la/2Yvpc46",
-   "shopee_preco": null,
-   "shopee_link": null
-  },
-  {
    "id": "0f7bed0deb",
    "categoria": "beleza",
    "titulo": "Shampoo Elseve Glycolic Gloss 400 ml",
@@ -311,6 +301,16 @@
    "ml_link": null,
    "shopee_preco": 26.9,
    "shopee_link": "https://s.shopee.com.br/3g3z1Qk6Pu"
+  },
+  {
+   "id": "fa92b8b7a7",
+   "categoria": "beleza",
+   "titulo": "Kit Hidrabene clareador facial",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 79.9,
+   "shopee_link": "https://s.shopee.com.br/3B8vu64wLY"
   },
   {
    "id": "7fc8ca9777",
@@ -323,14 +323,14 @@
    "shopee_link": null
   },
   {
-   "id": "fa92b8b7a7",
+   "id": "36f7ca5bbf",
    "categoria": "beleza",
-   "titulo": "Kit Hidrabene clareador facial",
-   "nivel": "so_shopee",
-   "ml_preco": null,
-   "ml_link": null,
-   "shopee_preco": 79.9,
-   "shopee_link": "https://s.shopee.com.br/3B8vu64wLY"
+   "titulo": "Kit4 Body Splash Feminino Àrabe 200ml Alta Fixação",
+   "nivel": "so_ml",
+   "ml_preco": 64.99,
+   "ml_link": "https://meli.la/2Yvpc46",
+   "shopee_preco": null,
+   "shopee_link": null
   }
  ]
 }
