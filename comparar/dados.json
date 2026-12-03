@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-02T21:48:05-03:00",
+ "atualizado_em": "2026-12-03T08:31:44-03:00",
  "indexavel": true,
  "versao_site": "guias_v2",
  "total_itens": 32,
@@ -12,6 +12,7 @@
   "natal-e-reveillon.html",
   "beleza.html",
   "melhores-calcas-femininas.html",
+  "melhores-bolsas-femininas.html",
   "autora/",
   "como-avaliamos.html",
   "correcoes.html"
@@ -28,7 +29,7 @@
    "slug": "melhores-calcas-femininas",
    "titulo": "As 10 melhores calças femininas de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-02T21:43:36-03:00",
-   "atualizado_em": "2026-12-02T21:47:52-03:00",
+   "atualizado_em": "2026-12-03T08:31:15-03:00",
    "itens": [
     {
      "id": "d94fdda036",
@@ -61,6 +62,14 @@
      "shopee_link": "https://s.shopee.com.br/1BONXYGiTV",
      "ml_preco": 65.77,
      "shopee_preco": 54.9
+    },
+    {
+     "id": "36b743efbe",
+     "titulo": "Macacão Longo Gringo de Calça Virginia Balada Fitness",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/6An2DWWJf4",
+     "ml_preco": null,
+     "shopee_preco": 44.99
     },
     {
      "id": "5922c71e1f",
@@ -101,14 +110,95 @@
      "shopee_link": "https://s.shopee.com.br/6AmVpc8xrN",
      "ml_preco": null,
      "shopee_preco": 55.9
+    }
+   ]
+  },
+  {
+   "arq": "melhores-bolsas-femininas.html",
+   "slug": "melhores-bolsas-femininas",
+   "titulo": "As 10 melhores bolsas femininas de 2026: Shopee ou Mercado Livre?",
+   "criado_em": "2026-12-03T08:31:16-03:00",
+   "atualizado_em": "2026-12-03T08:31:16-03:00",
+   "itens": [
+    {
+     "id": "55a6b5bb11",
+     "titulo": "Bolsa Feminina Baguete De Ombro Com Detalhes Em Dourado",
+     "ml_link": "https://meli.la/1ax4btB",
+     "shopee_link": "https://s.shopee.com.br/W8gkUFDNS",
+     "ml_preco": 32.21,
+     "shopee_preco": 34.0
     },
     {
-     "id": "f25da5d3bd",
-     "titulo": "Lovito Vita Calça Flare Esportiva Lisa",
+     "id": "eecd633549",
+     "titulo": "Bolsa Feminina Baguete Média De Ombro Estilosa Casual",
+     "ml_link": "https://meli.la/2SMhmKn",
+     "shopee_link": "https://s.shopee.com.br/5fqf8zPxOu",
+     "ml_preco": 39.9,
+     "shopee_preco": 39.15
+    },
+    {
+     "id": "eaa7c7de20",
+     "titulo": "Bolsa Feminina Crossbody Transversal Pequena Necessaire Tecido",
      "ml_link": null,
-     "shopee_link": "https://s.shopee.com.br/4fxi2rEfuC",
+     "shopee_link": "https://s.shopee.com.br/gRzDYnlqy",
      "ml_preco": null,
-     "shopee_preco": 55.9
+     "shopee_preco": 25.36
+    },
+    {
+     "id": "efbf061630",
+     "titulo": "Bolsa Feminina Crossbody Transversal Pequena Necessaire Tecido",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/5fqfAkUjiY",
+     "ml_preco": null,
+     "shopee_preco": 25.99
+    },
+    {
+     "id": "f23f010913",
+     "titulo": "Bolsa Feminina Transversal e de Mão com Alça Ajustável",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/8AXmfZAJQw",
+     "ml_preco": null,
+     "shopee_preco": 26.4
+    },
+    {
+     "id": "e03e9c2025",
+     "titulo": "Necessaire Bolsa de Mão Feminina Clutch Dourada – Festa, Jovem",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/3g5O6hM0M5",
+     "ml_preco": null,
+     "shopee_preco": 26.9
+    },
+    {
+     "id": "a6c9bcd44b",
+     "titulo": "Mini Bolsa festa metálica clutch sofistica z1108",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/1qdtvheYTi",
+     "ml_preco": null,
+     "shopee_preco": 27.0
+    },
+    {
+     "id": "3aea60c366",
+     "titulo": "Bolsa De Ombro De Nylon Repelente De Água De Creme Bolsa De Mão",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/7fbjYEWIi4",
+     "ml_preco": null,
+     "shopee_preco": 27.99
+    },
+    {
+     "id": "238b7e4ae2",
+     "titulo": "Bolsa Clutch Feminina de Festa com Glitter Elegante bolsa",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/3B9K9q5YUl",
+     "ml_preco": null,
+     "shopee_preco": 27.99
+    },
+    {
+     "id": "0cf2ffaa8e",
+     "titulo": "Bolsa Feminina Transversal e de Mão com Alça Ajustável",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/1gKIvcZ3d3",
+     "ml_preco": null,
+     "shopee_preco": 28.0
     }
    ]
   }
@@ -119,6 +209,7 @@
   "img/capa-beleza.jpg",
   "img/capa-casa-e-cozinha.jpg",
   "img/capa-comparador.jpg",
+  "img/capa-melhores-bolsas-femininas.jpg",
   "img/capa-melhores-calcas-femininas.jpg",
   "img/capa-moda-feminina.jpg",
   "img/capa-natal-e-reveillon.jpg"
@@ -153,16 +244,6 @@
    "ml_link": "https://meli.la/1kZQq5q",
    "shopee_preco": 34.9,
    "shopee_link": "https://s.shopee.com.br/4LLPJNQWSk"
-  },
-  {
-   "id": "38fe17c362",
-   "categoria": "moda",
-   "titulo": "Bolsa Feminina Baguete Média De Ombro Estilosa Casual",
-   "nivel": "equivalente",
-   "ml_preco": 39.9,
-   "ml_link": "https://meli.la/2SMhmKn",
-   "shopee_preco": 32.0,
-   "shopee_link": "https://s.shopee.com.br/1gKIvdLNyQ"
   },
   {
    "id": "f6857a5865",
@@ -203,6 +284,16 @@
    "ml_link": "https://meli.la/2UFkWvZ",
    "shopee_preco": 55.9,
    "shopee_link": "https://s.shopee.com.br/4fyFhzkuPi"
+  },
+  {
+   "id": "eecd633549",
+   "categoria": "moda",
+   "titulo": "Bolsa Feminina Baguete Média De Ombro Estilosa Casual",
+   "nivel": "equivalente",
+   "ml_preco": 39.9,
+   "ml_link": "https://meli.la/2SMhmKn",
+   "shopee_preco": 39.15,
+   "shopee_link": "https://s.shopee.com.br/5fqf8zPxOu"
   },
   {
    "id": "0b909a48f8",
