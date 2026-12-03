@@ -1,6 +1,7 @@
 {
- "atualizado_em": "2026-12-02T19:16:05-03:00",
+ "atualizado_em": "2026-12-02T21:43:53-03:00",
  "indexavel": true,
+ "versao_site": "guias_v2",
  "total_itens": 32,
  "pares_shopee_ml": 13,
  "so_shopee": 8,
@@ -9,7 +10,118 @@
   "moda-feminina.html",
   "casa-e-cozinha.html",
   "natal-e-reveillon.html",
+  "beleza.html",
+  "melhores-calcas-femininas.html",
+  "autora/",
+  "como-avaliamos.html",
+  "correcoes.html"
+ ],
+ "categorias": [
+  "moda-feminina.html",
+  "casa-e-cozinha.html",
+  "natal-e-reveillon.html",
   "beleza.html"
+ ],
+ "guias": [
+  {
+   "arq": "melhores-calcas-femininas.html",
+   "slug": "melhores-calcas-femininas",
+   "titulo": "As 10 melhores calças femininas de 2026: Shopee ou Mercado Livre?",
+   "criado_em": "2026-12-02T21:43:36-03:00",
+   "atualizado_em": "2026-12-02T21:43:36-03:00",
+   "itens": [
+    {
+     "id": "d94fdda036",
+     "titulo": "Calça Jeans Wide Leg Feminina Pantalona Larga Cintura Alta",
+     "ml_link": "https://meli.la/18j9zE6",
+     "shopee_link": "https://s.shopee.com.br/qlX8vn7R8",
+     "ml_preco": 62.9,
+     "shopee_preco": 38.9
+    },
+    {
+     "id": "8225ce9759",
+     "titulo": "Calça Jeans Flare Feminina Cintura Alta Com Elastano",
+     "ml_link": "https://meli.la/25RDqEg",
+     "shopee_link": "https://s.shopee.com.br/1W1DwLFKqu",
+     "ml_preco": 67.9,
+     "shopee_preco": 49.59
+    },
+    {
+     "id": "8bd46fe3b4",
+     "titulo": "Calça Alfaiataria Feminina Wide Leg Social Cintura Alta",
+     "ml_link": "https://meli.la/1kZQq5q",
+     "shopee_link": "https://s.shopee.com.br/4LLPJNQWSk",
+     "ml_preco": 46.9,
+     "shopee_preco": 34.9
+    },
+    {
+     "id": "f6857a5865",
+     "titulo": "Calça Cargo Feminina Wide Leg Cintura Alta Jeans Stillger",
+     "ml_link": "https://meli.la/2m6i3eG",
+     "shopee_link": "https://s.shopee.com.br/1BONXYGiTV",
+     "ml_preco": 65.77,
+     "shopee_preco": 54.9
+    },
+    {
+     "id": "5922c71e1f",
+     "titulo": "Lovito Calça Alfaiataria Pregas Trabalho",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/4qH8FAE2ZF",
+     "ml_preco": null,
+     "shopee_preco": 46.9
+    },
+    {
+     "id": "fa28927be5",
+     "titulo": "Lovito Bossa l Calça Feminina em Viscose Estampa Flores Brancas",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/8AXdUkW6qY",
+     "ml_preco": null,
+     "shopee_preco": 53.9
+    },
+    {
+     "id": "d898a128ab",
+     "titulo": "Lovito Calça Alfaiataria Feminina Xadrez com Pregas",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/4VeHqYFJFH",
+     "ml_preco": null,
+     "shopee_preco": 54.9
+    },
+    {
+     "id": "621cca86ee",
+     "titulo": "Lovito Calça Feminina Aladin Balloon em Chiffon",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/3LSKSPJkc4",
+     "ml_preco": null,
+     "shopee_preco": 54.9
+    },
+    {
+     "id": "8480bfb097",
+     "titulo": "Lovito Calça Feminina Linho Casual com Botões",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/6AmVpc8xrN",
+     "ml_preco": null,
+     "shopee_preco": 55.9
+    },
+    {
+     "id": "f25da5d3bd",
+     "titulo": "Lovito Vita Calça Flare Esportiva Lisa",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/4fxi2rEfuC",
+     "ml_preco": null,
+     "shopee_preco": 55.9
+    }
+   ]
+  }
+ ],
+ "guia_novo_hoje": true,
+ "motivo_sem_guia_novo": "",
+ "capas": [
+  "img/capa-beleza.jpg",
+  "img/capa-casa-e-cozinha.jpg",
+  "img/capa-comparador.jpg",
+  "img/capa-melhores-calcas-femininas.jpg",
+  "img/capa-moda-feminina.jpg",
+  "img/capa-natal-e-reveillon.jpg"
  ],
  "itens": [
   {
@@ -43,16 +155,6 @@
    "shopee_link": "https://s.shopee.com.br/4LLPJNQWSk"
   },
   {
-   "id": "f6857a5865",
-   "categoria": "moda",
-   "titulo": "Calça Cargo Feminina Wide Leg Cintura Alta Jeans Stillger",
-   "nivel": "equivalente",
-   "ml_preco": 65.77,
-   "ml_link": "https://meli.la/2m6i3eG",
-   "shopee_preco": 54.9,
-   "shopee_link": "https://s.shopee.com.br/1BONXYGiTV"
-  },
-  {
    "id": "38fe17c362",
    "categoria": "moda",
    "titulo": "Bolsa Feminina Baguete Média De Ombro Estilosa Casual",
@@ -61,6 +163,16 @@
    "ml_link": "https://meli.la/2SMhmKn",
    "shopee_preco": 32.0,
    "shopee_link": "https://s.shopee.com.br/1gKIvdLNyQ"
+  },
+  {
+   "id": "f6857a5865",
+   "categoria": "moda",
+   "titulo": "Calça Cargo Feminina Wide Leg Cintura Alta Jeans Stillger",
+   "nivel": "equivalente",
+   "ml_preco": 65.77,
+   "ml_link": "https://meli.la/2m6i3eG",
+   "shopee_preco": 54.9,
+   "shopee_link": "https://s.shopee.com.br/1BONXYGiTV"
   },
   {
    "id": "08de14c3ca",
@@ -73,16 +185,6 @@
    "shopee_link": "https://s.shopee.com.br/3LSs7YGnMh"
   },
   {
-   "id": "80170ada4a",
-   "categoria": "moda",
-   "titulo": "Conjunto Feminino Linho Calça Pantalona E Blusa Regata",
-   "nivel": "equivalente",
-   "ml_preco": 57.99,
-   "ml_link": "https://meli.la/2UFkWvZ",
-   "shopee_preco": 55.9,
-   "shopee_link": "https://s.shopee.com.br/4fyFhzkuPi"
-  },
-  {
    "id": "55a6b5bb11",
    "categoria": "moda",
    "titulo": "Bolsa Feminina Baguete De Ombro Com Detalhes Em Dourado",
@@ -93,24 +195,14 @@
    "shopee_link": "https://s.shopee.com.br/W8gkUFDNS"
   },
   {
-   "id": "d37cf3003f",
+   "id": "80170ada4a",
    "categoria": "moda",
-   "titulo": "Conjunto scrub jaleco uniforme casual sofisticado blusa",
-   "nivel": "so_shopee",
-   "ml_preco": null,
-   "ml_link": null,
-   "shopee_preco": 76.45,
-   "shopee_link": "https://s.shopee.com.br/50az8DBlBW"
-  },
-  {
-   "id": "79f7fdd7fa",
-   "categoria": "moda",
-   "titulo": "Colar de letra inicial com zircônias",
-   "nivel": "so_shopee",
-   "ml_preco": null,
-   "ml_link": null,
-   "shopee_preco": 69.93,
-   "shopee_link": "https://s.shopee.com.br/5AuB66pJv4"
+   "titulo": "Conjunto Feminino Linho Calça Pantalona E Blusa Regata",
+   "nivel": "equivalente",
+   "ml_preco": 57.99,
+   "ml_link": "https://meli.la/2UFkWvZ",
+   "shopee_preco": 55.9,
+   "shopee_link": "https://s.shopee.com.br/4fyFhzkuPi"
   },
   {
    "id": "0b909a48f8",
@@ -131,6 +223,26 @@
    "ml_link": null,
    "shopee_preco": 49.99,
    "shopee_link": "https://s.shopee.com.br/7fbYAY1Po8"
+  },
+  {
+   "id": "79f7fdd7fa",
+   "categoria": "moda",
+   "titulo": "Colar de letra inicial com zircônias",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 69.93,
+   "shopee_link": "https://s.shopee.com.br/5AuB66pJv4"
+  },
+  {
+   "id": "d37cf3003f",
+   "categoria": "moda",
+   "titulo": "Conjunto scrub jaleco uniforme casual sofisticado blusa",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 76.45,
+   "shopee_link": "https://s.shopee.com.br/50az8DBlBW"
   },
   {
    "id": "3ead16e4f5",
@@ -163,14 +275,24 @@
    "shopee_link": "https://s.shopee.com.br/7fbrHYqDbF"
   },
   {
-   "id": "955209c955",
+   "id": "0c65effed9",
    "categoria": "casa",
-   "titulo": "Aparelho De Jantar 30 Peças - Pratos, Copos E Talheres Transparente",
-   "nivel": "so_ml",
-   "ml_preco": 76.9,
-   "ml_link": "https://meli.la/2JaaUVs",
-   "shopee_preco": null,
-   "shopee_link": null
+   "titulo": "Organizador de ovos para geladeira",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 10.98,
+   "shopee_link": "https://s.shopee.com.br/60T7GbOe3x"
+  },
+  {
+   "id": "46d62a674f",
+   "categoria": "casa",
+   "titulo": "Mixer elétrico portátil recarregável",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 16.99,
+   "shopee_link": "https://s.shopee.com.br/5LDQTNRazB"
   },
   {
    "id": "9486083c1f",
@@ -193,24 +315,14 @@
    "shopee_link": null
   },
   {
-   "id": "0c65effed9",
+   "id": "955209c955",
    "categoria": "casa",
-   "titulo": "Organizador de ovos para geladeira",
-   "nivel": "so_shopee",
-   "ml_preco": null,
-   "ml_link": null,
-   "shopee_preco": 10.98,
-   "shopee_link": "https://s.shopee.com.br/60T7GbOe3x"
-  },
-  {
-   "id": "46d62a674f",
-   "categoria": "casa",
-   "titulo": "Mixer elétrico portátil recarregável",
-   "nivel": "so_shopee",
-   "ml_preco": null,
-   "ml_link": null,
-   "shopee_preco": 16.99,
-   "shopee_link": "https://s.shopee.com.br/5LDQTNRazB"
+   "titulo": "Aparelho De Jantar 30 Peças - Pratos, Copos E Talheres Transparente",
+   "nivel": "so_ml",
+   "ml_preco": 76.9,
+   "ml_link": "https://meli.la/2JaaUVs",
+   "shopee_preco": null,
+   "shopee_link": null
   },
   {
    "id": "8b56c3c8ee",
@@ -223,42 +335,12 @@
    "shopee_link": "https://s.shopee.com.br/1CQ9SxTVO"
   },
   {
-   "id": "1501d772da",
-   "categoria": "natal",
-   "titulo": "Cordão Strobo de Natal LuvinCo com 300 LEDs Branco Quente e Flash – 30m para",
-   "nivel": "so_ml",
-   "ml_preco": 599.9,
-   "ml_link": "https://meli.la/1W4MJKE",
-   "shopee_preco": null,
-   "shopee_link": null
-  },
-  {
-   "id": "2e120b115e",
-   "categoria": "natal",
-   "titulo": "Árvore de Natal Pinheiro 210 cm Com 1200 Galhos Realistas e 9 Bolas Vermelhas",
-   "nivel": "so_ml",
-   "ml_preco": 217.0,
-   "ml_link": "https://meli.la/2b9BC7P",
-   "shopee_preco": null,
-   "shopee_link": null
-  },
-  {
    "id": "b82fb1d8b4",
    "categoria": "natal",
    "titulo": "Cascata Natal Luz Fixa 400 Leds 10 Metros Branco Quente Extensível Macho",
    "nivel": "so_ml",
    "ml_preco": 62.9,
    "ml_link": "https://meli.la/1T7hXki",
-   "shopee_preco": null,
-   "shopee_link": null
-  },
-  {
-   "id": "9af37a563c",
-   "categoria": "natal",
-   "titulo": "Pisca Pisca Cascata Led 5 Metros Estrela Lua Decoração Natal Branco Quente",
-   "nivel": "so_ml",
-   "ml_preco": 68.59,
-   "ml_link": "https://meli.la/2YNmPEG",
    "shopee_preco": null,
    "shopee_link": null
   },
@@ -273,6 +355,36 @@
    "shopee_link": null
   },
   {
+   "id": "9af37a563c",
+   "categoria": "natal",
+   "titulo": "Pisca Pisca Cascata Led 5 Metros Estrela Lua Decoração Natal Branco Quente",
+   "nivel": "so_ml",
+   "ml_preco": 68.59,
+   "ml_link": "https://meli.la/2YNmPEG",
+   "shopee_preco": null,
+   "shopee_link": null
+  },
+  {
+   "id": "2e120b115e",
+   "categoria": "natal",
+   "titulo": "Árvore de Natal Pinheiro 210 cm Com 1200 Galhos Realistas e 9 Bolas Vermelhas",
+   "nivel": "so_ml",
+   "ml_preco": 217.0,
+   "ml_link": "https://meli.la/2b9BC7P",
+   "shopee_preco": null,
+   "shopee_link": null
+  },
+  {
+   "id": "1501d772da",
+   "categoria": "natal",
+   "titulo": "Cordão Strobo de Natal LuvinCo com 300 LEDs Branco Quente e Flash – 30m para",
+   "nivel": "so_ml",
+   "ml_preco": 599.9,
+   "ml_link": "https://meli.la/1W4MJKE",
+   "shopee_preco": null,
+   "shopee_link": null
+  },
+  {
    "id": "3760fdff9d",
    "categoria": "beleza",
    "titulo": "Kit Facial Kokeshi Completo 3 Passos Olhos de Gueixa, Pele de Porcelana e",
@@ -283,16 +395,6 @@
    "shopee_link": "https://s.shopee.com.br/4fyFi126U6"
   },
   {
-   "id": "bc0d04b6b9",
-   "categoria": "beleza",
-   "titulo": "Body Splash Arabe C/4un 200ml Perfume Feminino de Luxo Alta Concentração",
-   "nivel": "so_ml",
-   "ml_preco": 69.29,
-   "ml_link": "https://meli.la/2nvUFZP",
-   "shopee_preco": null,
-   "shopee_link": null
-  },
-  {
    "id": "0f7bed0deb",
    "categoria": "beleza",
    "titulo": "Shampoo Elseve Glycolic Gloss 400 ml",
@@ -301,6 +403,26 @@
    "ml_link": null,
    "shopee_preco": 26.9,
    "shopee_link": "https://s.shopee.com.br/3g3z1Qk6Pu"
+  },
+  {
+   "id": "36f7ca5bbf",
+   "categoria": "beleza",
+   "titulo": "Kit4 Body Splash Feminino Àrabe 200ml Alta Fixação",
+   "nivel": "so_ml",
+   "ml_preco": 64.99,
+   "ml_link": "https://meli.la/2Yvpc46",
+   "shopee_preco": null,
+   "shopee_link": null
+  },
+  {
+   "id": "bc0d04b6b9",
+   "categoria": "beleza",
+   "titulo": "Body Splash Arabe C/4un 200ml Perfume Feminino de Luxo Alta Concentração",
+   "nivel": "so_ml",
+   "ml_preco": 69.29,
+   "ml_link": "https://meli.la/2nvUFZP",
+   "shopee_preco": null,
+   "shopee_link": null
   },
   {
    "id": "fa92b8b7a7",
@@ -319,16 +441,6 @@
    "nivel": "so_ml",
    "ml_preco": 99.9,
    "ml_link": "https://meli.la/1ghU2a6",
-   "shopee_preco": null,
-   "shopee_link": null
-  },
-  {
-   "id": "36f7ca5bbf",
-   "categoria": "beleza",
-   "titulo": "Kit4 Body Splash Feminino Àrabe 200ml Alta Fixação",
-   "nivel": "so_ml",
-   "ml_preco": 64.99,
-   "ml_link": "https://meli.la/2Yvpc46",
    "shopee_preco": null,
    "shopee_link": null
   }
