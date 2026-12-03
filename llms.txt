@@ -2,7 +2,7 @@
 
 > Curadoria diária de achadinhos (moda feminina adulta, casa e beleza) e comparador de preços Shopee x Mercado Livre.
 
-Atualizado em: 02/12/2026 às 21:43 (horário de Brasília).
+Atualizado em: 02/12/2026 às 21:48 (horário de Brasília).
 
 ## Páginas
 
@@ -46,7 +46,7 @@ Atualizado em 02/12/2026 às 18:51 (horário de Brasília). Fonte: https://crist
 
 ## Comparador: pares Shopee x Mercado Livre (preços vistos na data)
 
-Atualizado em 02/12/2026 às 21:43 (horário de Brasília). Fonte: https://cristianeblassioli-ux.github.io/achadinhos-dicas-da-cris/comparar/
+Atualizado em 02/12/2026 às 21:48 (horário de Brasília). Fonte: https://cristianeblassioli-ux.github.io/achadinhos-dicas-da-cris/comparar/
 
 - Calça Jeans Wide Leg Feminina Pantalona Larga Cintura Alta: Shopee R$ 38,90; Mercado Livre R$ 62,90; menor preço visto na Shopee.
 - Calça Jeans Flare Feminina Cintura Alta Com Elastano: Shopee R$ 49,59; Mercado Livre R$ 67,90; menor preço visto na Shopee.
