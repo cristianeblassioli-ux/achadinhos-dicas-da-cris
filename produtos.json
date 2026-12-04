@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-04T08:00:06-03:00",
+  "atualizado_em": "2026-12-04T08:22:10-03:00",
   "grupo_vip_whatsapp": "https://chat.whatsapp.com/C3e1MXDbZg7CptbeU1oMq3",
   "categorias": [
     {
@@ -105,6 +105,20 @@
       "fonte": "cache_busca_vestido.json"
     },
     {
+      "id": "23798891761",
+      "titulo": "Vestido longo forrado com renda",
+      "categoria": "moda-feminina",
+      "resumo": "Forro e renda no lugar certo: cai bem para um jantar ou uma festa sem transparência incômoda.",
+      "preco": 69.0,
+      "preco_de": null,
+      "faixa_preco": "R$ 69,00",
+      "imagem": "imagens/vestido-renda-forrado.jpg",
+      "link_afiliado": "https://s.shopee.com.br/1qdlDq1HwL",
+      "link_produto": "https://shopee.com.br/product/1510769713/23798891761",
+      "exemplo": false,
+      "fonte": "home/box/disparo_nuvem/reels_foto/estado/slots/2026-11-20_1900.json"
+    },
+    {
       "id": "58214472436",
       "titulo": "Vestido longo de verão com lastex",
       "categoria": "moda-feminina",
@@ -131,20 +145,6 @@
       "link_produto": "https://shopee.com.br/product/1516586366/48717239831",
       "exemplo": false,
       "fonte": "home/box/disparo_nuvem/reels_foto/estado/cache_busca_acessorio.json"
-    },
-    {
-      "id": "23798891761",
-      "titulo": "Vestido longo forrado com renda",
-      "categoria": "moda-feminina",
-      "resumo": "Forro e renda no lugar certo: cai bem para um jantar ou uma festa sem transparência incômoda.",
-      "preco": 69.0,
-      "preco_de": null,
-      "faixa_preco": "R$ 69,00",
-      "imagem": "imagens/vestido-renda-forrado.jpg",
-      "link_afiliado": "https://s.shopee.com.br/1qdlDq1HwL",
-      "link_produto": "https://shopee.com.br/product/1510769713/23798891761",
-      "exemplo": false,
-      "fonte": "home/box/disparo_nuvem/reels_foto/estado/slots/2026-11-20_1900.json"
     },
     {
       "id": "58266616477",
