@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-07T08:34:36-03:00",
+ "atualizado_em": "2026-12-08T08:34:53-03:00",
  "indexavel": true,
  "versao_site": "guias_v2",
  "total_itens": 32,
@@ -17,6 +17,7 @@
   "melhores-calcas-jeans-femininas.html",
   "melhores-vestidos-femininos.html",
   "melhores-shorts-femininos.html",
+  "melhores-calcas-de-alfaiataria.html",
   "autora/",
   "como-avaliamos.html",
   "correcoes.html"
@@ -33,7 +34,7 @@
    "slug": "melhores-calcas-femininas",
    "titulo": "As 10 melhores calças femininas de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-02T21:43:36-03:00",
-   "atualizado_em": "2026-12-07T08:34:10-03:00",
+   "atualizado_em": "2026-12-08T08:34:31-03:00",
    "itens": [
     {
      "id": "d94fdda036",
@@ -64,7 +65,7 @@
      "titulo": "Calça Cargo Feminina Wide Leg Cintura Alta Jeans Stillger",
      "ml_link": "https://meli.la/2m6i3eG",
      "shopee_link": "https://s.shopee.com.br/1BONXYGiTV",
-     "ml_preco": 57.22,
+     "ml_preco": 62.48,
      "shopee_preco": 54.9
     },
     {
@@ -122,16 +123,8 @@
    "slug": "melhores-bolsas-femininas",
    "titulo": "As 10 melhores bolsas femininas de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-03T08:31:16-03:00",
-   "atualizado_em": "2026-12-07T08:34:10-03:00",
+   "atualizado_em": "2026-12-08T08:34:31-03:00",
    "itens": [
-    {
-     "id": "38fe17c362",
-     "titulo": "Bolsa Feminina Baguete Média De Ombro Estilosa Casual",
-     "ml_link": "https://meli.la/2SMhmKn",
-     "shopee_link": "https://s.shopee.com.br/1gKIvdLNyQ",
-     "ml_preco": 39.9,
-     "shopee_preco": 32.0
-    },
     {
      "id": "55a6b5bb11",
      "titulo": "Bolsa Feminina Baguete De Ombro Com Detalhes Em Dourado",
@@ -139,6 +132,14 @@
      "shopee_link": "https://s.shopee.com.br/W8gkUFDNS",
      "ml_preco": 32.21,
      "shopee_preco": 34.0
+    },
+    {
+     "id": "eecd633549",
+     "titulo": "Bolsa Feminina Baguete Média De Ombro Estilosa Casual",
+     "ml_link": "https://meli.la/2SMhmKn",
+     "shopee_link": "https://s.shopee.com.br/5fqf8zPxOu",
+     "ml_preco": 39.9,
+     "shopee_preco": 39.15
     },
     {
      "id": "eaa7c7de20",
@@ -197,12 +198,12 @@
      "shopee_preco": 27.99
     },
     {
-     "id": "0cf2ffaa8e",
-     "titulo": "Bolsa Feminina Transversal e de Mão com Alça Ajustável",
+     "id": "d4c0569614",
+     "titulo": "Bolsa Clutch Feminina de Festa com Glitter Luxo Elegante bolsa de ombro",
      "ml_link": null,
-     "shopee_link": "https://s.shopee.com.br/1gKIvcZ3d3",
+     "shopee_link": "https://s.shopee.com.br/BVxj8qEhg",
      "ml_preco": null,
-     "shopee_preco": 28.0
+     "shopee_preco": 27.99
     }
    ]
   },
@@ -211,7 +212,7 @@
    "slug": "melhores-calcas-wide-leg",
    "titulo": "As 5 melhores calças wide leg de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-04T08:33:30-03:00",
-   "atualizado_em": "2026-12-07T08:34:10-03:00",
+   "atualizado_em": "2026-12-08T08:34:31-03:00",
    "itens": [
     {
      "id": "d94fdda036",
@@ -234,7 +235,7 @@
      "titulo": "Calça Cargo Feminina Wide Leg Cintura Alta Jeans Stillger",
      "ml_link": "https://meli.la/2m6i3eG",
      "shopee_link": "https://s.shopee.com.br/1BONXYGiTV",
-     "ml_preco": 57.22,
+     "ml_preco": 62.48,
      "shopee_preco": 54.9
     },
     {
@@ -242,7 +243,7 @@
      "titulo": "Calça Jeans Feminina Wide Leg Cintura Alta Cargo Pantalona",
      "ml_link": "https://meli.la/2Fn1SQa",
      "shopee_link": null,
-     "ml_preco": 56.12,
+     "ml_preco": 61.0,
      "shopee_preco": null
     },
     {
@@ -260,7 +261,7 @@
    "slug": "melhores-calcas-jeans-femininas",
    "titulo": "As 9 melhores calças jeans femininas de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-05T08:34:32-03:00",
-   "atualizado_em": "2026-12-07T08:34:10-03:00",
+   "atualizado_em": "2026-12-08T08:34:31-03:00",
    "itens": [
     {
      "id": "d94fdda036",
@@ -283,7 +284,7 @@
      "titulo": "Calça Cargo Feminina Wide Leg Cintura Alta Jeans Stillger",
      "ml_link": "https://meli.la/2m6i3eG",
      "shopee_link": "https://s.shopee.com.br/1BONXYGiTV",
-     "ml_preco": 57.22,
+     "ml_preco": 62.48,
      "shopee_preco": 54.9
     },
     {
@@ -303,19 +304,19 @@
      "shopee_preco": 55.9
     },
     {
-     "id": "64f39f21d9",
-     "titulo": "Calça Jeans Feminina Wide Leg Cintura Alta Cargo Pantalona",
-     "ml_link": "https://meli.la/2Fn1SQa",
-     "shopee_link": null,
-     "ml_preco": 56.12,
-     "shopee_preco": null
-    },
-    {
      "id": "87bcf43a27",
      "titulo": "Calça Mom Jeans Feminina Cintura Alta Marmorizada",
      "ml_link": "https://meli.la/1UM9EnY",
      "shopee_link": null,
      "ml_preco": 59.9,
+     "shopee_preco": null
+    },
+    {
+     "id": "64f39f21d9",
+     "titulo": "Calça Jeans Feminina Wide Leg Cintura Alta Cargo Pantalona",
+     "ml_link": "https://meli.la/2Fn1SQa",
+     "shopee_link": null,
+     "ml_preco": 61.0,
      "shopee_preco": null
     },
     {
@@ -341,7 +342,7 @@
    "slug": "melhores-vestidos-femininos",
    "titulo": "Os 10 melhores vestidos femininos de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-06T08:33:37-03:00",
-   "atualizado_em": "2026-12-07T08:34:10-03:00",
+   "atualizado_em": "2026-12-08T08:34:31-03:00",
    "itens": [
     {
      "id": "26fdbdd8e1",
@@ -430,7 +431,7 @@
    "slug": "melhores-shorts-femininos",
    "titulo": "Os 4 melhores shorts femininos de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-07T08:34:10-03:00",
-   "atualizado_em": "2026-12-07T08:34:10-03:00",
+   "atualizado_em": "2026-12-08T08:34:31-03:00",
    "itens": [
     {
      "id": "08de14c3ca",
@@ -465,6 +466,63 @@
      "shopee_preco": 69.9
     }
    ]
+  },
+  {
+   "arq": "melhores-calcas-de-alfaiataria.html",
+   "slug": "melhores-calcas-de-alfaiataria",
+   "titulo": "As 6 melhores calças de alfaiataria de 2026: Shopee ou Mercado Livre?",
+   "criado_em": "2026-12-08T08:34:31-03:00",
+   "atualizado_em": "2026-12-08T08:34:31-03:00",
+   "itens": [
+    {
+     "id": "8bd46fe3b4",
+     "titulo": "Calça Alfaiataria Feminina Wide Leg Social Cintura Alta",
+     "ml_link": "https://meli.la/1kZQq5q",
+     "shopee_link": "https://s.shopee.com.br/4LLPJNQWSk",
+     "ml_preco": 41.57,
+     "shopee_preco": 34.9
+    },
+    {
+     "id": "5922c71e1f",
+     "titulo": "Lovito Calça Alfaiataria Pregas Trabalho",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/4qH8FAE2ZF",
+     "ml_preco": null,
+     "shopee_preco": 46.9
+    },
+    {
+     "id": "d898a128ab",
+     "titulo": "Lovito Calça Alfaiataria Feminina Xadrez com Pregas",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/4VeHqYFJFH",
+     "ml_preco": null,
+     "shopee_preco": 54.9
+    },
+    {
+     "id": "ba7df6575a",
+     "titulo": "Calça Feminina Lovito Reta Alfaiataria PTNS69BX221",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/30pXLKA1Z5",
+     "ml_preco": null,
+     "shopee_preco": 55.9
+    },
+    {
+     "id": "6179434edc",
+     "titulo": "Calça e colete conjunto cinza alfaiataria o",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/8VAwxQQ1NM",
+     "ml_preco": null,
+     "shopee_preco": 74.95
+    },
+    {
+     "id": "1c272c805b",
+     "titulo": "Calça conjunto social elegante alfaiataria",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/qlT0awjgL",
+     "ml_preco": null,
+     "shopee_preco": 79.12
+    }
+   ]
   }
  ],
  "guia_novo_hoje": true,
@@ -474,6 +532,7 @@
   "img/capa-casa-e-cozinha.jpg",
   "img/capa-comparador.jpg",
   "img/capa-melhores-bolsas-femininas.jpg",
+  "img/capa-melhores-calcas-de-alfaiataria.jpg",
   "img/capa-melhores-calcas-femininas.jpg",
   "img/capa-melhores-calcas-jeans-femininas.jpg",
   "img/capa-melhores-calcas-wide-leg.jpg",
@@ -514,6 +573,16 @@
    "shopee_link": "https://s.shopee.com.br/4LLPJNQWSk"
   },
   {
+   "id": "f6857a5865",
+   "categoria": "moda",
+   "titulo": "Calça Cargo Feminina Wide Leg Cintura Alta Jeans Stillger",
+   "nivel": "equivalente",
+   "ml_preco": 62.48,
+   "ml_link": "https://meli.la/2m6i3eG",
+   "shopee_preco": 54.9,
+   "shopee_link": "https://s.shopee.com.br/1BONXYGiTV"
+  },
+  {
    "id": "08de14c3ca",
    "categoria": "moda",
    "titulo": "Short Jeans Feminino Cintura Alta Cargo Com Lycra Hot Pants",
@@ -532,16 +601,6 @@
    "ml_link": "https://meli.la/1ax4btB",
    "shopee_preco": 34.0,
    "shopee_link": "https://s.shopee.com.br/W8gkUFDNS"
-  },
-  {
-   "id": "f6857a5865",
-   "categoria": "moda",
-   "titulo": "Calça Cargo Feminina Wide Leg Cintura Alta Jeans Stillger",
-   "nivel": "equivalente",
-   "ml_preco": 57.22,
-   "ml_link": "https://meli.la/2m6i3eG",
-   "shopee_preco": 54.9,
-   "shopee_link": "https://s.shopee.com.br/1BONXYGiTV"
   },
   {
    "id": "80170ada4a",
@@ -604,14 +663,14 @@
    "shopee_link": "https://s.shopee.com.br/50az8DBlBW"
   },
   {
-   "id": "5f52f34c0e",
+   "id": "c26c76a701",
    "categoria": "casa",
    "titulo": "Cesto Organizador De Roupa Bambu Dobrável Retangular Com Tampa Forro e Alças",
    "nivel": "equivalente",
    "ml_preco": 119.0,
    "ml_link": "https://meli.la/1naG3nL",
    "shopee_preco": 57.99,
-   "shopee_link": "https://s.shopee.com.br/1W1I6njGOD"
+   "shopee_link": "https://s.shopee.com.br/9AQo1YuvIc"
   },
   {
    "id": "cb317436c5",
@@ -688,28 +747,28 @@
    "categoria": "natal",
    "titulo": "Cascata Natal Com 8 Funções 400 Leds 10 Metros 110v Branco Quente Extensível",
    "nivel": "equivalente",
-   "ml_preco": 72.9,
+   "ml_preco": 59.9,
    "ml_link": "https://meli.la/1hJr9LB",
    "shopee_preco": 74.9,
    "shopee_link": "https://s.shopee.com.br/1CQ9SxTVO"
-  },
-  {
-   "id": "b82fb1d8b4",
-   "categoria": "natal",
-   "titulo": "Cascata Natal Luz Fixa 400 Leds 10 Metros Branco Quente Extensível Macho",
-   "nivel": "so_ml",
-   "ml_preco": 62.9,
-   "ml_link": "https://meli.la/1T7hXki",
-   "shopee_preco": null,
-   "shopee_link": null
   },
   {
    "id": "8216f7eb54",
    "categoria": "natal",
    "titulo": "Cascata Natal Luz Fixa 400 Leds 10 Metros 110v Branco Frio Extensível Macho",
    "nivel": "so_ml",
-   "ml_preco": 62.9,
+   "ml_preco": 58.9,
    "ml_link": "https://meli.la/1tNLNXi",
+   "shopee_preco": null,
+   "shopee_link": null
+  },
+  {
+   "id": "b82fb1d8b4",
+   "categoria": "natal",
+   "titulo": "Cascata Natal Luz Fixa 400 Leds 10 Metros Branco Quente Extensível Macho",
+   "nivel": "so_ml",
+   "ml_preco": 59.9,
+   "ml_link": "https://meli.la/1T7hXki",
    "shopee_preco": null,
    "shopee_link": null
   },
@@ -718,7 +777,7 @@
    "categoria": "natal",
    "titulo": "Pisca Pisca Cascata Led 5 Metros Estrela Lua Decoração Natal Branco Quente",
    "nivel": "so_ml",
-   "ml_preco": 68.59,
+   "ml_preco": 73.26,
    "ml_link": "https://meli.la/2YNmPEG",
    "shopee_preco": null,
    "shopee_link": null
@@ -738,7 +797,7 @@
    "categoria": "natal",
    "titulo": "Árvore de Natal Pinheiro 210 cm Com 1200 Galhos Realistas e 9 Bolas Vermelhas",
    "nivel": "so_ml",
-   "ml_preco": 247.0,
+   "ml_preco": 277.0,
    "ml_link": "https://meli.la/2b9BC7P",
    "shopee_preco": null,
    "shopee_link": null
@@ -768,7 +827,7 @@
    "categoria": "beleza",
    "titulo": "Kit4 Body Splash Feminino Àrabe 200ml Alta Fixação",
    "nivel": "so_ml",
-   "ml_preco": 48.61,
+   "ml_preco": 57.19,
    "ml_link": "https://meli.la/2Yvpc46",
    "shopee_preco": null,
    "shopee_link": null
