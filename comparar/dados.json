@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-08T08:34:53-03:00",
+ "atualizado_em": "2026-12-09T08:35:47-03:00",
  "indexavel": true,
  "versao_site": "guias_v2",
  "total_itens": 32,
@@ -18,6 +18,7 @@
   "melhores-vestidos-femininos.html",
   "melhores-shorts-femininos.html",
   "melhores-calcas-de-alfaiataria.html",
+  "melhores-vestidos-longos.html",
   "autora/",
   "como-avaliamos.html",
   "correcoes.html"
@@ -34,7 +35,7 @@
    "slug": "melhores-calcas-femininas",
    "titulo": "As 10 melhores calças femininas de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-02T21:43:36-03:00",
-   "atualizado_em": "2026-12-08T08:34:31-03:00",
+   "atualizado_em": "2026-12-09T08:35:36-03:00",
    "itens": [
     {
      "id": "d94fdda036",
@@ -85,6 +86,14 @@
      "shopee_preco": 46.9
     },
     {
+     "id": "87bcf43a27",
+     "titulo": "Calça Mom Jeans Feminina Cintura Alta Marmorizada",
+     "ml_link": "https://meli.la/1UM9EnY",
+     "shopee_link": null,
+     "ml_preco": 50.91,
+     "shopee_preco": null
+    },
+    {
      "id": "fa28927be5",
      "titulo": "Lovito Bossa l Calça Feminina em Viscose Estampa Flores Brancas",
      "ml_link": null,
@@ -107,14 +116,6 @@
      "shopee_link": "https://s.shopee.com.br/4VeHqYFJFH",
      "ml_preco": null,
      "shopee_preco": 54.9
-    },
-    {
-     "id": "621cca86ee",
-     "titulo": "Lovito Calça Feminina Aladin Balloon em Chiffon",
-     "ml_link": null,
-     "shopee_link": "https://s.shopee.com.br/3LSKSPJkc4",
-     "ml_preco": null,
-     "shopee_preco": 54.9
     }
    ]
   },
@@ -123,7 +124,7 @@
    "slug": "melhores-bolsas-femininas",
    "titulo": "As 10 melhores bolsas femininas de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-03T08:31:16-03:00",
-   "atualizado_em": "2026-12-08T08:34:31-03:00",
+   "atualizado_em": "2026-12-09T08:35:36-03:00",
    "itens": [
     {
      "id": "55a6b5bb11",
@@ -212,7 +213,7 @@
    "slug": "melhores-calcas-wide-leg",
    "titulo": "As 5 melhores calças wide leg de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-04T08:33:30-03:00",
-   "atualizado_em": "2026-12-08T08:34:31-03:00",
+   "atualizado_em": "2026-12-09T08:35:36-03:00",
    "itens": [
     {
      "id": "d94fdda036",
@@ -261,7 +262,7 @@
    "slug": "melhores-calcas-jeans-femininas",
    "titulo": "As 9 melhores calças jeans femininas de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-05T08:34:32-03:00",
-   "atualizado_em": "2026-12-08T08:34:31-03:00",
+   "atualizado_em": "2026-12-09T08:35:36-03:00",
    "itens": [
     {
      "id": "d94fdda036",
@@ -288,6 +289,14 @@
      "shopee_preco": 54.9
     },
     {
+     "id": "87bcf43a27",
+     "titulo": "Calça Mom Jeans Feminina Cintura Alta Marmorizada",
+     "ml_link": "https://meli.la/1UM9EnY",
+     "shopee_link": null,
+     "ml_preco": 50.91,
+     "shopee_preco": null
+    },
+    {
      "id": "95d52dd44a",
      "titulo": "Calça Jeans Mom Stillger Feminina Cintura Alta Cor Clara",
      "ml_link": "https://meli.la/2zj8YyS",
@@ -302,14 +311,6 @@
      "shopee_link": "https://s.shopee.com.br/40i1FdHDG8",
      "ml_preco": null,
      "shopee_preco": 55.9
-    },
-    {
-     "id": "87bcf43a27",
-     "titulo": "Calça Mom Jeans Feminina Cintura Alta Marmorizada",
-     "ml_link": "https://meli.la/1UM9EnY",
-     "shopee_link": null,
-     "ml_preco": 59.9,
-     "shopee_preco": null
     },
     {
      "id": "64f39f21d9",
@@ -342,7 +343,7 @@
    "slug": "melhores-vestidos-femininos",
    "titulo": "Os 10 melhores vestidos femininos de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-06T08:33:37-03:00",
-   "atualizado_em": "2026-12-08T08:34:31-03:00",
+   "atualizado_em": "2026-12-09T08:35:36-03:00",
    "itens": [
     {
      "id": "26fdbdd8e1",
@@ -431,7 +432,7 @@
    "slug": "melhores-shorts-femininos",
    "titulo": "Os 4 melhores shorts femininos de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-07T08:34:10-03:00",
-   "atualizado_em": "2026-12-08T08:34:31-03:00",
+   "atualizado_em": "2026-12-09T08:35:36-03:00",
    "itens": [
     {
      "id": "08de14c3ca",
@@ -472,7 +473,7 @@
    "slug": "melhores-calcas-de-alfaiataria",
    "titulo": "As 6 melhores calças de alfaiataria de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-08T08:34:31-03:00",
-   "atualizado_em": "2026-12-08T08:34:31-03:00",
+   "atualizado_em": "2026-12-09T08:35:36-03:00",
    "itens": [
     {
      "id": "8bd46fe3b4",
@@ -523,6 +524,95 @@
      "shopee_preco": 79.12
     }
    ]
+  },
+  {
+   "arq": "melhores-vestidos-longos.html",
+   "slug": "melhores-vestidos-longos",
+   "titulo": "Os 10 melhores vestidos longos de 2026: Shopee ou Mercado Livre?",
+   "criado_em": "2026-12-09T08:35:36-03:00",
+   "atualizado_em": "2026-12-09T08:35:36-03:00",
+   "itens": [
+    {
+     "id": "26fdbdd8e1",
+     "titulo": "Vestido Longo Tule Brilho Com Manga E Fenda Casamento",
+     "ml_link": "https://meli.la/2H1Fb5q",
+     "shopee_link": "https://s.shopee.com.br/8pnoffMFuF",
+     "ml_preco": 125.0,
+     "shopee_preco": 144.5
+    },
+    {
+     "id": "6d82eb12ce",
+     "titulo": "Vestido feminino longo floral com alça regulável e costas",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/2La7mIRse0",
+     "ml_preco": null,
+     "shopee_preco": 42.5
+    },
+    {
+     "id": "6b5844ad67",
+     "titulo": "Vestido Feminino Longo de Alças ajustáveis Lastex Elegante",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/3B98oGwTkS",
+     "ml_preco": null,
+     "shopee_preco": 48.99
+    },
+    {
+     "id": "2418f1a138",
+     "titulo": "Vestido Longo De Festa Feminino Elegante",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/6VPamOjmym",
+     "ml_preco": null,
+     "shopee_preco": 49.9
+    },
+    {
+     "id": "a07578ac2a",
+     "titulo": "Vestido longo de verão com lastex",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/7fbYAY1Po8",
+     "ml_preco": null,
+     "shopee_preco": 49.99
+    },
+    {
+     "id": "21343c2435",
+     "titulo": "VESTIDO LONGO DUNA PEDRITA MODA FESTA BALADA TENDENCIA VERÃO",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/4B1lw9ws80",
+     "ml_preco": null,
+     "shopee_preco": 49.99
+    },
+    {
+     "id": "7819b10a01",
+     "titulo": "Lovito Vestido Longo em Viscose e Linho com Detalhe Alça",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/5LDOq5C8YG",
+     "ml_preco": null,
+     "shopee_preco": 51.9
+    },
+    {
+     "id": "41dba2a93d",
+     "titulo": "Vestido Feminino Longo com Babado Com Forro Elegante Gola V",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/2La1kW4IAN",
+     "ml_preco": null,
+     "shopee_preco": 52.9
+    },
+    {
+     "id": "18c48ce34e",
+     "titulo": "Lovito Férias Vestido Longo Com Estampa Floral Confeccionado",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/1W16vERehb",
+     "ml_preco": null,
+     "shopee_preco": 60.66
+    },
+    {
+     "id": "9419cf645b",
+     "titulo": "Lovito Vestido Feminino Boho Listrado Longo evasê Com zíper",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/40iRtpI8co",
+     "ml_preco": null,
+     "shopee_preco": 61.25
+    }
+   ]
   }
  ],
  "guia_novo_hoje": true,
@@ -538,6 +628,7 @@
   "img/capa-melhores-calcas-wide-leg.jpg",
   "img/capa-melhores-shorts-femininos.jpg",
   "img/capa-melhores-vestidos-femininos.jpg",
+  "img/capa-melhores-vestidos-longos.jpg",
   "img/capa-moda-feminina.jpg",
   "img/capa-natal-e-reveillon.jpg"
  ],
@@ -677,7 +768,7 @@
    "categoria": "casa",
    "titulo": "Sapateira Organizador Sapatos Empilhável Vertical 6 Andares",
    "nivel": "equivalente",
-   "ml_preco": 115.27,
+   "ml_preco": 115.19,
    "ml_link": "https://meli.la/18tmLva",
    "shopee_preco": 129.9,
    "shopee_link": "https://s.shopee.com.br/7fbrHYqDbF"
@@ -707,7 +798,7 @@
    "categoria": "casa",
    "titulo": "Lixeira Quadrada Preta 16L Inteligente Automática com Sensor para Banheiro e",
    "nivel": "so_ml",
-   "ml_preco": 66.98,
+   "ml_preco": 61.99,
    "ml_link": "https://meli.la/13bPRNk",
    "shopee_preco": null,
    "shopee_link": null
@@ -727,7 +818,7 @@
    "categoria": "casa",
    "titulo": "Cortina 3,00x2,50 Metros Blackout Blecaute Cinza Corta Luz Em Tecido Grosso",
    "nivel": "so_ml",
-   "ml_preco": 99.88,
+   "ml_preco": 86.9,
    "ml_link": "https://meli.la/32YHFWj",
    "shopee_preco": null,
    "shopee_link": null
@@ -757,7 +848,7 @@
    "categoria": "natal",
    "titulo": "Cascata Natal Luz Fixa 400 Leds 10 Metros 110v Branco Frio Extensível Macho",
    "nivel": "so_ml",
-   "ml_preco": 58.9,
+   "ml_preco": 64.9,
    "ml_link": "https://meli.la/1tNLNXi",
    "shopee_preco": null,
    "shopee_link": null
@@ -767,7 +858,7 @@
    "categoria": "natal",
    "titulo": "Cascata Natal Luz Fixa 400 Leds 10 Metros Branco Quente Extensível Macho",
    "nivel": "so_ml",
-   "ml_preco": 59.9,
+   "ml_preco": 69.9,
    "ml_link": "https://meli.la/1T7hXki",
    "shopee_preco": null,
    "shopee_link": null
@@ -807,7 +898,7 @@
    "categoria": "beleza",
    "titulo": "Kit Facial Kokeshi Completo 3 Passos Olhos de Gueixa, Pele de Porcelana e",
    "nivel": "mesmo",
-   "ml_preco": 53.91,
+   "ml_preco": 55.16,
    "ml_link": "https://meli.la/1KNvZvr",
    "shopee_preco": 53.47,
    "shopee_link": "https://s.shopee.com.br/4fyFi126U6"
@@ -827,7 +918,7 @@
    "categoria": "beleza",
    "titulo": "Kit4 Body Splash Feminino Àrabe 200ml Alta Fixação",
    "nivel": "so_ml",
-   "ml_preco": 57.19,
+   "ml_preco": 48.61,
    "ml_link": "https://meli.la/2Yvpc46",
    "shopee_preco": null,
    "shopee_link": null
