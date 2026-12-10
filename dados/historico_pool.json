@@ -1,6 +1,244 @@
 {
-  "atualizado_em": "2026-12-09T08:23:38-03:00",
+  "atualizado_em": "2026-12-10T08:24:15-03:00",
   "itens": [
+    {
+      "id": "56956388310",
+      "titulo": "Porta Ovos 4 Andares Rolante em Plástico para Geladeira",
+      "titulo_completo": "Porta Ovos 4 Andares Rolante em Plástico para Geladeira",
+      "categoria": "casa-cozinha",
+      "resumo": "Encaixa na prateleira e segura os ovos no lugar, sem aquele deslize no fundo da gaveta.",
+      "preco": 13.96,
+      "preco_de": null,
+      "preco_max": 13.96,
+      "faixa_preco": "R$ 13,96",
+      "link_afiliado": "https://s.shopee.com.br/1LhmJiW79Q",
+      "link_produto": "https://shopee.com.br/product/1265597786/56956388310",
+      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-820li-mojqsmvf1w5f0e",
+      "imagem_origem_local": "/work/vitrine/imagens/porta-ovos-4-andares-rolante-em-plastico-para-ge-56956388310.jpg",
+      "imagem": "imagens/porta-ovos-4-andares-rolante-em-plastico-para-ge-56956388310.jpg",
+      "fontes": [
+        "api-shopee:Cris/dicasdacris",
+        "historico_pool.json"
+      ],
+      "ts": 1796901541,
+      "vendas": 7961,
+      "visto_em": "2026-12-10T08:17:43-03:00"
+    },
+    {
+      "id": "56705202996",
+      "titulo": "Organizador de Maquiagem Acrílico GRANDE 360° Giratório",
+      "titulo_completo": "Organizador de Maquiagem Acrílico GRANDE 360° Giratório",
+      "categoria": "casa-cozinha",
+      "resumo": "Organizador de casa e cozinha para facilitar a rotina, do jeito que aparece na foto da loja.",
+      "preco": 34.96,
+      "preco_de": null,
+      "preco_max": 34.96,
+      "faixa_preco": "R$ 34,96",
+      "link_afiliado": "https://s.shopee.com.br/9Kk5IUKfbm",
+      "link_produto": "https://shopee.com.br/product/1243683750/56705202996",
+      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-820lw-mw8rbu1lvny8f4",
+      "imagem_origem_local": "/work/vitrine/imagens/organizador-de-maquiagem-acrilico-grande-360-gir-56705202996.jpg",
+      "imagem": "imagens/organizador-de-maquiagem-acrilico-grande-360-gir-56705202996.jpg",
+      "fontes": [
+        "api-shopee:Cris/dicasdacris",
+        "historico_pool.json"
+      ],
+      "ts": 1796901468,
+      "vendas": 3257,
+      "visto_em": "2026-12-10T08:17:43-03:00"
+    },
+    {
+      "id": "13432704835",
+      "titulo": "NIVEA Creme Hidratante Lata 145g",
+      "titulo_completo": "NIVEA Creme Hidratante Lata 145g",
+      "categoria": "beleza-organizacao",
+      "resumo": "Item de beleza de beleza para incluir na rotina, com o tamanho e o acabamento da foto da loja.",
+      "preco": 47.61,
+      "preco_de": null,
+      "preco_max": 47.61,
+      "faixa_preco": "R$ 47,61",
+      "link_afiliado": "https://s.shopee.com.br/4qHfwMPmMI",
+      "link_produto": "https://shopee.com.br/product/502619181/13432704835",
+      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-81z1k-meeb6o4j241s19",
+      "imagem_origem_local": "/work/vitrine/imagens/nivea-creme-hidratante-lata-145g-13432704835.jpg",
+      "imagem": "imagens/nivea-creme-hidratante-lata-145g-13432704835.jpg",
+      "fontes": [
+        "api-shopee:Cris/dicasdacris",
+        "historico_pool.json"
+      ],
+      "ts": 1796901588,
+      "vendas": 10351,
+      "visto_em": "2026-12-10T08:17:43-03:00"
+    },
+    {
+      "id": "22494522597",
+      "titulo": "Hidrabene Protetor Solar Facial Clareador FPS 70 50 g",
+      "titulo_completo": "Hidrabene Protetor Solar Facial Clareador FPS 70 50 g",
+      "categoria": "beleza-organizacao",
+      "resumo": "Protetor da linha Hidrabene, no fator e no tamanho que aparecem no anúncio da loja.",
+      "preco": 43.9,
+      "preco_de": null,
+      "preco_max": 43.9,
+      "faixa_preco": "R$ 43,90",
+      "link_afiliado": "https://s.shopee.com.br/qlXAzfLFZ",
+      "link_produto": "https://shopee.com.br/product/988852656/22494522597",
+      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfmkqku38nicaf",
+      "imagem_origem_local": "/work/vitrine/imagens/hidrabene-protetor-solar-facial-clareador-fps-70-22494522597.jpg",
+      "imagem": "imagens/hidrabene-protetor-solar-facial-clareador-fps-70-22494522597.jpg",
+      "fontes": [
+        "api-shopee:Cris/dicasdacris",
+        "historico_pool.json"
+      ],
+      "ts": 1796901579,
+      "vendas": 209,
+      "visto_em": "2026-12-10T08:17:43-03:00"
+    },
+    {
+      "id": "50052464135",
+      "titulo": "Bolsa café baguete espaçosa de ombro estilosa",
+      "titulo_completo": "Bolsa café baguete espaçosa de ombro estilosa",
+      "categoria": "moda-feminina",
+      "resumo": "Acompanha o dia a dia com alça prática e o tamanho que você vê na foto da loja.",
+      "preco": 32.0,
+      "preco_de": null,
+      "preco_max": 32.0,
+      "faixa_preco": "R$ 32,00",
+      "link_afiliado": "https://s.shopee.com.br/1gKIvdLNyQ",
+      "link_produto": "https://shopee.com.br/product/340100214/50052464135",
+      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-820lm-mtfixnuk0qv7f4",
+      "imagem_origem_local": "/work/vitrine/imagens/bolsa-cafe-baguete-espacosa-de-ombro-estilosa-50052464135.jpg",
+      "imagem": "imagens/bolsa-cafe-baguete-espacosa-de-ombro-estilosa-50052464135.jpg",
+      "fontes": [
+        "cache_busca_acessorio.json",
+        "historico_pool.json",
+        "usados.json",
+        "slots/2026-11-24_0930.json"
+      ],
+      "ts": 1796815418,
+      "vendas": 1174,
+      "visto_em": "2026-12-10T08:17:43-03:00"
+    },
+    {
+      "id": "58219469879",
+      "titulo": "Conjunto colar e brinco gota vazada banhado",
+      "titulo_completo": "Conjunto colar e brinco gota vazada banhado",
+      "categoria": "moda-feminina",
+      "resumo": "Um detalhe delicado para fechar o look, no acabamento que aparece na foto da loja.",
+      "preco": 26.99,
+      "preco_de": null,
+      "preco_max": 26.99,
+      "faixa_preco": "R$ 26,99",
+      "link_afiliado": "https://s.shopee.com.br/9fMaSNYBmN",
+      "link_produto": "https://shopee.com.br/product/1580031867/58219469879",
+      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-820l6-mtrog6ifj7k254",
+      "imagem_origem_local": "/work/vitrine/imagens/conjunto-colar-e-brinco-gota-vazada-banhado-58219469879.jpg",
+      "imagem": "imagens/conjunto-colar-e-brinco-gota-vazada-banhado-58219469879.jpg",
+      "fontes": [
+        "cache_busca_acessorio.json",
+        "historico_pool.json",
+        "usados.json",
+        "slots/2026-11-24_2200.json"
+      ],
+      "ts": 1796815418,
+      "vendas": 620,
+      "visto_em": "2026-12-10T08:17:43-03:00"
+    },
+    {
+      "id": "58263059223",
+      "titulo": "Vestido longo elegante 3 marias manga curta",
+      "titulo_completo": "Vestido longo elegante 3 marias manga curta",
+      "categoria": "moda-feminina",
+      "resumo": "Vestido para o dia a dia ou uma ocasião, no caimento que aparece na foto oficial da loja.",
+      "preco": 79.9,
+      "preco_de": null,
+      "preco_max": null,
+      "faixa_preco": "R$ 79,90",
+      "link_afiliado": "https://s.shopee.com.br/6AmvsHCnxs",
+      "link_produto": "",
+      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-820mb-mptqq9px8oowa2",
+      "imagem_origem_local": "/work/vitrine/imagens/vestido-longo-elegante-3-marias-manga-curta-58263059223.jpg",
+      "imagem": "imagens/vestido-longo-elegante-3-marias-manga-curta-58263059223.jpg",
+      "fontes": [
+        "usados.json",
+        "slots/2026-11-28_0600.json",
+        "historico_pool.json"
+      ],
+      "ts": 1796815418,
+      "vendas": 0,
+      "visto_em": "2026-12-10T08:17:43-03:00"
+    },
+    {
+      "id": "58267544480",
+      "titulo": "Conjunto bracelete e anel dourado design orgânico",
+      "titulo_completo": "Conjunto bracelete e anel dourado design orgânico",
+      "categoria": "moda-feminina",
+      "resumo": "Achadinho de moda feminina, no modelo e no caimento que aparecem na foto oficial da loja.",
+      "preco": 26.99,
+      "preco_de": null,
+      "preco_max": null,
+      "faixa_preco": "R$ 26,99",
+      "link_afiliado": "https://s.shopee.com.br/5VXBkSFVVO",
+      "link_produto": "",
+      "imagem_remota": "https://cf.shopee.com.br/file/sg-11134201-8258q-msphlxoy2r5yea",
+      "imagem_origem_local": "/work/vitrine/imagens/conjunto-bracelete-e-anel-dourado-design-organic-58267544480.jpg",
+      "imagem": "imagens/conjunto-bracelete-e-anel-dourado-design-organic-58267544480.jpg",
+      "fontes": [
+        "usados.json",
+        "slots/2026-11-25_2200.json",
+        "historico_pool.json"
+      ],
+      "ts": 1796815418,
+      "vendas": 0,
+      "visto_em": "2026-12-10T08:17:43-03:00"
+    },
+    {
+      "id": "55409621093",
+      "titulo": "Clutch dourada e com strass bolsa de",
+      "titulo_completo": "Clutch dourada e com strass bolsa de",
+      "categoria": "moda-feminina",
+      "resumo": "Acompanha o dia a dia com alça prática e o tamanho que você vê na foto da loja.",
+      "preco": 61.99,
+      "preco_de": null,
+      "preco_max": null,
+      "faixa_preco": "R$ 61,99",
+      "link_afiliado": "https://s.shopee.com.br/2qWLYIkfO2",
+      "link_produto": "",
+      "imagem_remota": "https://cf.shopee.com.br/file/cn-11134207-820l4-mnl7tm2lp62r6f",
+      "imagem_origem_local": "/work/vitrine/imagens/clutch-dourada-e-com-strass-bolsa-de-55409621093.jpg",
+      "imagem": "imagens/clutch-dourada-e-com-strass-bolsa-de-55409621093.jpg",
+      "fontes": [
+        "usados.json",
+        "slots/2026-11-25_0930.json",
+        "historico_pool.json"
+      ],
+      "ts": 1796815418,
+      "vendas": 0,
+      "visto_em": "2026-12-10T08:17:43-03:00"
+    },
+    {
+      "id": "23493907370",
+      "titulo": "Vestido longo elegante casual de feriado adequado",
+      "titulo_completo": "Vestido longo elegante casual de feriado adequado",
+      "categoria": "moda-feminina",
+      "resumo": "Vestido para o dia a dia ou uma ocasião, no caimento que aparece na foto oficial da loja.",
+      "preco": 119.99,
+      "preco_de": null,
+      "preco_max": null,
+      "faixa_preco": "R$ 119,99",
+      "link_afiliado": "https://s.shopee.com.br/1qdsJldyTY",
+      "link_produto": "",
+      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-820lh-mujfgjlhq8023d",
+      "imagem_origem_local": "/work/vitrine/imagens/vestido-longo-elegante-casual-de-feriado-adequad-23493907370.jpg",
+      "imagem": "imagens/vestido-longo-elegante-casual-de-feriado-adequad-23493907370.jpg",
+      "fontes": [
+        "usados.json",
+        "slots/2026-11-25_0600.json",
+        "historico_pool.json"
+      ],
+      "ts": 1796815418,
+      "vendas": 0,
+      "visto_em": "2026-12-10T08:17:43-03:00"
+    },
     {
       "id": "23794353497",
       "titulo": "Mixer elétrico portátil recarregável",
@@ -72,7 +310,7 @@
         "historico_pool.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796815188,
+      "ts": 1796901600,
       "vendas": 16732,
       "visto_em": "2026-12-09T08:16:50-03:00"
     },
@@ -147,8 +385,8 @@
         "historico_pool.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796815259,
-      "vendas": 436,
+      "ts": 1796901683,
+      "vendas": 459,
       "visto_em": "2026-12-09T08:16:50-03:00"
     },
     {
@@ -252,244 +490,6 @@
       "ts": 1796728935,
       "vendas": 0,
       "visto_em": "2026-12-09T08:16:50-03:00"
-    },
-    {
-      "id": "50052464135",
-      "titulo": "Bolsa café baguete espaçosa de ombro estilosa",
-      "titulo_completo": "Bolsa café baguete espaçosa de ombro estilosa",
-      "categoria": "moda-feminina",
-      "resumo": "Acompanha o dia a dia com alça prática e o tamanho que você vê na foto da loja.",
-      "preco": 32.0,
-      "preco_de": null,
-      "preco_max": 32.0,
-      "faixa_preco": "R$ 32,00",
-      "link_afiliado": "https://s.shopee.com.br/1gKIvdLNyQ",
-      "link_produto": "https://shopee.com.br/product/340100214/50052464135",
-      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-820lm-mtfixnuk0qv7f4",
-      "imagem_origem_local": "/work/vitrine/imagens/bolsa-cafe-baguete-espacosa-de-ombro-estilosa-50052464135.jpg",
-      "imagem": "imagens/bolsa-cafe-baguete-espacosa-de-ombro-estilosa-50052464135.jpg",
-      "fontes": [
-        "cache_busca_acessorio.json",
-        "historico_pool.json",
-        "usados.json",
-        "slots/2026-11-24_0930.json"
-      ],
-      "ts": 1796659300,
-      "vendas": 1174,
-      "visto_em": "2026-12-08T08:16:56-03:00"
-    },
-    {
-      "id": "58219469879",
-      "titulo": "Conjunto colar e brinco gota vazada banhado",
-      "titulo_completo": "Conjunto colar e brinco gota vazada banhado",
-      "categoria": "moda-feminina",
-      "resumo": "Um detalhe delicado para fechar o look, no acabamento que aparece na foto da loja.",
-      "preco": 26.99,
-      "preco_de": null,
-      "preco_max": 26.99,
-      "faixa_preco": "R$ 26,99",
-      "link_afiliado": "https://s.shopee.com.br/9fMaSNYBmN",
-      "link_produto": "https://shopee.com.br/product/1580031867/58219469879",
-      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-820l6-mtrog6ifj7k254",
-      "imagem_origem_local": "/work/vitrine/imagens/conjunto-colar-e-brinco-gota-vazada-banhado-58219469879.jpg",
-      "imagem": "imagens/conjunto-colar-e-brinco-gota-vazada-banhado-58219469879.jpg",
-      "fontes": [
-        "cache_busca_acessorio.json",
-        "historico_pool.json",
-        "usados.json",
-        "slots/2026-11-24_2200.json"
-      ],
-      "ts": 1796659300,
-      "vendas": 620,
-      "visto_em": "2026-12-08T08:16:56-03:00"
-    },
-    {
-      "id": "58263059223",
-      "titulo": "Vestido longo elegante 3 marias manga curta",
-      "titulo_completo": "Vestido longo elegante 3 marias manga curta",
-      "categoria": "moda-feminina",
-      "resumo": "Vestido para o dia a dia ou uma ocasião, no caimento que aparece na foto oficial da loja.",
-      "preco": 79.9,
-      "preco_de": null,
-      "preco_max": null,
-      "faixa_preco": "R$ 79,90",
-      "link_afiliado": "https://s.shopee.com.br/6AmvsHCnxs",
-      "link_produto": "",
-      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-820mb-mptqq9px8oowa2",
-      "imagem_origem_local": "/work/vitrine/imagens/vestido-longo-elegante-3-marias-manga-curta-58263059223.jpg",
-      "imagem": "imagens/vestido-longo-elegante-3-marias-manga-curta-58263059223.jpg",
-      "fontes": [
-        "usados.json",
-        "slots/2026-11-28_0600.json",
-        "historico_pool.json"
-      ],
-      "ts": 1796659300,
-      "vendas": 0,
-      "visto_em": "2026-12-08T08:16:56-03:00"
-    },
-    {
-      "id": "58267544480",
-      "titulo": "Conjunto bracelete e anel dourado design orgânico",
-      "titulo_completo": "Conjunto bracelete e anel dourado design orgânico",
-      "categoria": "moda-feminina",
-      "resumo": "Achadinho de moda feminina, no modelo e no caimento que aparecem na foto oficial da loja.",
-      "preco": 26.99,
-      "preco_de": null,
-      "preco_max": null,
-      "faixa_preco": "R$ 26,99",
-      "link_afiliado": "https://s.shopee.com.br/5VXBkSFVVO",
-      "link_produto": "",
-      "imagem_remota": "https://cf.shopee.com.br/file/sg-11134201-8258q-msphlxoy2r5yea",
-      "imagem_origem_local": "/work/vitrine/imagens/conjunto-bracelete-e-anel-dourado-design-organic-58267544480.jpg",
-      "imagem": "imagens/conjunto-bracelete-e-anel-dourado-design-organic-58267544480.jpg",
-      "fontes": [
-        "usados.json",
-        "slots/2026-11-25_2200.json",
-        "historico_pool.json"
-      ],
-      "ts": 1796659300,
-      "vendas": 0,
-      "visto_em": "2026-12-08T08:16:56-03:00"
-    },
-    {
-      "id": "55409621093",
-      "titulo": "Clutch dourada e com strass bolsa de",
-      "titulo_completo": "Clutch dourada e com strass bolsa de",
-      "categoria": "moda-feminina",
-      "resumo": "Acompanha o dia a dia com alça prática e o tamanho que você vê na foto da loja.",
-      "preco": 61.99,
-      "preco_de": null,
-      "preco_max": null,
-      "faixa_preco": "R$ 61,99",
-      "link_afiliado": "https://s.shopee.com.br/2qWLYIkfO2",
-      "link_produto": "",
-      "imagem_remota": "https://cf.shopee.com.br/file/cn-11134207-820l4-mnl7tm2lp62r6f",
-      "imagem_origem_local": "/work/vitrine/imagens/clutch-dourada-e-com-strass-bolsa-de-55409621093.jpg",
-      "imagem": "imagens/clutch-dourada-e-com-strass-bolsa-de-55409621093.jpg",
-      "fontes": [
-        "usados.json",
-        "slots/2026-11-25_0930.json",
-        "historico_pool.json"
-      ],
-      "ts": 1796659300,
-      "vendas": 0,
-      "visto_em": "2026-12-08T08:16:56-03:00"
-    },
-    {
-      "id": "23493907370",
-      "titulo": "Vestido longo elegante casual de feriado adequado",
-      "titulo_completo": "Vestido longo elegante casual de feriado adequado",
-      "categoria": "moda-feminina",
-      "resumo": "Vestido para o dia a dia ou uma ocasião, no caimento que aparece na foto oficial da loja.",
-      "preco": 119.99,
-      "preco_de": null,
-      "preco_max": null,
-      "faixa_preco": "R$ 119,99",
-      "link_afiliado": "https://s.shopee.com.br/1qdsJldyTY",
-      "link_produto": "",
-      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-820lh-mujfgjlhq8023d",
-      "imagem_origem_local": "/work/vitrine/imagens/vestido-longo-elegante-casual-de-feriado-adequad-23493907370.jpg",
-      "imagem": "imagens/vestido-longo-elegante-casual-de-feriado-adequad-23493907370.jpg",
-      "fontes": [
-        "usados.json",
-        "slots/2026-11-25_0600.json",
-        "historico_pool.json"
-      ],
-      "ts": 1796659300,
-      "vendas": 0,
-      "visto_em": "2026-12-08T08:16:56-03:00"
-    },
-    {
-      "id": "56956388310",
-      "titulo": "Porta Ovos 4 Andares Rolante em Plástico para Geladeira",
-      "titulo_completo": "Porta Ovos 4 Andares Rolante em Plástico para Geladeira",
-      "categoria": "casa-cozinha",
-      "resumo": "Encaixa na prateleira e segura os ovos no lugar, sem aquele deslize no fundo da gaveta.",
-      "preco": 13.96,
-      "preco_de": null,
-      "preco_max": 13.96,
-      "faixa_preco": "R$ 13,96",
-      "link_afiliado": "https://s.shopee.com.br/1LhmJiW79Q",
-      "link_produto": "https://shopee.com.br/product/1265597786/56956388310",
-      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-820li-mojqsmvf1w5f0e",
-      "imagem_origem_local": "/work/vitrine/imagens/porta-ovos-4-andares-rolante-em-plastico-para-ge-56956388310.jpg",
-      "imagem": "imagens/porta-ovos-4-andares-rolante-em-plastico-para-ge-56956388310.jpg",
-      "fontes": [
-        "api-shopee:Cris/dicasdacris",
-        "historico_pool.json"
-      ],
-      "ts": 1796815116,
-      "vendas": 7936,
-      "visto_em": "2026-12-06T08:16:42-03:00"
-    },
-    {
-      "id": "56705202996",
-      "titulo": "Organizador de Maquiagem Acrílico GRANDE 360° Giratório",
-      "titulo_completo": "Organizador de Maquiagem Acrílico GRANDE 360° Giratório",
-      "categoria": "casa-cozinha",
-      "resumo": "Organizador de casa e cozinha para facilitar a rotina, do jeito que aparece na foto da loja.",
-      "preco": 34.96,
-      "preco_de": null,
-      "preco_max": 34.96,
-      "faixa_preco": "R$ 34,96",
-      "link_afiliado": "https://s.shopee.com.br/9Kk5IUKfbm",
-      "link_produto": "https://shopee.com.br/product/1243683750/56705202996",
-      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-820lw-mw8rbu1lvny8f4",
-      "imagem_origem_local": "/work/vitrine/imagens/organizador-de-maquiagem-acrilico-grande-360-gir-56705202996.jpg",
-      "imagem": "imagens/organizador-de-maquiagem-acrilico-grande-360-gir-56705202996.jpg",
-      "fontes": [
-        "api-shopee:Cris/dicasdacris",
-        "historico_pool.json"
-      ],
-      "ts": 1796815023,
-      "vendas": 3162,
-      "visto_em": "2026-12-06T08:16:42-03:00"
-    },
-    {
-      "id": "13432704835",
-      "titulo": "NIVEA Creme Hidratante Lata 145g",
-      "titulo_completo": "NIVEA Creme Hidratante Lata 145g",
-      "categoria": "beleza-organizacao",
-      "resumo": "Item de beleza de beleza para incluir na rotina, com o tamanho e o acabamento da foto da loja.",
-      "preco": 47.61,
-      "preco_de": null,
-      "preco_max": 47.61,
-      "faixa_preco": "R$ 47,61",
-      "link_afiliado": "https://s.shopee.com.br/4qHfwMPmMI",
-      "link_produto": "https://shopee.com.br/product/502619181/13432704835",
-      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-81z1k-meeb6o4j241s19",
-      "imagem_origem_local": "/work/vitrine/imagens/nivea-creme-hidratante-lata-145g-13432704835.jpg",
-      "imagem": "imagens/nivea-creme-hidratante-lata-145g-13432704835.jpg",
-      "fontes": [
-        "api-shopee:Cris/dicasdacris",
-        "historico_pool.json"
-      ],
-      "ts": 1796815168,
-      "vendas": 10351,
-      "visto_em": "2026-12-06T08:16:42-03:00"
-    },
-    {
-      "id": "22494522597",
-      "titulo": "Hidrabene Protetor Solar Facial Clareador FPS 70 50 g",
-      "titulo_completo": "Hidrabene Protetor Solar Facial Clareador FPS 70 50 g",
-      "categoria": "beleza-organizacao",
-      "resumo": "Protetor da linha Hidrabene, no fator e no tamanho que aparecem no anúncio da loja.",
-      "preco": 43.9,
-      "preco_de": null,
-      "preco_max": 43.9,
-      "faixa_preco": "R$ 43,90",
-      "link_afiliado": "https://s.shopee.com.br/qlXAzfLFZ",
-      "link_produto": "https://shopee.com.br/product/988852656/22494522597",
-      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfmkqku38nicaf",
-      "imagem_origem_local": "/work/vitrine/imagens/hidrabene-protetor-solar-facial-clareador-fps-70-22494522597.jpg",
-      "imagem": "imagens/hidrabene-protetor-solar-facial-clareador-fps-70-22494522597.jpg",
-      "fontes": [
-        "api-shopee:Cris/dicasdacris",
-        "historico_pool.json"
-      ],
-      "ts": 1796815151,
-      "vendas": 209,
-      "visto_em": "2026-12-06T08:16:42-03:00"
     },
     {
       "id": "22392992790",
@@ -1543,8 +1543,8 @@
         "historico_pool.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796815316,
-      "vendas": 601,
+      "ts": 1796901734,
+      "vendas": 615,
       "visto_em": "2026-11-27T15:34:06-03:00"
     },
     {
@@ -1567,7 +1567,7 @@
         "historico_pool.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796815316,
+      "ts": 1796901734,
       "vendas": 818,
       "visto_em": "2026-11-27T15:34:06-03:00"
     },
@@ -1614,7 +1614,7 @@
         "historico_pool.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796815316,
+      "ts": 1796901734,
       "vendas": 573,
       "visto_em": "2026-11-27T15:34:06-03:00"
     },
@@ -1713,8 +1713,8 @@
         "slots/2026-11-21_2200.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796815316,
-      "vendas": 2088,
+      "ts": 1796901734,
+      "vendas": 2147,
       "visto_em": "2026-11-27T15:34:06-03:00"
     },
     {
@@ -1786,8 +1786,8 @@
         "cache_busca_acessorio_ampliado.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796815316,
-      "vendas": 768,
+      "ts": 1796901734,
+      "vendas": 782,
       "visto_em": "2026-11-27T15:34:06-03:00"
     },
     {
@@ -1810,8 +1810,8 @@
         "historico_pool.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796815316,
-      "vendas": 540,
+      "ts": 1796901734,
+      "vendas": 544,
       "visto_em": "2026-11-27T15:34:06-03:00"
     },
     {
@@ -1835,7 +1835,7 @@
         "cache_busca_acessorio_ampliado.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796815316,
+      "ts": 1796901734,
       "vendas": 413,
       "visto_em": "2026-11-27T15:34:06-03:00"
     },
@@ -1935,7 +1935,7 @@
         "cache_busca_acessorio_ampliado.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796815316,
+      "ts": 1796901734,
       "vendas": 272,
       "visto_em": "2026-11-27T15:34:06-03:00"
     },
@@ -1983,8 +1983,8 @@
         "cache_busca_acessorio_ampliado.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796815316,
-      "vendas": 247,
+      "ts": 1796901734,
+      "vendas": 249,
       "visto_em": "2026-11-27T15:34:06-03:00"
     },
     {
@@ -2054,7 +2054,7 @@
         "historico_pool.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796815316,
+      "ts": 1796901734,
       "vendas": 1044,
       "visto_em": "2026-11-27T15:34:06-03:00"
     },
@@ -2079,7 +2079,7 @@
         "cache_busca_acessorio_ampliado.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796815316,
+      "ts": 1796901734,
       "vendas": 431,
       "visto_em": "2026-11-27T15:34:06-03:00"
     },
@@ -2127,8 +2127,8 @@
         "cache_busca_acessorio_ampliado.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796815410,
-      "vendas": 121,
+      "ts": 1796901846,
+      "vendas": 125,
       "visto_em": "2026-11-27T15:34:06-03:00"
     },
     {
@@ -2152,8 +2152,8 @@
         "cache_busca_acessorio_ampliado.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796815381,
-      "vendas": 1817,
+      "ts": 1796901816,
+      "vendas": 1854,
       "visto_em": "2026-11-27T15:34:06-03:00"
     },
     {
@@ -2505,7 +2505,7 @@
         "cache_busca_acessorio_ampliado.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796815371,
+      "ts": 1796901800,
       "vendas": 85,
       "visto_em": "2026-11-27T15:34:06-03:00"
     },
@@ -2647,8 +2647,8 @@
         "cache_busca_vestido_ampliado.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796728831,
-      "vendas": 779,
+      "ts": 1796901718,
+      "vendas": 804,
       "visto_em": "2026-11-27T15:34:06-03:00"
     },
     {
@@ -2764,8 +2764,8 @@
         "historico_pool.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796728831,
-      "vendas": 538,
+      "ts": 1796901718,
+      "vendas": 542,
       "visto_em": "2026-11-27T15:34:06-03:00"
     },
     {
@@ -2949,8 +2949,8 @@
         "historico_pool.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796728831,
-      "vendas": 5620,
+      "ts": 1796901718,
+      "vendas": 5729,
       "visto_em": "2026-11-27T15:34:06-03:00"
     },
     {
@@ -3301,8 +3301,8 @@
         "historico_pool.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796815311,
-      "vendas": 173,
+      "ts": 1796901730,
+      "vendas": 174,
       "visto_em": "2026-11-27T15:34:06-03:00"
     },
     {
@@ -3326,7 +3326,7 @@
         "historico_pool.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796815405,
+      "ts": 1796901841,
       "vendas": 288,
       "visto_em": "2026-11-27T15:34:06-03:00"
     },
@@ -3375,8 +3375,8 @@
         "historico_pool.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796728819,
-      "vendas": 465,
+      "ts": 1796901708,
+      "vendas": 498,
       "visto_em": "2026-11-27T15:34:06-03:00"
     },
     {
@@ -3400,8 +3400,8 @@
         "historico_pool.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796815405,
-      "vendas": 205,
+      "ts": 1796901841,
+      "vendas": 212,
       "visto_em": "2026-11-27T15:34:06-03:00"
     },
     {
@@ -3449,8 +3449,8 @@
         "historico_pool.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796815264,
-      "vendas": 3182,
+      "ts": 1796901718,
+      "vendas": 3246,
       "visto_em": "2026-11-27T15:34:06-03:00"
     },
     {
@@ -3499,7 +3499,7 @@
         "historico_pool.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796815264,
+      "ts": 1796901718,
       "vendas": 618,
       "visto_em": "2026-11-27T15:34:06-03:00"
     },
@@ -3524,8 +3524,8 @@
         "historico_pool.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796815264,
-      "vendas": 642,
+      "ts": 1796901708,
+      "vendas": 669,
       "visto_em": "2026-11-27T15:34:06-03:00"
     },
     {
@@ -3573,7 +3573,7 @@
         "historico_pool.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796815316,
+      "ts": 1796901734,
       "vendas": 1074,
       "visto_em": "2026-11-28T08:00:32-03:00"
     },
@@ -3669,7 +3669,7 @@
         "historico_pool.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796815316,
+      "ts": 1796901734,
       "vendas": 286,
       "visto_em": "2026-11-28T08:00:32-03:00"
     },
@@ -4169,7 +4169,7 @@
         "historico_pool.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796815323,
+      "ts": 1796901741,
       "vendas": 175,
       "visto_em": "2026-11-28T08:00:33-03:00"
     },
@@ -5744,7 +5744,7 @@
         "historico_pool.json",
         "api-shopee:Cris/dicasdacris"
       ],
-      "ts": 1796815405,
+      "ts": 1796901841,
       "vendas": 162,
       "visto_em": "2026-11-29T08:00:04-03:00"
     },
@@ -9292,8 +9292,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
-      "vendas": 7097,
+      "ts": 1796901468,
+      "vendas": 7227,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -9315,7 +9315,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
+      "ts": 1796901468,
       "vendas": 3496,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -9338,7 +9338,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
+      "ts": 1796901468,
       "vendas": 3078,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -9384,7 +9384,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
+      "ts": 1796901468,
       "vendas": 2905,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -9407,8 +9407,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
-      "vendas": 2931,
+      "ts": 1796901468,
+      "vendas": 3025,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -9430,8 +9430,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
-      "vendas": 2937,
+      "ts": 1796901468,
+      "vendas": 2982,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -9453,7 +9453,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
+      "ts": 1796901468,
       "vendas": 2156,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -9476,7 +9476,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
+      "ts": 1796901468,
       "vendas": 1533,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -9499,8 +9499,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
-      "vendas": 2109,
+      "ts": 1796901468,
+      "vendas": 2119,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -9522,8 +9522,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
-      "vendas": 2255,
+      "ts": 1796901468,
+      "vendas": 2305,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -9545,7 +9545,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
+      "ts": 1796901468,
       "vendas": 1682,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -9568,7 +9568,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
+      "ts": 1796901468,
       "vendas": 1212,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -9591,8 +9591,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
-      "vendas": 1296,
+      "ts": 1796901468,
+      "vendas": 1332,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -9614,7 +9614,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
+      "ts": 1796901468,
       "vendas": 1291,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -9637,7 +9637,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
+      "ts": 1796901468,
       "vendas": 1329,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -9660,8 +9660,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
-      "vendas": 1107,
+      "ts": 1796901468,
+      "vendas": 1123,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -9706,8 +9706,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
-      "vendas": 1180,
+      "ts": 1796901468,
+      "vendas": 1192,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -9729,7 +9729,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
+      "ts": 1796901468,
       "vendas": 1085,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -9752,8 +9752,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
-      "vendas": 967,
+      "ts": 1796901468,
+      "vendas": 979,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -9775,7 +9775,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
+      "ts": 1796901468,
       "vendas": 1107,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -9798,8 +9798,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
-      "vendas": 1010,
+      "ts": 1796901468,
+      "vendas": 1033,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -9821,8 +9821,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
-      "vendas": 927,
+      "ts": 1796901468,
+      "vendas": 937,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -9844,7 +9844,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
+      "ts": 1796901468,
       "vendas": 907,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -9867,7 +9867,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
+      "ts": 1796901468,
       "vendas": 674,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -9890,7 +9890,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
+      "ts": 1796901468,
       "vendas": 798,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -9913,7 +9913,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
+      "ts": 1796901468,
       "vendas": 777,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -9936,7 +9936,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
+      "ts": 1796901468,
       "vendas": 710,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -9959,8 +9959,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
-      "vendas": 659,
+      "ts": 1796901468,
+      "vendas": 662,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -9982,7 +9982,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
+      "ts": 1796901468,
       "vendas": 663,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -10028,7 +10028,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
+      "ts": 1796901468,
       "vendas": 663,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -10051,8 +10051,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
-      "vendas": 715,
+      "ts": 1796901468,
+      "vendas": 742,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -10074,8 +10074,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
-      "vendas": 772,
+      "ts": 1796901468,
+      "vendas": 785,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -10097,8 +10097,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
-      "vendas": 703,
+      "ts": 1796901468,
+      "vendas": 706,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -10120,7 +10120,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
+      "ts": 1796901468,
       "vendas": 729,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -10143,7 +10143,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
+      "ts": 1796901468,
       "vendas": 537,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -10166,8 +10166,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
-      "vendas": 772,
+      "ts": 1796901468,
+      "vendas": 776,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -10212,8 +10212,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
-      "vendas": 715,
+      "ts": 1796901468,
+      "vendas": 718,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -10235,7 +10235,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
+      "ts": 1796901468,
       "vendas": 558,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -10258,7 +10258,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
+      "ts": 1796901468,
       "vendas": 512,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -10281,7 +10281,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
+      "ts": 1796901468,
       "vendas": 544,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -10304,7 +10304,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
+      "ts": 1796901468,
       "vendas": 531,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -10350,8 +10350,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
-      "vendas": 425,
+      "ts": 1796901468,
+      "vendas": 427,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -10373,7 +10373,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815027,
+      "ts": 1796901473,
       "vendas": 125,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -10396,7 +10396,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815033,
+      "ts": 1796901479,
       "vendas": 1236,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -10419,8 +10419,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815033,
-      "vendas": 1809,
+      "ts": 1796901479,
+      "vendas": 1840,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -10442,8 +10442,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815033,
-      "vendas": 862,
+      "ts": 1796901479,
+      "vendas": 878,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -10465,7 +10465,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815033,
+      "ts": 1796901479,
       "vendas": 981,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -10488,8 +10488,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815033,
-      "vendas": 699,
+      "ts": 1796901479,
+      "vendas": 714,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -10511,7 +10511,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815033,
+      "ts": 1796901479,
       "vendas": 476,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -10534,8 +10534,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815033,
-      "vendas": 266,
+      "ts": 1796901479,
+      "vendas": 284,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -10557,7 +10557,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815033,
+      "ts": 1796901479,
       "vendas": 152,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -10580,7 +10580,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815033,
+      "ts": 1796901479,
       "vendas": 156,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -10603,8 +10603,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815033,
-      "vendas": 235,
+      "ts": 1796901479,
+      "vendas": 241,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -10626,7 +10626,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815033,
+      "ts": 1796901479,
       "vendas": 85,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -10649,7 +10649,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815033,
+      "ts": 1796901479,
       "vendas": 97,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -10672,7 +10672,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815033,
+      "ts": 1796901479,
       "vendas": 55,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -10695,7 +10695,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815033,
+      "ts": 1796901479,
       "vendas": 61,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -10718,8 +10718,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815033,
-      "vendas": 110,
+      "ts": 1796901479,
+      "vendas": 118,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -11109,8 +11109,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728663,
-      "vendas": 78,
+      "ts": 1796901525,
+      "vendas": 79,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -11178,7 +11178,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815107,
+      "ts": 1796901532,
       "vendas": 2331,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -11201,7 +11201,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815107,
+      "ts": 1796901532,
       "vendas": 1696,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -11224,8 +11224,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815107,
-      "vendas": 2444,
+      "ts": 1796901532,
+      "vendas": 2498,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -11247,7 +11247,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815107,
+      "ts": 1796901532,
       "vendas": 993,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -11270,7 +11270,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815107,
+      "ts": 1796901532,
       "vendas": 1362,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -11316,7 +11316,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815107,
+      "ts": 1796901532,
       "vendas": 599,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -11339,7 +11339,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815107,
+      "ts": 1796901532,
       "vendas": 1026,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -11385,8 +11385,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815107,
-      "vendas": 264,
+      "ts": 1796901532,
+      "vendas": 272,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -11408,7 +11408,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815107,
+      "ts": 1796901532,
       "vendas": 70,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -11431,7 +11431,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815107,
+      "ts": 1796901532,
       "vendas": 103,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -11454,8 +11454,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815107,
-      "vendas": 231,
+      "ts": 1796901532,
+      "vendas": 235,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -11477,8 +11477,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815107,
-      "vendas": 114,
+      "ts": 1796901532,
+      "vendas": 115,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -11500,7 +11500,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815107,
+      "ts": 1796901532,
       "vendas": 109,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -11523,7 +11523,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815107,
+      "ts": 1796901532,
       "vendas": 100,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -11546,8 +11546,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815107,
-      "vendas": 171,
+      "ts": 1796901532,
+      "vendas": 184,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -11569,8 +11569,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815107,
-      "vendas": 71,
+      "ts": 1796901532,
+      "vendas": 73,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -11592,8 +11592,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815107,
-      "vendas": 51,
+      "ts": 1796901532,
+      "vendas": 52,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -11615,7 +11615,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
+      "ts": 1796901541,
       "vendas": 6547,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -11638,8 +11638,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
-      "vendas": 7701,
+      "ts": 1796901541,
+      "vendas": 7758,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -11661,7 +11661,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
+      "ts": 1796901541,
       "vendas": 4362,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -11684,7 +11684,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
+      "ts": 1796901541,
       "vendas": 5323,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -11707,7 +11707,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
+      "ts": 1796901541,
       "vendas": 3134,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -11730,8 +11730,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
-      "vendas": 3384,
+      "ts": 1796901541,
+      "vendas": 3474,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -11753,7 +11753,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
+      "ts": 1796901541,
       "vendas": 1955,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -11776,7 +11776,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
+      "ts": 1796901541,
       "vendas": 1591,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -11799,8 +11799,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
-      "vendas": 1706,
+      "ts": 1796901541,
+      "vendas": 1742,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -11822,8 +11822,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
-      "vendas": 2729,
+      "ts": 1796901541,
+      "vendas": 2777,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -11845,8 +11845,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
-      "vendas": 1357,
+      "ts": 1796901541,
+      "vendas": 1364,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -11868,7 +11868,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
+      "ts": 1796901541,
       "vendas": 1596,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -11891,8 +11891,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
-      "vendas": 1511,
+      "ts": 1796901541,
+      "vendas": 1532,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -11914,7 +11914,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
+      "ts": 1796901541,
       "vendas": 1279,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -11937,7 +11937,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
+      "ts": 1796901541,
       "vendas": 1333,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -11960,7 +11960,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
+      "ts": 1796901541,
       "vendas": 1059,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -11983,7 +11983,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
+      "ts": 1796901541,
       "vendas": 1093,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -12006,8 +12006,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
-      "vendas": 2194,
+      "ts": 1796901541,
+      "vendas": 2288,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -12029,7 +12029,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
+      "ts": 1796901541,
       "vendas": 1002,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -12052,7 +12052,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
+      "ts": 1796901541,
       "vendas": 870,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -12075,7 +12075,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
+      "ts": 1796901541,
       "vendas": 744,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -12098,8 +12098,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
-      "vendas": 988,
+      "ts": 1796901541,
+      "vendas": 990,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -12121,7 +12121,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
+      "ts": 1796901541,
       "vendas": 922,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -12144,7 +12144,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
+      "ts": 1796901541,
       "vendas": 669,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -12167,8 +12167,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
-      "vendas": 1182,
+      "ts": 1796901541,
+      "vendas": 1232,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -12190,8 +12190,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
-      "vendas": 964,
+      "ts": 1796901541,
+      "vendas": 1004,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -12213,8 +12213,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
-      "vendas": 987,
+      "ts": 1796901541,
+      "vendas": 991,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -12236,7 +12236,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
+      "ts": 1796901541,
       "vendas": 598,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -12259,8 +12259,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
-      "vendas": 651,
+      "ts": 1796901541,
+      "vendas": 665,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -12282,7 +12282,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
+      "ts": 1796901541,
       "vendas": 573,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -12351,7 +12351,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815121,
+      "ts": 1796901547,
       "vendas": 61,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -12374,8 +12374,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815121,
-      "vendas": 88,
+      "ts": 1796901548,
+      "vendas": 95,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -12397,7 +12397,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815121,
+      "ts": 1796901548,
       "vendas": 87,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -12420,7 +12420,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 1036,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -12443,7 +12443,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 709,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -12466,7 +12466,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 398,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -12489,7 +12489,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 552,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -12512,8 +12512,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
-      "vendas": 784,
+      "ts": 1796901552,
+      "vendas": 825,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -12535,8 +12535,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
-      "vendas": 626,
+      "ts": 1796901552,
+      "vendas": 644,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -12558,7 +12558,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 465,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -12581,8 +12581,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
-      "vendas": 848,
+      "ts": 1796901552,
+      "vendas": 874,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -12604,7 +12604,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 238,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -12627,8 +12627,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
-      "vendas": 406,
+      "ts": 1796901552,
+      "vendas": 436,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -12650,7 +12650,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 262,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -12673,7 +12673,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 317,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -12696,8 +12696,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
-      "vendas": 359,
+      "ts": 1796901552,
+      "vendas": 377,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -12719,7 +12719,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 249,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -12742,7 +12742,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 235,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -12765,8 +12765,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
-      "vendas": 210,
+      "ts": 1796901552,
+      "vendas": 213,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -12788,7 +12788,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 229,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -12811,8 +12811,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
-      "vendas": 166,
+      "ts": 1796901552,
+      "vendas": 170,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -12834,8 +12834,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
-      "vendas": 433,
+      "ts": 1796901552,
+      "vendas": 450,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -12857,7 +12857,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 160,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -12880,8 +12880,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
-      "vendas": 321,
+      "ts": 1796901552,
+      "vendas": 324,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -12903,8 +12903,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
-      "vendas": 413,
+      "ts": 1796901552,
+      "vendas": 419,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -12926,8 +12926,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
-      "vendas": 206,
+      "ts": 1796901552,
+      "vendas": 207,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -12949,7 +12949,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 189,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -12972,7 +12972,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 183,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -12995,8 +12995,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
-      "vendas": 306,
+      "ts": 1796901552,
+      "vendas": 322,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -13018,7 +13018,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 157,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -13064,7 +13064,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 103,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -13087,7 +13087,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 119,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -13110,7 +13110,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 58,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -13133,7 +13133,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 134,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -13156,7 +13156,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 101,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -13179,8 +13179,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
-      "vendas": 217,
+      "ts": 1796901552,
+      "vendas": 238,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -13202,7 +13202,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 95,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -13225,7 +13225,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 99,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -13248,7 +13248,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 67,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -13409,7 +13409,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
+      "ts": 1796901570,
       "vendas": 1759,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -13432,7 +13432,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
+      "ts": 1796901570,
       "vendas": 1747,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -13455,7 +13455,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
+      "ts": 1796901570,
       "vendas": 1460,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -13478,8 +13478,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
-      "vendas": 1817,
+      "ts": 1796901570,
+      "vendas": 1848,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -13501,8 +13501,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
-      "vendas": 1813,
+      "ts": 1796901570,
+      "vendas": 1818,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -13524,8 +13524,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
-      "vendas": 1251,
+      "ts": 1796901570,
+      "vendas": 1254,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -13547,8 +13547,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
-      "vendas": 730,
+      "ts": 1796901570,
+      "vendas": 789,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -13570,8 +13570,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
-      "vendas": 1446,
+      "ts": 1796901570,
+      "vendas": 1493,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -13593,8 +13593,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
-      "vendas": 981,
+      "ts": 1796901570,
+      "vendas": 1038,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -13616,8 +13616,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
-      "vendas": 880,
+      "ts": 1796901570,
+      "vendas": 896,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -13639,8 +13639,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
-      "vendas": 1445,
+      "ts": 1796901570,
+      "vendas": 1482,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -13662,8 +13662,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
-      "vendas": 792,
+      "ts": 1796901570,
+      "vendas": 793,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -13685,8 +13685,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
-      "vendas": 849,
+      "ts": 1796901570,
+      "vendas": 865,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -13708,8 +13708,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
-      "vendas": 813,
+      "ts": 1796901570,
+      "vendas": 841,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -13731,7 +13731,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
+      "ts": 1796901570,
       "vendas": 537,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -13754,8 +13754,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
-      "vendas": 629,
+      "ts": 1796901570,
+      "vendas": 647,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -13777,7 +13777,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
+      "ts": 1796901570,
       "vendas": 384,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -13800,8 +13800,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
-      "vendas": 1012,
+      "ts": 1796901570,
+      "vendas": 1111,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -13823,7 +13823,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
+      "ts": 1796901570,
       "vendas": 311,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -13846,7 +13846,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
+      "ts": 1796901570,
       "vendas": 414,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -13869,7 +13869,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
+      "ts": 1796901570,
       "vendas": 494,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -13892,7 +13892,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
+      "ts": 1796901570,
       "vendas": 307,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -13915,7 +13915,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
+      "ts": 1796901570,
       "vendas": 328,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -13938,7 +13938,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
+      "ts": 1796901570,
       "vendas": 290,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -13961,7 +13961,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
+      "ts": 1796901570,
       "vendas": 458,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -13984,7 +13984,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
+      "ts": 1796901570,
       "vendas": 189,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -14007,7 +14007,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
+      "ts": 1796901570,
       "vendas": 162,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -14030,8 +14030,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
-      "vendas": 162,
+      "ts": 1796901570,
+      "vendas": 163,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -14053,7 +14053,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
+      "ts": 1796901570,
       "vendas": 96,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -14076,8 +14076,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
-      "vendas": 475,
+      "ts": 1796901570,
+      "vendas": 495,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -14099,7 +14099,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
+      "ts": 1796901570,
       "vendas": 140,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -14122,7 +14122,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
+      "ts": 1796901570,
       "vendas": 164,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -14145,7 +14145,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
+      "ts": 1796901570,
       "vendas": 172,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -14168,8 +14168,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
-      "vendas": 231,
+      "ts": 1796901570,
+      "vendas": 236,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -14191,7 +14191,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
+      "ts": 1796901570,
       "vendas": 137,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -14214,8 +14214,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
-      "vendas": 128,
+      "ts": 1796901570,
+      "vendas": 131,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -14237,8 +14237,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
-      "vendas": 109,
+      "ts": 1796901570,
+      "vendas": 112,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -14260,7 +14260,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
+      "ts": 1796901570,
       "vendas": 124,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -14283,8 +14283,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
-      "vendas": 73,
+      "ts": 1796901570,
+      "vendas": 79,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -14306,8 +14306,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
-      "vendas": 144,
+      "ts": 1796901570,
+      "vendas": 145,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -14329,7 +14329,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
+      "ts": 1796901570,
       "vendas": 94,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -14352,7 +14352,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
+      "ts": 1796901570,
       "vendas": 95,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -14375,7 +14375,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
+      "ts": 1796901570,
       "vendas": 100,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -14421,8 +14421,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
-      "vendas": 128,
+      "ts": 1796901575,
+      "vendas": 130,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -14467,7 +14467,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815163,
+      "ts": 1796901584,
       "vendas": 73,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -14490,7 +14490,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 1125,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -14513,7 +14513,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
+      "ts": 1796901588,
       "vendas": 8214,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -14536,7 +14536,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
+      "ts": 1796901588,
       "vendas": 8599,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -14559,8 +14559,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
-      "vendas": 7414,
+      "ts": 1796901588,
+      "vendas": 7495,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -14582,7 +14582,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
+      "ts": 1796901588,
       "vendas": 4954,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -14605,7 +14605,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
+      "ts": 1796901588,
       "vendas": 5763,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -14628,7 +14628,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
+      "ts": 1796901588,
       "vendas": 8405,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -14651,7 +14651,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
+      "ts": 1796901588,
       "vendas": 4636,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -14674,8 +14674,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
-      "vendas": 21815,
+      "ts": 1796901588,
+      "vendas": 21845,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -14697,8 +14697,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
-      "vendas": 4314,
+      "ts": 1796901588,
+      "vendas": 4330,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -14720,7 +14720,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
+      "ts": 1796901588,
       "vendas": 4396,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -14766,7 +14766,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
+      "ts": 1796901588,
       "vendas": 3530,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -14789,8 +14789,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
-      "vendas": 6463,
+      "ts": 1796901588,
+      "vendas": 6657,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -14812,7 +14812,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
+      "ts": 1796901588,
       "vendas": 2628,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -14835,7 +14835,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
+      "ts": 1796901588,
       "vendas": 3369,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -14858,8 +14858,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
-      "vendas": 3585,
+      "ts": 1796901588,
+      "vendas": 3599,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -14881,8 +14881,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
-      "vendas": 7568,
+      "ts": 1796901588,
+      "vendas": 7699,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -14904,7 +14904,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
+      "ts": 1796901588,
       "vendas": 1528,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -14950,8 +14950,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
-      "vendas": 2938,
+      "ts": 1796901588,
+      "vendas": 3059,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -14973,7 +14973,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
+      "ts": 1796901588,
       "vendas": 1372,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -14996,8 +14996,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
-      "vendas": 2499,
+      "ts": 1796901588,
+      "vendas": 2556,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -15019,8 +15019,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
-      "vendas": 2488,
+      "ts": 1796901588,
+      "vendas": 2535,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -15042,8 +15042,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
-      "vendas": 3130,
+      "ts": 1796901588,
+      "vendas": 3154,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -15065,8 +15065,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
-      "vendas": 2228,
+      "ts": 1796901588,
+      "vendas": 2271,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -15088,7 +15088,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
+      "ts": 1796901588,
       "vendas": 1221,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -15111,7 +15111,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
+      "ts": 1796901588,
       "vendas": 1838,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -15134,7 +15134,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
+      "ts": 1796901588,
       "vendas": 1489,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -15157,8 +15157,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
-      "vendas": 1839,
+      "ts": 1796901588,
+      "vendas": 1870,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -15180,7 +15180,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
+      "ts": 1796901588,
       "vendas": 1485,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -15203,8 +15203,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
-      "vendas": 1757,
+      "ts": 1796901588,
+      "vendas": 1802,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -15226,7 +15226,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
+      "ts": 1796901588,
       "vendas": 1720,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -15249,7 +15249,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
+      "ts": 1796901588,
       "vendas": 1530,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -15272,7 +15272,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
+      "ts": 1796901588,
       "vendas": 1169,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -15295,8 +15295,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
-      "vendas": 3047,
+      "ts": 1796901588,
+      "vendas": 3104,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -15318,7 +15318,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
+      "ts": 1796901588,
       "vendas": 1469,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -15341,7 +15341,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
+      "ts": 1796901588,
       "vendas": 1303,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -15364,7 +15364,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
+      "ts": 1796901588,
       "vendas": 1163,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -15387,8 +15387,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
-      "vendas": 1238,
+      "ts": 1796901588,
+      "vendas": 1263,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -15410,8 +15410,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
-      "vendas": 1863,
+      "ts": 1796901588,
+      "vendas": 1919,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -15433,7 +15433,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
+      "ts": 1796901588,
       "vendas": 1069,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -15456,8 +15456,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796642318,
-      "vendas": 1663,
+      "ts": 1796901588,
+      "vendas": 1747,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -15479,7 +15479,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
+      "ts": 1796901588,
       "vendas": 1254,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -15502,7 +15502,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
+      "ts": 1796901588,
       "vendas": 1275,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -15525,7 +15525,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728731,
+      "ts": 1796901596,
       "vendas": 73,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -15548,8 +15548,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
-      "vendas": 12353,
+      "ts": 1796901600,
+      "vendas": 12833,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -15571,7 +15571,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
+      "ts": 1796901600,
       "vendas": 10551,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -15594,8 +15594,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
-      "vendas": 8196,
+      "ts": 1796901600,
+      "vendas": 8416,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -15617,8 +15617,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
-      "vendas": 4889,
+      "ts": 1796901600,
+      "vendas": 5017,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -15640,8 +15640,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
-      "vendas": 6706,
+      "ts": 1796901600,
+      "vendas": 6878,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -15663,8 +15663,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
-      "vendas": 7836,
+      "ts": 1796901600,
+      "vendas": 8144,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -15686,7 +15686,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
+      "ts": 1796901600,
       "vendas": 3339,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -15732,7 +15732,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
+      "ts": 1796901600,
       "vendas": 2231,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -15755,8 +15755,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
-      "vendas": 3245,
+      "ts": 1796901600,
+      "vendas": 3271,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -15778,8 +15778,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
-      "vendas": 2476,
+      "ts": 1796901600,
+      "vendas": 2535,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -15801,8 +15801,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
-      "vendas": 2719,
+      "ts": 1796901600,
+      "vendas": 2834,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -15824,8 +15824,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
-      "vendas": 3924,
+      "ts": 1796901600,
+      "vendas": 4140,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -15847,8 +15847,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
-      "vendas": 2184,
+      "ts": 1796901600,
+      "vendas": 2206,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -15870,7 +15870,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
+      "ts": 1796901600,
       "vendas": 1351,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -15893,7 +15893,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
+      "ts": 1796901600,
       "vendas": 1321,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -15916,7 +15916,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
+      "ts": 1796901600,
       "vendas": 1569,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -15939,8 +15939,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
-      "vendas": 2809,
+      "ts": 1796901600,
+      "vendas": 2919,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -15962,8 +15962,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
-      "vendas": 2415,
+      "ts": 1796901600,
+      "vendas": 2499,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -15985,8 +15985,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
-      "vendas": 2307,
+      "ts": 1796901600,
+      "vendas": 2369,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -16008,7 +16008,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
+      "ts": 1796901600,
       "vendas": 1049,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -16031,8 +16031,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
-      "vendas": 1327,
+      "ts": 1796901600,
+      "vendas": 1367,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -16054,8 +16054,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
-      "vendas": 1312,
+      "ts": 1796901600,
+      "vendas": 1343,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -16077,8 +16077,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
-      "vendas": 1242,
+      "ts": 1796901600,
+      "vendas": 1253,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -16100,7 +16100,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
+      "ts": 1796901600,
       "vendas": 648,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -16123,7 +16123,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
+      "ts": 1796901600,
       "vendas": 970,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -16146,8 +16146,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
-      "vendas": 3111,
+      "ts": 1796901600,
+      "vendas": 3285,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -16169,7 +16169,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
+      "ts": 1796901600,
       "vendas": 1096,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -16192,7 +16192,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
+      "ts": 1796901600,
       "vendas": 1261,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -16215,7 +16215,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
+      "ts": 1796901600,
       "vendas": 872,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -16238,8 +16238,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
-      "vendas": 928,
+      "ts": 1796901600,
+      "vendas": 950,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -16261,7 +16261,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
+      "ts": 1796901600,
       "vendas": 795,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -16376,8 +16376,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
-      "vendas": 5504,
+      "ts": 1796901617,
+      "vendas": 5593,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -16399,7 +16399,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
+      "ts": 1796901617,
       "vendas": 2348,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -16422,7 +16422,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
+      "ts": 1796901617,
       "vendas": 1815,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -16445,7 +16445,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
+      "ts": 1796901617,
       "vendas": 1130,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -16468,7 +16468,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
+      "ts": 1796901617,
       "vendas": 1134,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -16491,7 +16491,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
+      "ts": 1796901617,
       "vendas": 1262,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -16514,7 +16514,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
+      "ts": 1796901617,
       "vendas": 654,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -16537,8 +16537,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
-      "vendas": 1255,
+      "ts": 1796901617,
+      "vendas": 1280,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -16560,7 +16560,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
+      "ts": 1796901617,
       "vendas": 1057,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -16583,8 +16583,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
-      "vendas": 935,
+      "ts": 1796901617,
+      "vendas": 958,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -16606,8 +16606,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
-      "vendas": 630,
+      "ts": 1796901617,
+      "vendas": 643,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -16629,8 +16629,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
-      "vendas": 539,
+      "ts": 1796901617,
+      "vendas": 564,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -16652,8 +16652,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
-      "vendas": 1102,
+      "ts": 1796901617,
+      "vendas": 1139,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -16675,7 +16675,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
+      "ts": 1796901617,
       "vendas": 621,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -16698,7 +16698,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
+      "ts": 1796901617,
       "vendas": 576,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -16721,8 +16721,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
-      "vendas": 865,
+      "ts": 1796901617,
+      "vendas": 920,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -16744,7 +16744,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
+      "ts": 1796901617,
       "vendas": 423,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -16767,8 +16767,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
-      "vendas": 701,
+      "ts": 1796901617,
+      "vendas": 727,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -16790,8 +16790,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
-      "vendas": 581,
+      "ts": 1796901617,
+      "vendas": 597,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -16813,7 +16813,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
+      "ts": 1796901617,
       "vendas": 576,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -16836,7 +16836,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
+      "ts": 1796901617,
       "vendas": 372,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -16859,8 +16859,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
-      "vendas": 475,
+      "ts": 1796901617,
+      "vendas": 476,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -16882,7 +16882,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
+      "ts": 1796901617,
       "vendas": 350,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -16905,8 +16905,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
-      "vendas": 798,
+      "ts": 1796901617,
+      "vendas": 805,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -16928,8 +16928,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
-      "vendas": 883,
+      "ts": 1796901617,
+      "vendas": 897,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -16951,7 +16951,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
+      "ts": 1796901617,
       "vendas": 292,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -16974,7 +16974,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
+      "ts": 1796901617,
       "vendas": 226,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -16997,7 +16997,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
+      "ts": 1796901617,
       "vendas": 401,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -17020,7 +17020,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
+      "ts": 1796901617,
       "vendas": 372,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -17043,8 +17043,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
-      "vendas": 389,
+      "ts": 1796901617,
+      "vendas": 403,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -17066,8 +17066,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
-      "vendas": 469,
+      "ts": 1796901617,
+      "vendas": 481,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -17089,8 +17089,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
-      "vendas": 357,
+      "ts": 1796901617,
+      "vendas": 364,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -17135,8 +17135,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
-      "vendas": 376,
+      "ts": 1796901617,
+      "vendas": 387,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -17158,7 +17158,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
+      "ts": 1796901617,
       "vendas": 221,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -17204,7 +17204,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
+      "ts": 1796901617,
       "vendas": 346,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -17227,7 +17227,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
+      "ts": 1796901617,
       "vendas": 245,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -17250,7 +17250,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
+      "ts": 1796901617,
       "vendas": 243,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -17296,7 +17296,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815205,
+      "ts": 1796901652,
       "vendas": 165,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -17319,8 +17319,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
-      "vendas": 3440,
+      "ts": 1796901657,
+      "vendas": 3540,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -17342,8 +17342,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
-      "vendas": 2314,
+      "ts": 1796901657,
+      "vendas": 2405,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -17365,7 +17365,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
+      "ts": 1796901657,
       "vendas": 1695,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -17388,7 +17388,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
+      "ts": 1796901657,
       "vendas": 1349,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -17411,8 +17411,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
-      "vendas": 1320,
+      "ts": 1796901657,
+      "vendas": 1389,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -17434,8 +17434,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
-      "vendas": 1767,
+      "ts": 1796901657,
+      "vendas": 1870,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -17480,8 +17480,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
-      "vendas": 1045,
+      "ts": 1796901657,
+      "vendas": 1071,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -17503,8 +17503,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
-      "vendas": 971,
+      "ts": 1796901657,
+      "vendas": 1050,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -17526,7 +17526,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
+      "ts": 1796901657,
       "vendas": 180,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -17549,8 +17549,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
-      "vendas": 1349,
+      "ts": 1796901657,
+      "vendas": 1479,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -17572,8 +17572,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
-      "vendas": 703,
+      "ts": 1796901657,
+      "vendas": 721,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -17595,8 +17595,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
-      "vendas": 806,
+      "ts": 1796901657,
+      "vendas": 863,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -17618,8 +17618,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
-      "vendas": 688,
+      "ts": 1796901657,
+      "vendas": 728,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -17641,7 +17641,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
+      "ts": 1796901657,
       "vendas": 292,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -17664,7 +17664,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
+      "ts": 1796901657,
       "vendas": 513,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -17687,7 +17687,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
+      "ts": 1796901657,
       "vendas": 524,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -17710,7 +17710,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
+      "ts": 1796901657,
       "vendas": 392,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -17733,8 +17733,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
-      "vendas": 647,
+      "ts": 1796901657,
+      "vendas": 674,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -17756,7 +17756,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
+      "ts": 1796901657,
       "vendas": 380,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -17779,7 +17779,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
+      "ts": 1796901657,
       "vendas": 398,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -17802,7 +17802,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
+      "ts": 1796901657,
       "vendas": 353,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -17825,8 +17825,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
-      "vendas": 609,
+      "ts": 1796901657,
+      "vendas": 638,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -17848,7 +17848,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
+      "ts": 1796901657,
       "vendas": 354,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -17871,8 +17871,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
-      "vendas": 340,
+      "ts": 1796901657,
+      "vendas": 345,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -17894,8 +17894,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
-      "vendas": 655,
+      "ts": 1796901657,
+      "vendas": 782,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -17940,7 +17940,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
+      "ts": 1796901657,
       "vendas": 306,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -17963,8 +17963,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
-      "vendas": 427,
+      "ts": 1796901657,
+      "vendas": 470,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -18009,7 +18009,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
+      "ts": 1796901657,
       "vendas": 319,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -18032,8 +18032,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
-      "vendas": 348,
+      "ts": 1796901657,
+      "vendas": 361,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -18055,8 +18055,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
-      "vendas": 351,
+      "ts": 1796901657,
+      "vendas": 377,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -18078,8 +18078,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
-      "vendas": 353,
+      "ts": 1796901657,
+      "vendas": 373,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -18101,7 +18101,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
+      "ts": 1796901657,
       "vendas": 334,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -18124,7 +18124,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
+      "ts": 1796901657,
       "vendas": 272,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -18147,8 +18147,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
-      "vendas": 285,
+      "ts": 1796901657,
+      "vendas": 288,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -18170,8 +18170,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
-      "vendas": 326,
+      "ts": 1796901657,
+      "vendas": 338,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -18193,7 +18193,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815248,
+      "ts": 1796901662,
       "vendas": 110,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -18216,8 +18216,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815252,
-      "vendas": 1344,
+      "ts": 1796901718,
+      "vendas": 1371,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -18285,8 +18285,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815252,
-      "vendas": 1470,
+      "ts": 1796901718,
+      "vendas": 1540,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -18331,8 +18331,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815252,
-      "vendas": 1157,
+      "ts": 1796901683,
+      "vendas": 1222,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -18354,8 +18354,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815264,
-      "vendas": 611,
+      "ts": 1796901708,
+      "vendas": 619,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -18469,7 +18469,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728819,
+      "ts": 1796901708,
       "vendas": 449,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -18492,8 +18492,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728819,
-      "vendas": 250,
+      "ts": 1796901708,
+      "vendas": 259,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -18515,8 +18515,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728819,
-      "vendas": 269,
+      "ts": 1796901708,
+      "vendas": 281,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -18538,8 +18538,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728819,
-      "vendas": 285,
+      "ts": 1796901708,
+      "vendas": 320,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -18561,8 +18561,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728819,
-      "vendas": 172,
+      "ts": 1796901708,
+      "vendas": 181,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -18584,8 +18584,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728819,
-      "vendas": 204,
+      "ts": 1796901708,
+      "vendas": 207,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -18607,7 +18607,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728819,
+      "ts": 1796901708,
       "vendas": 201,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -18630,7 +18630,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815288,
+      "ts": 1796901713,
       "vendas": 87,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -18653,7 +18653,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728831,
+      "ts": 1796901718,
       "vendas": 870,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -18676,7 +18676,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728831,
+      "ts": 1796901718,
       "vendas": 611,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -18699,8 +18699,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728831,
-      "vendas": 1194,
+      "ts": 1796901718,
+      "vendas": 1303,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -18722,8 +18722,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728831,
-      "vendas": 734,
+      "ts": 1796901718,
+      "vendas": 799,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -18768,8 +18768,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815316,
-      "vendas": 1086,
+      "ts": 1796901734,
+      "vendas": 1097,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -18791,8 +18791,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815316,
-      "vendas": 927,
+      "ts": 1796901734,
+      "vendas": 948,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -18814,7 +18814,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815316,
+      "ts": 1796901734,
       "vendas": 556,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -18837,8 +18837,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815316,
-      "vendas": 510,
+      "ts": 1796901734,
+      "vendas": 526,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -18860,8 +18860,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815316,
-      "vendas": 359,
+      "ts": 1796901734,
+      "vendas": 364,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -18906,8 +18906,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815316,
-      "vendas": 317,
+      "ts": 1796901734,
+      "vendas": 321,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -18929,8 +18929,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815316,
-      "vendas": 552,
+      "ts": 1796901734,
+      "vendas": 586,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -18952,7 +18952,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815316,
+      "ts": 1796901734,
       "vendas": 204,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -18975,7 +18975,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815316,
+      "ts": 1796901734,
       "vendas": 251,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -18998,8 +18998,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815316,
-      "vendas": 364,
+      "ts": 1796901734,
+      "vendas": 385,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -19021,8 +19021,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815316,
-      "vendas": 224,
+      "ts": 1796901734,
+      "vendas": 226,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
     {
@@ -19044,7 +19044,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815316,
+      "ts": 1796901734,
       "vendas": 180,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -19159,7 +19159,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815381,
+      "ts": 1796901816,
       "vendas": 203,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -19205,7 +19205,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815371,
+      "ts": 1796901800,
       "vendas": 132,
       "visto_em": "2026-12-02T18:33:59-03:00"
     },
@@ -19251,7 +19251,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 2222,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
@@ -19274,8 +19274,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
-      "vendas": 1714,
+      "ts": 1796901579,
+      "vendas": 1717,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
     {
@@ -19297,7 +19297,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 688,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
@@ -19320,7 +19320,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 699,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
@@ -19343,7 +19343,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 962,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
@@ -19366,8 +19366,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
-      "vendas": 1001,
+      "ts": 1796901579,
+      "vendas": 1024,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
     {
@@ -19389,8 +19389,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
-      "vendas": 762,
+      "ts": 1796901579,
+      "vendas": 771,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
     {
@@ -19412,7 +19412,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 681,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
@@ -19435,7 +19435,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 377,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
@@ -19458,7 +19458,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 638,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
@@ -19481,7 +19481,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 457,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
@@ -19504,7 +19504,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 377,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
@@ -19550,7 +19550,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 287,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
@@ -19573,7 +19573,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 251,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
@@ -19596,7 +19596,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 219,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
@@ -19642,8 +19642,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
-      "vendas": 283,
+      "ts": 1796901579,
+      "vendas": 296,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
     {
@@ -19665,7 +19665,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 204,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
@@ -19688,7 +19688,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 161,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
@@ -19711,8 +19711,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
-      "vendas": 201,
+      "ts": 1796901579,
+      "vendas": 203,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
     {
@@ -19734,7 +19734,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 175,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
@@ -19780,7 +19780,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 107,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
@@ -19803,8 +19803,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
-      "vendas": 270,
+      "ts": 1796901579,
+      "vendas": 272,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
     {
@@ -19826,7 +19826,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 167,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
@@ -19849,8 +19849,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
-      "vendas": 113,
+      "ts": 1796901579,
+      "vendas": 116,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
     {
@@ -19895,7 +19895,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 176,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
@@ -19941,7 +19941,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 118,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
@@ -19964,7 +19964,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 111,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
@@ -19987,7 +19987,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 117,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
@@ -20010,7 +20010,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 128,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
@@ -20033,7 +20033,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 102,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
@@ -20056,7 +20056,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 111,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
@@ -20079,8 +20079,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
-      "vendas": 184,
+      "ts": 1796901579,
+      "vendas": 190,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
     {
@@ -20125,7 +20125,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 109,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
@@ -20148,7 +20148,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 118,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
@@ -20171,7 +20171,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 80,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
@@ -20194,8 +20194,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
-      "vendas": 108,
+      "ts": 1796901579,
+      "vendas": 109,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
     {
@@ -20240,8 +20240,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
-      "vendas": 103,
+      "ts": 1796901579,
+      "vendas": 106,
       "visto_em": "2026-12-02T18:48:41-03:00"
     },
     {
@@ -20309,8 +20309,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
-      "vendas": 191,
+      "ts": 1796901579,
+      "vendas": 197,
       "visto_em": "2026-12-03T08:22:09-03:00"
     },
     {
@@ -20378,8 +20378,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
-      "vendas": 2712,
+      "ts": 1796901600,
+      "vendas": 2713,
       "visto_em": "2026-12-03T08:22:09-03:00"
     },
     {
@@ -20401,7 +20401,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
+      "ts": 1796901600,
       "vendas": 1062,
       "visto_em": "2026-12-03T08:22:09-03:00"
     },
@@ -20493,7 +20493,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
+      "ts": 1796901541,
       "vendas": 1726,
       "visto_em": "2026-12-04T08:22:10-03:00"
     },
@@ -20516,7 +20516,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 3524,
       "visto_em": "2026-12-04T08:22:10-03:00"
     },
@@ -20539,7 +20539,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 930,
       "visto_em": "2026-12-04T08:22:10-03:00"
     },
@@ -20562,7 +20562,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 391,
       "visto_em": "2026-12-04T08:22:10-03:00"
     },
@@ -20585,7 +20585,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 188,
       "visto_em": "2026-12-04T08:22:10-03:00"
     },
@@ -20608,7 +20608,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 181,
       "visto_em": "2026-12-04T08:22:10-03:00"
     },
@@ -20654,7 +20654,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 605,
       "visto_em": "2026-12-04T08:22:10-03:00"
     },
@@ -20700,8 +20700,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728731,
-      "vendas": 74,
+      "ts": 1796901596,
+      "vendas": 83,
       "visto_em": "2026-12-04T08:22:10-03:00"
     },
     {
@@ -20723,7 +20723,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
+      "ts": 1796901600,
       "vendas": 11398,
       "visto_em": "2026-12-04T08:22:10-03:00"
     },
@@ -20746,8 +20746,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
-      "vendas": 3424,
+      "ts": 1796901600,
+      "vendas": 3494,
       "visto_em": "2026-12-04T08:22:10-03:00"
     },
     {
@@ -20769,7 +20769,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
+      "ts": 1796901600,
       "vendas": 1509,
       "visto_em": "2026-12-04T08:22:10-03:00"
     },
@@ -20792,8 +20792,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815188,
-      "vendas": 1893,
+      "ts": 1796901600,
+      "vendas": 1945,
       "visto_em": "2026-12-04T08:22:10-03:00"
     },
     {
@@ -20815,8 +20815,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
-      "vendas": 401,
+      "ts": 1796901617,
+      "vendas": 408,
       "visto_em": "2026-12-04T08:22:10-03:00"
     },
     {
@@ -20884,8 +20884,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815023,
-      "vendas": 2897,
+      "ts": 1796901468,
+      "vendas": 2926,
       "visto_em": "2026-12-05T08:22:13-03:00"
     },
     {
@@ -20907,8 +20907,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796642220,
-      "vendas": 51,
+      "ts": 1796901479,
+      "vendas": 52,
       "visto_em": "2026-12-05T08:22:13-03:00"
     },
     {
@@ -20930,7 +20930,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 219,
       "visto_em": "2026-12-05T08:22:13-03:00"
     },
@@ -20953,7 +20953,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 192,
       "visto_em": "2026-12-05T08:22:13-03:00"
     },
@@ -20976,8 +20976,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
-      "vendas": 276,
+      "ts": 1796901617,
+      "vendas": 282,
       "visto_em": "2026-12-05T08:22:13-03:00"
     },
     {
@@ -20999,7 +20999,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815196,
+      "ts": 1796901617,
       "vendas": 288,
       "visto_em": "2026-12-05T08:22:13-03:00"
     },
@@ -21022,7 +21022,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
+      "ts": 1796901657,
       "vendas": 216,
       "visto_em": "2026-12-05T08:22:13-03:00"
     },
@@ -21091,8 +21091,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815116,
-      "vendas": 3785,
+      "ts": 1796901541,
+      "vendas": 3946,
       "visto_em": "2026-12-07T08:22:08-03:00"
     },
     {
@@ -21114,7 +21114,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815151,
+      "ts": 1796901579,
       "vendas": 77,
       "visto_em": "2026-12-07T08:22:08-03:00"
     },
@@ -21137,8 +21137,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815163,
-      "vendas": 84,
+      "ts": 1796901584,
+      "vendas": 88,
       "visto_em": "2026-12-07T08:22:08-03:00"
     },
     {
@@ -21160,7 +21160,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
+      "ts": 1796901588,
       "vendas": 621,
       "visto_em": "2026-12-07T08:22:08-03:00"
     },
@@ -21206,7 +21206,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796728789,
+      "ts": 1796901657,
       "vendas": 212,
       "visto_em": "2026-12-07T08:22:08-03:00"
     },
@@ -21229,8 +21229,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815311,
-      "vendas": 54,
+      "ts": 1796901730,
+      "vendas": 58,
       "visto_em": "2026-12-07T08:22:08-03:00"
     },
     {
@@ -21298,7 +21298,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815132,
+      "ts": 1796901552,
       "vendas": 317,
       "visto_em": "2026-12-08T08:22:14-03:00"
     },
@@ -21321,7 +21321,7 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815140,
+      "ts": 1796901570,
       "vendas": 92,
       "visto_em": "2026-12-08T08:22:14-03:00"
     },
@@ -21344,8 +21344,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815168,
-      "vendas": 3936,
+      "ts": 1796901588,
+      "vendas": 4068,
       "visto_em": "2026-12-08T08:22:14-03:00"
     },
     {
@@ -21390,8 +21390,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815288,
-      "vendas": 59,
+      "ts": 1796901713,
+      "vendas": 64,
       "visto_em": "2026-12-08T08:22:14-03:00"
     },
     {
@@ -21413,8 +21413,8 @@
         "api-shopee:Cris/dicasdacris",
         "historico_pool.json"
       ],
-      "ts": 1796815316,
-      "vendas": 206,
+      "ts": 1796901734,
+      "vendas": 208,
       "visto_em": "2026-12-08T08:22:14-03:00"
     },
     {
@@ -21433,9 +21433,10 @@
       "imagem_origem_local": "",
       "imagem": "",
       "fontes": [
-        "api-shopee:Cris/dicasdacris"
+        "api-shopee:Cris/dicasdacris",
+        "historico_pool.json"
       ],
-      "ts": 1796815023,
+      "ts": 1796901468,
       "vendas": 548,
       "visto_em": "2026-12-09T08:23:37-03:00"
     },
@@ -21455,10 +21456,11 @@
       "imagem_origem_local": "",
       "imagem": "",
       "fontes": [
-        "api-shopee:Cris/dicasdacris"
+        "api-shopee:Cris/dicasdacris",
+        "historico_pool.json"
       ],
-      "ts": 1796815023,
-      "vendas": 467,
+      "ts": 1796901468,
+      "vendas": 473,
       "visto_em": "2026-12-09T08:23:37-03:00"
     },
     {
@@ -21477,7 +21479,8 @@
       "imagem_origem_local": "",
       "imagem": "",
       "fontes": [
-        "api-shopee:Cris/dicasdacris"
+        "api-shopee:Cris/dicasdacris",
+        "historico_pool.json"
       ],
       "ts": 1796815168,
       "vendas": 1609,
@@ -21499,23 +21502,134 @@
       "imagem_origem_local": "",
       "imagem": "",
       "fontes": [
-        "api-shopee:Cris/dicasdacris"
+        "api-shopee:Cris/dicasdacris",
+        "historico_pool.json"
       ],
       "ts": 1796815205,
       "vendas": 51,
       "visto_em": "2026-12-09T08:23:37-03:00"
+    },
+    {
+      "id": "23598322577",
+      "titulo": "Kit Skin Care Vitamina C Dermachem Sérum + Sabonete Uniformiza",
+      "titulo_completo": "Kit Skin Care Vitamina C Dermachem Sérum + Sabonete Uniformiza o Tom da Pele Rotina Facial Completa",
+      "categoria": "beleza-organizacao",
+      "resumo": "Kit de beleza para incluir na rotina, com o tamanho e o acabamento da foto da loja.",
+      "preco": 26.9,
+      "preco_de": null,
+      "preco_max": 26.9,
+      "faixa_preco": "R$ 26,90",
+      "link_afiliado": "https://s.shopee.com.br/W8ssS4MvC",
+      "link_produto": "https://shopee.com.br/product/613224011/23598322577",
+      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-820m6-mm661pgmh0qo58",
+      "imagem_origem_local": "",
+      "imagem": "",
+      "fontes": [
+        "api-shopee:Cris/dicasdacris"
+      ],
+      "ts": 1796901570,
+      "vendas": 136,
+      "visto_em": "2026-12-10T08:24:14-03:00"
+    },
+    {
+      "id": "23891698678",
+      "titulo": "Kit Skin Care Clareador Vitamina C Dermachem Autocuidado",
+      "titulo_completo": "Kit Skin Care Clareador Vitamina C Dermachem Autocuidado Limpeza Facial Sabonete Esfoliante Serum",
+      "categoria": "beleza-organizacao",
+      "resumo": "Kit de beleza para incluir na rotina, com o tamanho e o acabamento da foto da loja.",
+      "preco": 34.97,
+      "preco_de": null,
+      "preco_max": 34.97,
+      "faixa_preco": "R$ 34,97",
+      "link_afiliado": "https://s.shopee.com.br/8AYK0XbBMu",
+      "link_produto": "https://shopee.com.br/product/520480569/23891698678",
+      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-820lq-mnc7w3g7pj446d",
+      "imagem_origem_local": "",
+      "imagem": "",
+      "fontes": [
+        "api-shopee:Cris/dicasdacris"
+      ],
+      "ts": 1796901570,
+      "vendas": 104,
+      "visto_em": "2026-12-10T08:24:14-03:00"
+    },
+    {
+      "id": "23391696181",
+      "titulo": "Protetor Solar Renew Com Cor FPS 50 Avon 40g Efeito Matificante",
+      "titulo_completo": "Protetor Solar Renew Com Cor FPS 50 Avon 40g Efeito Matificante",
+      "categoria": "beleza-organizacao",
+      "resumo": "Item de beleza de beleza para incluir na rotina, com o tamanho e o acabamento da foto da loja.",
+      "preco": 46.9,
+      "preco_de": null,
+      "preco_max": 61.9,
+      "faixa_preco": "R$ 46,90 a R$ 61,90",
+      "link_afiliado": "https://s.shopee.com.br/3qPKqaVHCk",
+      "link_produto": "https://shopee.com.br/product/299034855/23391696181",
+      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-7qukw-liunsm3uqgtsca",
+      "imagem_origem_local": "",
+      "imagem": "",
+      "fontes": [
+        "api-shopee:Cris/dicasdacris"
+      ],
+      "ts": 1796901579,
+      "vendas": 95,
+      "visto_em": "2026-12-10T08:24:14-03:00"
+    },
+    {
+      "id": "23596188804",
+      "titulo": "Kit Actine Darrow Gel de Limpeza 140g e Ganhe Gel de Limpeza 40g",
+      "titulo_completo": "Kit Actine Darrow Gel de Limpeza 140g e Ganhe Gel de Limpeza 40g",
+      "categoria": "beleza-organizacao",
+      "resumo": "Kit de beleza para incluir na rotina, com o tamanho e o acabamento da foto da loja.",
+      "preco": 37.99,
+      "preco_de": null,
+      "preco_max": 37.99,
+      "faixa_preco": "R$ 37,99",
+      "link_afiliado": "https://s.shopee.com.br/907R06fvuS",
+      "link_produto": "https://shopee.com.br/product/893869193/23596188804",
+      "imagem_remota": "https://cf.shopee.com.br/file/sg-11134201-825ac-mt9701b82nlt35",
+      "imagem_origem_local": "",
+      "imagem": "",
+      "fontes": [
+        "api-shopee:Cris/dicasdacris"
+      ],
+      "ts": 1796901600,
+      "vendas": 1191,
+      "visto_em": "2026-12-10T08:24:14-03:00"
+    },
+    {
+      "id": "14434623349",
+      "titulo": "Vestido Chamise Camisão Midi Moda Evangélica Básico Social",
+      "titulo_completo": "Vestido Chamise Camisão Midi Moda Evangélica Básico Social Moda Feminina",
+      "categoria": "moda-feminina",
+      "resumo": "Vestido para o dia a dia ou uma ocasião, no caimento que aparece na foto oficial da loja.",
+      "preco": 49.99,
+      "preco_de": null,
+      "preco_max": 49.99,
+      "faixa_preco": "R$ 49,99",
+      "link_afiliado": "https://s.shopee.com.br/80EtoOkyal",
+      "link_produto": "https://shopee.com.br/product/313700165/14434623349",
+      "imagem_remota": "https://cf.shopee.com.br/file/06e8268ff924890c843abd54342ae7ad",
+      "imagem_origem_local": "",
+      "imagem": "",
+      "fontes": [
+        "api-shopee:Cris/dicasdacris"
+      ],
+      "ts": 1796901713,
+      "vendas": 55,
+      "visto_em": "2026-12-10T08:24:14-03:00"
     }
   ],
   "ultimos_publicados": [
-    "56956388310",
-    "56705202996",
-    "13432704835",
-    "22494522597",
-    "50052464135",
-    "58219469879",
-    "58263059223",
-    "58267544480",
-    "55409621093",
-    "23493907370"
+    "23794353497",
+    "58258562285",
+    "58264684239",
+    "elseve-glycolic-gloss-400ml",
+    "22993817264",
+    "23798891761",
+    "42328771171",
+    "58214472436",
+    "48717239831",
+    "58266616477"
   ]
 }
