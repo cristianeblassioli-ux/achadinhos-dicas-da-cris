@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-12T08:36:49-03:00",
+ "atualizado_em": "2026-12-17T09:28:39-03:00",
  "indexavel": true,
  "versao_site": "guias_v2",
  "total_itens": 32,
@@ -21,6 +21,7 @@
   "melhores-vestidos-longos.html",
   "melhores-vestidos-de-festa.html",
   "melhores-bolsas-de-ombro.html",
+  "melhores-conjuntos-femininos.html",
   "autora/",
   "como-avaliamos.html",
   "correcoes.html"
@@ -37,7 +38,7 @@
    "slug": "melhores-calcas-femininas",
    "titulo": "As 10 melhores calças femininas de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-02T21:43:36-03:00",
-   "atualizado_em": "2026-12-12T08:36:23-03:00",
+   "atualizado_em": "2026-12-17T09:28:24-03:00",
    "itens": [
     {
      "id": "d94fdda036",
@@ -48,28 +49,36 @@
      "shopee_preco": 38.9
     },
     {
+     "id": "5e7a230595",
+     "titulo": "Calça Legging Lupo Max Feminino Academia Cintura Alta Treino",
+     "ml_link": "https://meli.la/1xVZ1Rs",
+     "shopee_link": "https://s.shopee.com.br/40iRwwoEpQ",
+     "ml_preco": 129.12,
+     "shopee_preco": 69.9
+    },
+    {
      "id": "8225ce9759",
      "titulo": "Calça Jeans Flare Feminina Cintura Alta Com Elastano",
      "ml_link": "https://meli.la/25RDqEg",
      "shopee_link": "https://s.shopee.com.br/1W1DwLFKqu",
-     "ml_preco": 59.9,
+     "ml_preco": 69.99,
      "shopee_preco": 49.59
-    },
-    {
-     "id": "f6857a5865",
-     "titulo": "Calça Cargo Feminina Wide Leg Cintura Alta Jeans Stillger",
-     "ml_link": "https://meli.la/2m6i3eG",
-     "shopee_link": "https://s.shopee.com.br/1BONXYGiTV",
-     "ml_preco": 65.77,
-     "shopee_preco": 54.9
     },
     {
      "id": "8bd46fe3b4",
      "titulo": "Calça Alfaiataria Feminina Wide Leg Social Cintura Alta",
      "ml_link": "https://meli.la/1kZQq5q",
      "shopee_link": "https://s.shopee.com.br/4LLPJNQWSk",
-     "ml_preco": 41.57,
+     "ml_preco": 41.79,
      "shopee_preco": 34.9
+    },
+    {
+     "id": "f6857a5865",
+     "titulo": "Calça Cargo Feminina Wide Leg Cintura Alta Jeans Stillger",
+     "ml_link": "https://meli.la/2m6i3eG",
+     "shopee_link": "https://s.shopee.com.br/1BONXYGiTV",
+     "ml_preco": 62.99,
+     "shopee_preco": 54.9
     },
     {
      "id": "36b743efbe",
@@ -110,14 +119,6 @@
      "shopee_link": "https://s.shopee.com.br/4VeHqYFJFH",
      "ml_preco": null,
      "shopee_preco": 54.9
-    },
-    {
-     "id": "621cca86ee",
-     "titulo": "Lovito Calça Feminina Aladin Balloon em Chiffon",
-     "ml_link": null,
-     "shopee_link": "https://s.shopee.com.br/3LSKSPJkc4",
-     "ml_preco": null,
-     "shopee_preco": 54.9
     }
    ]
   },
@@ -126,8 +127,16 @@
    "slug": "melhores-bolsas-femininas",
    "titulo": "As 10 melhores bolsas femininas de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-03T08:31:16-03:00",
-   "atualizado_em": "2026-12-12T08:36:23-03:00",
+   "atualizado_em": "2026-12-17T09:28:24-03:00",
    "itens": [
+    {
+     "id": "38fe17c362",
+     "titulo": "Bolsa Feminina Baguete Média De Ombro Estilosa Casual",
+     "ml_link": "https://meli.la/2SMhmKn",
+     "shopee_link": "https://s.shopee.com.br/1gKIvdLNyQ",
+     "ml_preco": 39.9,
+     "shopee_preco": 32.0
+    },
     {
      "id": "55a6b5bb11",
      "titulo": "Bolsa Feminina Baguete De Ombro Com Detalhes Em Dourado",
@@ -135,14 +144,6 @@
      "shopee_link": "https://s.shopee.com.br/W8gkUFDNS",
      "ml_preco": 32.21,
      "shopee_preco": 34.0
-    },
-    {
-     "id": "eecd633549",
-     "titulo": "Bolsa Feminina Baguete Média De Ombro Estilosa Casual",
-     "ml_link": "https://meli.la/2SMhmKn",
-     "shopee_link": "https://s.shopee.com.br/5fqf8zPxOu",
-     "ml_preco": 39.9,
-     "shopee_preco": 39.15
     },
     {
      "id": "eaa7c7de20",
@@ -215,7 +216,7 @@
    "slug": "melhores-calcas-wide-leg",
    "titulo": "As 6 melhores calças wide leg de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-04T08:33:30-03:00",
-   "atualizado_em": "2026-12-12T08:36:23-03:00",
+   "atualizado_em": "2026-12-17T09:28:24-03:00",
    "itens": [
     {
      "id": "d94fdda036",
@@ -226,20 +227,20 @@
      "shopee_preco": 38.9
     },
     {
-     "id": "f6857a5865",
-     "titulo": "Calça Cargo Feminina Wide Leg Cintura Alta Jeans Stillger",
-     "ml_link": "https://meli.la/2m6i3eG",
-     "shopee_link": "https://s.shopee.com.br/1BONXYGiTV",
-     "ml_preco": 65.77,
-     "shopee_preco": 54.9
-    },
-    {
      "id": "8bd46fe3b4",
      "titulo": "Calça Alfaiataria Feminina Wide Leg Social Cintura Alta",
      "ml_link": "https://meli.la/1kZQq5q",
      "shopee_link": "https://s.shopee.com.br/4LLPJNQWSk",
-     "ml_preco": 41.57,
+     "ml_preco": 41.79,
      "shopee_preco": 34.9
+    },
+    {
+     "id": "f6857a5865",
+     "titulo": "Calça Cargo Feminina Wide Leg Cintura Alta Jeans Stillger",
+     "ml_link": "https://meli.la/2m6i3eG",
+     "shopee_link": "https://s.shopee.com.br/1BONXYGiTV",
+     "ml_preco": 62.99,
+     "shopee_preco": 54.9
     },
     {
      "id": "ff7ff7084a",
@@ -254,7 +255,7 @@
      "titulo": "Calça Jeans Feminina Wide Leg Cintura Alta Cargo Pantalona",
      "ml_link": "https://meli.la/2Fn1SQa",
      "shopee_link": null,
-     "ml_preco": 61.0,
+     "ml_preco": 67.9,
      "shopee_preco": null
     },
     {
@@ -272,7 +273,7 @@
    "slug": "melhores-calcas-jeans-femininas",
    "titulo": "As 10 melhores calças jeans femininas de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-05T08:34:32-03:00",
-   "atualizado_em": "2026-12-12T08:36:23-03:00",
+   "atualizado_em": "2026-12-17T09:28:24-03:00",
    "itens": [
     {
      "id": "d94fdda036",
@@ -287,7 +288,7 @@
      "titulo": "Calça Jeans Flare Feminina Cintura Alta Com Elastano",
      "ml_link": "https://meli.la/25RDqEg",
      "shopee_link": "https://s.shopee.com.br/1W1DwLFKqu",
-     "ml_preco": 59.9,
+     "ml_preco": 69.99,
      "shopee_preco": 49.59
     },
     {
@@ -295,7 +296,7 @@
      "titulo": "Calça Cargo Feminina Wide Leg Cintura Alta Jeans Stillger",
      "ml_link": "https://meli.la/2m6i3eG",
      "shopee_link": "https://s.shopee.com.br/1BONXYGiTV",
-     "ml_preco": 65.77,
+     "ml_preco": 62.99,
      "shopee_preco": 54.9
     },
     {
@@ -315,19 +316,19 @@
      "shopee_preco": 55.9
     },
     {
-     "id": "95d52dd44a",
-     "titulo": "Calça Jeans Mom Stillger Feminina Cintura Alta Cor Clara",
-     "ml_link": "https://meli.la/2zj8YyS",
-     "shopee_link": null,
-     "ml_preco": 57.13,
-     "shopee_preco": null
-    },
-    {
      "id": "87bcf43a27",
      "titulo": "Calça Mom Jeans Feminina Cintura Alta Marmorizada",
      "ml_link": "https://meli.la/1UM9EnY",
      "shopee_link": null,
-     "ml_preco": 59.99,
+     "ml_preco": 57.99,
+     "shopee_preco": null
+    },
+    {
+     "id": "95d52dd44a",
+     "titulo": "Calça Jeans Mom Stillger Feminina Cintura Alta Cor Clara",
+     "ml_link": "https://meli.la/2zj8YyS",
+     "shopee_link": null,
+     "ml_preco": 58.9,
      "shopee_preco": null
     },
     {
@@ -335,7 +336,7 @@
      "titulo": "Calça Jeans Feminina Wide Leg Cintura Alta Cargo Pantalona",
      "ml_link": "https://meli.la/2Fn1SQa",
      "shopee_link": null,
-     "ml_preco": 61.0,
+     "ml_preco": 67.9,
      "shopee_preco": null
     },
     {
@@ -361,16 +362,8 @@
    "slug": "melhores-vestidos-femininos",
    "titulo": "Os 10 melhores vestidos femininos de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-06T08:33:37-03:00",
-   "atualizado_em": "2026-12-12T08:36:23-03:00",
+   "atualizado_em": "2026-12-17T09:28:24-03:00",
    "itens": [
-    {
-     "id": "26fdbdd8e1",
-     "titulo": "Vestido Longo Tule Brilho Com Manga E Fenda Casamento",
-     "ml_link": "https://meli.la/2H1Fb5q",
-     "shopee_link": "https://s.shopee.com.br/8pnoffMFuF",
-     "ml_preco": 125.0,
-     "shopee_preco": 144.5
-    },
     {
      "id": "30b29eff19",
      "titulo": "Vestido Vermelho Liso Babado Natal Aniversário Festa Batizado",
@@ -396,12 +389,36 @@
      "shopee_preco": 39.9
     },
     {
+     "id": "e87e5ff99c",
+     "titulo": "Vestido Feminino Midi Rodado Evangélico Larissa",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/2gDQcAUDgA",
+     "ml_preco": null,
+     "shopee_preco": 41.99
+    },
+    {
      "id": "6d82eb12ce",
      "titulo": "Vestido feminino longo floral com alça regulável e costas",
      "ml_link": null,
      "shopee_link": "https://s.shopee.com.br/2La7mIRse0",
      "ml_preco": null,
      "shopee_preco": 42.5
+    },
+    {
+     "id": "b45bb66505",
+     "titulo": "Camisão Vestido Blusão Feminino Moda Blogueira moda evangelica",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/9fNAx819Bc",
+     "ml_preco": null,
+     "shopee_preco": 42.66
+    },
+    {
+     "id": "5b005acdaf",
+     "titulo": "Vestido Feminino Evasê Solto Midi em Crepe Moda Evangélica",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/9V3kkg119u",
+     "ml_preco": null,
+     "shopee_preco": 43.99
     },
     {
      "id": "a3a29cf55d",
@@ -412,36 +429,20 @@
      "shopee_preco": 44.49
     },
     {
-     "id": "6b5844ad67",
-     "titulo": "Vestido Feminino Longo de Alças ajustáveis Lastex Elegante",
+     "id": "f4fd0fc141",
+     "titulo": "Vestido Feminino Rodado Moda Evangelica Ajuste Na Cintura",
      "ml_link": null,
-     "shopee_link": "https://s.shopee.com.br/3B98oGwTkS",
+     "shopee_link": "https://s.shopee.com.br/2LaaDgX05C",
      "ml_preco": null,
-     "shopee_preco": 48.99
+     "shopee_preco": 44.9
     },
     {
-     "id": "2418f1a138",
-     "titulo": "Vestido Longo De Festa Feminino Elegante",
+     "id": "ccd58c8879",
+     "titulo": "Vestido Transpassado Midi Moda Evangélica Manga Curta Estiloso",
      "ml_link": null,
-     "shopee_link": "https://s.shopee.com.br/6VPamOjmym",
+     "shopee_link": "https://s.shopee.com.br/9fNAwXC6dv",
      "ml_preco": null,
-     "shopee_preco": 49.9
-    },
-    {
-     "id": "a07578ac2a",
-     "titulo": "Vestido longo de verão com lastex",
-     "ml_link": null,
-     "shopee_link": "https://s.shopee.com.br/7fbYAY1Po8",
-     "ml_preco": null,
-     "shopee_preco": 49.99
-    },
-    {
-     "id": "21343c2435",
-     "titulo": "VESTIDO LONGO DUNA PEDRITA MODA FESTA BALADA TENDENCIA VERÃO",
-     "ml_link": null,
-     "shopee_link": "https://s.shopee.com.br/4B1lw9ws80",
-     "ml_preco": null,
-     "shopee_preco": 49.99
+     "shopee_preco": 44.99
     }
    ]
   },
@@ -450,14 +451,14 @@
    "slug": "melhores-shorts-femininos",
    "titulo": "Os 4 melhores shorts femininos de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-07T08:34:10-03:00",
-   "atualizado_em": "2026-12-12T08:36:23-03:00",
+   "atualizado_em": "2026-12-17T09:28:24-03:00",
    "itens": [
     {
      "id": "08de14c3ca",
      "titulo": "Short Jeans Feminino Cintura Alta Cargo Com Lycra Hot Pants",
      "ml_link": "https://meli.la/2byKsuF",
      "shopee_link": "https://s.shopee.com.br/3LSs7YGnMh",
-     "ml_preco": 41.99,
+     "ml_preco": 44.0,
      "shopee_preco": 39.98
     },
     {
@@ -491,14 +492,14 @@
    "slug": "melhores-calcas-de-alfaiataria",
    "titulo": "As 6 melhores calças de alfaiataria de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-08T08:34:31-03:00",
-   "atualizado_em": "2026-12-12T08:36:23-03:00",
+   "atualizado_em": "2026-12-17T09:28:24-03:00",
    "itens": [
     {
      "id": "8bd46fe3b4",
      "titulo": "Calça Alfaiataria Feminina Wide Leg Social Cintura Alta",
      "ml_link": "https://meli.la/1kZQq5q",
      "shopee_link": "https://s.shopee.com.br/4LLPJNQWSk",
-     "ml_preco": 41.57,
+     "ml_preco": 41.79,
      "shopee_preco": 34.9
     },
     {
@@ -548,16 +549,8 @@
    "slug": "melhores-vestidos-longos",
    "titulo": "Os 10 melhores vestidos longos de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-09T08:35:36-03:00",
-   "atualizado_em": "2026-12-12T08:36:23-03:00",
+   "atualizado_em": "2026-12-17T09:28:24-03:00",
    "itens": [
-    {
-     "id": "26fdbdd8e1",
-     "titulo": "Vestido Longo Tule Brilho Com Manga E Fenda Casamento",
-     "ml_link": "https://meli.la/2H1Fb5q",
-     "shopee_link": "https://s.shopee.com.br/8pnoffMFuF",
-     "ml_preco": 125.0,
-     "shopee_preco": 144.5
-    },
     {
      "id": "6d82eb12ce",
      "titulo": "Vestido feminino longo floral com alça regulável e costas",
@@ -615,6 +608,14 @@
      "shopee_preco": 52.9
     },
     {
+     "id": "5f5e59259d",
+     "titulo": "Vestido Longo Feminino Moda Evangélica \"+ de Deus - de Mim\"",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/6q31QuRcPu",
+     "ml_preco": null,
+     "shopee_preco": 59.9
+    },
+    {
      "id": "18c48ce34e",
      "titulo": "Lovito Férias Vestido Longo Com Estampa Floral Confeccionado",
      "ml_link": null,
@@ -637,16 +638,8 @@
    "slug": "melhores-vestidos-de-festa",
    "titulo": "Os 10 melhores vestidos de festa de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-10T08:35:37-03:00",
-   "atualizado_em": "2026-12-12T08:36:23-03:00",
+   "atualizado_em": "2026-12-17T09:28:24-03:00",
    "itens": [
-    {
-     "id": "26fdbdd8e1",
-     "titulo": "Vestido Longo Tule Brilho Com Manga E Fenda Casamento",
-     "ml_link": "https://meli.la/2H1Fb5q",
-     "shopee_link": "https://s.shopee.com.br/8pnoffMFuF",
-     "ml_preco": 125.0,
-     "shopee_preco": 144.5
-    },
     {
      "id": "30b29eff19",
      "titulo": "Vestido Vermelho Liso Babado Natal Aniversário Festa Batizado",
@@ -684,6 +677,14 @@
      "titulo": "Vestido midi alfaiataria gola alta elegante festa",
      "ml_link": null,
      "shopee_link": "https://s.shopee.com.br/2gCk4cTvKr",
+     "ml_preco": null,
+     "shopee_preco": 69.99
+    },
+    {
+     "id": "2bb5308343",
+     "titulo": "Vestido Feminino Midi Moda Evangélica Lese Festa Manga Bufante",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/3qPSw2bf6E",
      "ml_preco": null,
      "shopee_preco": 69.99
     },
@@ -726,8 +727,16 @@
    "slug": "melhores-bolsas-de-ombro",
    "titulo": "As 10 melhores bolsas de ombro de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-11T08:35:08-03:00",
-   "atualizado_em": "2026-12-12T08:36:23-03:00",
+   "atualizado_em": "2026-12-17T09:28:24-03:00",
    "itens": [
+    {
+     "id": "38fe17c362",
+     "titulo": "Bolsa Feminina Baguete Média De Ombro Estilosa Casual",
+     "ml_link": "https://meli.la/2SMhmKn",
+     "shopee_link": "https://s.shopee.com.br/1gKIvdLNyQ",
+     "ml_preco": 39.9,
+     "shopee_preco": 32.0
+    },
     {
      "id": "55a6b5bb11",
      "titulo": "Bolsa Feminina Baguete De Ombro Com Detalhes Em Dourado",
@@ -735,14 +744,6 @@
      "shopee_link": "https://s.shopee.com.br/W8gkUFDNS",
      "ml_preco": 32.21,
      "shopee_preco": 34.0
-    },
-    {
-     "id": "eecd633549",
-     "titulo": "Bolsa Feminina Baguete Média De Ombro Estilosa Casual",
-     "ml_link": "https://meli.la/2SMhmKn",
-     "shopee_link": "https://s.shopee.com.br/5fqf8zPxOu",
-     "ml_preco": 39.9,
-     "shopee_preco": 39.15
     },
     {
      "id": "3aea60c366",
@@ -769,14 +770,6 @@
      "shopee_preco": 29.89
     },
     {
-     "id": "96d277f7e4",
-     "titulo": "Bolsa café baguete espaçosa de ombro estilosa",
-     "ml_link": null,
-     "shopee_link": "https://s.shopee.com.br/1gKIvdLNyQ",
-     "ml_preco": null,
-     "shopee_preco": 32.0
-    },
-    {
      "id": "09480504c0",
      "titulo": "Bolsa Feminina Oxford Impermeável | Tote, Ombro e Transversal",
      "ml_link": null,
@@ -791,6 +784,14 @@
      "shopee_link": "https://s.shopee.com.br/60TVXbOgiw",
      "ml_preco": null,
      "shopee_preco": 38.98
+    },
+    {
+     "id": "0c3600d8dd",
+     "titulo": "Bolsa Feminina Baguete Vinho Ombro Estilosa Casual",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/5fqf8zPxOu",
+     "ml_preco": null,
+     "shopee_preco": 39.15
     },
     {
      "id": "a7323b825a",
@@ -809,6 +810,95 @@
      "shopee_preco": 39.9
     }
    ]
+  },
+  {
+   "arq": "melhores-conjuntos-femininos.html",
+   "slug": "melhores-conjuntos-femininos",
+   "titulo": "Os 10 melhores conjuntos femininos de 2026: Shopee ou Mercado Livre?",
+   "criado_em": "2026-12-15T08:35:59-03:00",
+   "atualizado_em": "2026-12-17T09:28:24-03:00",
+   "itens": [
+    {
+     "id": "a8b70b7c96",
+     "titulo": "Conjunto Fitness Bicolor Feminino Academia Suplex Premium",
+     "ml_link": "https://meli.la/1LSsmNt",
+     "shopee_link": "https://s.shopee.com.br/1qe33WRccr",
+     "ml_preco": 66.25,
+     "shopee_preco": 39.99
+    },
+    {
+     "id": "e2ba09cfe3",
+     "titulo": "Conjunto De Retoque De Cabelo 2 Em 1 , Cobertura Instantânea",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/BVKJttFQy",
+     "ml_preco": null,
+     "shopee_preco": 12.38
+    },
+    {
+     "id": "43953e09fe",
+     "titulo": "Conjunto De Retoque De Cabelo 2 Em 1 , Cobertura Instantânea",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/9zzG1yHoTx",
+     "ml_preco": null,
+     "shopee_preco": 13.01
+    },
+    {
+     "id": "e8f574832e",
+     "titulo": "Conjunto Colar e Brincos Feminino Pingente Trevo Pérola Coração",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/3g5a4RuDCL",
+     "ml_preco": null,
+     "shopee_preco": 25.9
+    },
+    {
+     "id": "21442884f8",
+     "titulo": "Conjunto colar e brinco gota vazada banhado",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/9fMaSNYBmN",
+     "ml_preco": null,
+     "shopee_preco": 26.99
+    },
+    {
+     "id": "9698b17f5c",
+     "titulo": "Conjunto bracelete e anel dourado design orgânico",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/5VXBkSFVVO",
+     "ml_preco": null,
+     "shopee_preco": 26.99
+    },
+    {
+     "id": "6bd3c0697d",
+     "titulo": "Conjunto Colar e Brinco Pedra Olho de Tigre Feminino banhado",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/8KrNfhVr0I",
+     "ml_preco": null,
+     "shopee_preco": 26.99
+    },
+    {
+     "id": "e76d68991c",
+     "titulo": "Lovito Pijama Feminino Conjunto Confortável Verão Short Manga",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/8fTpDfCrp2",
+     "ml_preco": null,
+     "shopee_preco": 27.9
+    },
+    {
+     "id": "860fd475f9",
+     "titulo": "Conjunto Feminino Colar Choker Pulseira e Brincos Texturizado",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/80EMTIwbah",
+     "ml_preco": null,
+     "shopee_preco": 28.99
+    },
+    {
+     "id": "99fb394954",
+     "titulo": "Conjunto de joias casamento 3 em 1 colar brincos strass liga",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/LovLDPn8v",
+     "ml_preco": null,
+     "shopee_preco": 28.99
+    }
+   ]
   }
  ],
  "guia_novo_hoje": false,
@@ -823,6 +913,7 @@
   "img/capa-melhores-calcas-femininas.jpg",
   "img/capa-melhores-calcas-jeans-femininas.jpg",
   "img/capa-melhores-calcas-wide-leg.jpg",
+  "img/capa-melhores-conjuntos-femininos.jpg",
   "img/capa-melhores-shorts-femininos.jpg",
   "img/capa-melhores-vestidos-de-festa.jpg",
   "img/capa-melhores-vestidos-femininos.jpg",
@@ -846,30 +937,40 @@
    "categoria": "moda",
    "titulo": "Calça Jeans Flare Feminina Cintura Alta Com Elastano",
    "nivel": "equivalente",
-   "ml_preco": 59.9,
+   "ml_preco": 69.99,
    "ml_link": "https://meli.la/25RDqEg",
    "shopee_preco": 49.59,
    "shopee_link": "https://s.shopee.com.br/1W1DwLFKqu"
-  },
-  {
-   "id": "f6857a5865",
-   "categoria": "moda",
-   "titulo": "Calça Cargo Feminina Wide Leg Cintura Alta Jeans Stillger",
-   "nivel": "equivalente",
-   "ml_preco": 65.77,
-   "ml_link": "https://meli.la/2m6i3eG",
-   "shopee_preco": 54.9,
-   "shopee_link": "https://s.shopee.com.br/1BONXYGiTV"
   },
   {
    "id": "8bd46fe3b4",
    "categoria": "moda",
    "titulo": "Calça Alfaiataria Feminina Wide Leg Social Cintura Alta",
    "nivel": "equivalente",
-   "ml_preco": 41.57,
+   "ml_preco": 41.79,
    "ml_link": "https://meli.la/1kZQq5q",
    "shopee_preco": 34.9,
    "shopee_link": "https://s.shopee.com.br/4LLPJNQWSk"
+  },
+  {
+   "id": "f6857a5865",
+   "categoria": "moda",
+   "titulo": "Calça Cargo Feminina Wide Leg Cintura Alta Jeans Stillger",
+   "nivel": "equivalente",
+   "ml_preco": 62.99,
+   "ml_link": "https://meli.la/2m6i3eG",
+   "shopee_preco": 54.9,
+   "shopee_link": "https://s.shopee.com.br/1BONXYGiTV"
+  },
+  {
+   "id": "08de14c3ca",
+   "categoria": "moda",
+   "titulo": "Short Jeans Feminino Cintura Alta Cargo Com Lycra Hot Pants",
+   "nivel": "equivalente",
+   "ml_preco": 44.0,
+   "ml_link": "https://meli.la/2byKsuF",
+   "shopee_preco": 39.98,
+   "shopee_link": "https://s.shopee.com.br/3LSs7YGnMh"
   },
   {
    "id": "55a6b5bb11",
@@ -880,16 +981,6 @@
    "ml_link": "https://meli.la/1ax4btB",
    "shopee_preco": 34.0,
    "shopee_link": "https://s.shopee.com.br/W8gkUFDNS"
-  },
-  {
-   "id": "08de14c3ca",
-   "categoria": "moda",
-   "titulo": "Short Jeans Feminino Cintura Alta Cargo Com Lycra Hot Pants",
-   "nivel": "equivalente",
-   "ml_preco": 41.99,
-   "ml_link": "https://meli.la/2byKsuF",
-   "shopee_preco": 39.98,
-   "shopee_link": "https://s.shopee.com.br/3LSs7YGnMh"
   },
   {
    "id": "80170ada4a",
@@ -952,14 +1043,14 @@
    "shopee_link": "https://s.shopee.com.br/50az8DBlBW"
   },
   {
-   "id": "912d92b20d",
+   "id": "b26ca1ab37",
    "categoria": "casa",
-   "titulo": "Cesto Organizador De Roupa Bambu Dobrável Retangular Com Tampa Forro e Alças",
+   "titulo": "Jogo Toalhas Banho Grossas Macias Algodão 4pç Absorventes",
    "nivel": "equivalente",
-   "ml_preco": 119.0,
-   "ml_link": "https://meli.la/1naG3nL",
-   "shopee_preco": 57.99,
-   "shopee_link": "https://s.shopee.com.br/8KrkDrX1qK"
+   "ml_preco": 89.9,
+   "ml_link": "https://meli.la/2tuQt6X",
+   "shopee_preco": 57.49,
+   "shopee_link": "https://s.shopee.com.br/9KkForN6QE"
   },
   {
    "id": "cb317436c5",
@@ -992,16 +1083,6 @@
    "shopee_link": "https://s.shopee.com.br/5LDQTNRazB"
   },
   {
-   "id": "9486083c1f",
-   "categoria": "casa",
-   "titulo": "Lixeira Quadrada Preta 16L Inteligente Automática com Sensor para Banheiro e",
-   "nivel": "so_ml",
-   "ml_preco": 61.99,
-   "ml_link": "https://meli.la/13bPRNk",
-   "shopee_preco": null,
-   "shopee_link": null
-  },
-  {
    "id": "955209c955",
    "categoria": "casa",
    "titulo": "Aparelho De Jantar 30 Peças - Pratos, Copos E Talheres Transparente",
@@ -1012,11 +1093,21 @@
    "shopee_link": null
   },
   {
+   "id": "9486083c1f",
+   "categoria": "casa",
+   "titulo": "Lixeira Quadrada Preta 16L Inteligente Automática com Sensor para Banheiro e",
+   "nivel": "so_ml",
+   "ml_preco": 66.98,
+   "ml_link": "https://meli.la/13bPRNk",
+   "shopee_preco": null,
+   "shopee_link": null
+  },
+  {
    "id": "98ee4d6f03",
    "categoria": "casa",
    "titulo": "Cortina 3,00x2,50 Metros Blackout Blecaute Cinza Corta Luz Em Tecido Grosso",
    "nivel": "so_ml",
-   "ml_preco": 78.9,
+   "ml_preco": 99.88,
    "ml_link": "https://meli.la/32YHFWj",
    "shopee_preco": null,
    "shopee_link": null
@@ -1026,7 +1117,7 @@
    "categoria": "casa",
    "titulo": "Conj de Panelas 8 Peças Ceramic Life Smart Plus Vanilla - Brinox",
    "nivel": "so_ml",
-   "ml_preco": 472.92,
+   "ml_preco": 519.0,
    "ml_link": "https://meli.la/2RM7xTD",
    "shopee_preco": null,
    "shopee_link": null
@@ -1036,27 +1127,17 @@
    "categoria": "natal",
    "titulo": "Cascata Natal Com 8 Funções 400 Leds 10 Metros 110v Branco Quente Extensível",
    "nivel": "equivalente",
-   "ml_preco": 69.9,
+   "ml_preco": 54.9,
    "ml_link": "https://meli.la/1hJr9LB",
    "shopee_preco": 74.9,
    "shopee_link": "https://s.shopee.com.br/1CQ9SxTVO"
-  },
-  {
-   "id": "8216f7eb54",
-   "categoria": "natal",
-   "titulo": "Cascata Natal Luz Fixa 400 Leds 10 Metros 110v Branco Frio Extensível Macho",
-   "nivel": "so_ml",
-   "ml_preco": 64.9,
-   "ml_link": "https://meli.la/1tNLNXi",
-   "shopee_preco": null,
-   "shopee_link": null
   },
   {
    "id": "b82fb1d8b4",
    "categoria": "natal",
    "titulo": "Cascata Natal Luz Fixa 400 Leds 10 Metros Branco Quente Extensível Macho",
    "nivel": "so_ml",
-   "ml_preco": 69.9,
+   "ml_preco": 59.9,
    "ml_link": "https://meli.la/1T7hXki",
    "shopee_preco": null,
    "shopee_link": null
@@ -1066,8 +1147,18 @@
    "categoria": "natal",
    "titulo": "Pisca Pisca Cascata Led 5 Metros Estrela Lua Decoração Natal Branco Quente",
    "nivel": "so_ml",
-   "ml_preco": 73.26,
+   "ml_preco": 63.89,
    "ml_link": "https://meli.la/2YNmPEG",
+   "shopee_preco": null,
+   "shopee_link": null
+  },
+  {
+   "id": "8216f7eb54",
+   "categoria": "natal",
+   "titulo": "Cascata Natal Luz Fixa 400 Leds 10 Metros 110v Branco Frio Extensível Macho",
+   "nivel": "so_ml",
+   "ml_preco": 64.9,
+   "ml_link": "https://meli.la/1tNLNXi",
    "shopee_preco": null,
    "shopee_link": null
   },
@@ -1086,7 +1177,7 @@
    "categoria": "natal",
    "titulo": "Árvore de Natal Pinheiro 210 cm Com 1200 Galhos Realistas e 9 Bolas Vermelhas",
    "nivel": "so_ml",
-   "ml_preco": 277.0,
+   "ml_preco": 273.0,
    "ml_link": "https://meli.la/2b9BC7P",
    "shopee_preco": null,
    "shopee_link": null
@@ -1096,7 +1187,7 @@
    "categoria": "beleza",
    "titulo": "Kit Facial Kokeshi Completo 3 Passos Olhos de Gueixa, Pele de Porcelana e",
    "nivel": "mesmo",
-   "ml_preco": 60.38,
+   "ml_preco": 69.99,
    "ml_link": "https://meli.la/1KNvZvr",
    "shopee_preco": 53.47,
    "shopee_link": "https://s.shopee.com.br/4fyFi126U6"
@@ -1126,7 +1217,7 @@
    "categoria": "beleza",
    "titulo": "Body Splash Arabe C/4un 200ml Perfume Feminino de Luxo Alta Concentração",
    "nivel": "so_ml",
-   "ml_preco": 69.29,
+   "ml_preco": 68.89,
    "ml_link": "https://meli.la/2nvUFZP",
    "shopee_preco": null,
    "shopee_link": null
@@ -1146,7 +1237,7 @@
    "categoria": "beleza",
    "titulo": "Escova Secadora Britânia 4 em 1 Cerâmica 1300W BES26SR Bivolt",
    "nivel": "so_ml",
-   "ml_preco": 122.0,
+   "ml_preco": 130.0,
    "ml_link": "https://meli.la/1ghU2a6",
    "shopee_preco": null,
    "shopee_link": null
