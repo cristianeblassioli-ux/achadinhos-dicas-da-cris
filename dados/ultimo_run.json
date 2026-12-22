@@ -1,32 +1,32 @@
 {
- "quando": "2026-12-21T08:30:28-03:00",
+ "quando": "2026-12-22T08:30:28-03:00",
  "rc": 0,
  "modo": "publicar",
  "vitrines": {
   "cris": {
-   "atualizado_em": "2026-12-21T08:24:52-03:00",
+   "atualizado_em": "2026-12-22T08:25:16-03:00",
    "itens": 10
   },
   "lya": {
-   "atualizado_em": "2026-12-21T08:28:40-03:00",
+   "atualizado_em": "2026-12-22T08:28:57-03:00",
    "itens": 10
   }
  },
  "api": {
   "cris": {
    "consultas": 52,
-   "brutos": 2009,
+   "brutos": 1859,
    "aprovados": {
-    "casa": 178,
-    "beleza": 254,
-    "moda": 55
+    "casa": 133,
+    "beleza": 133,
+    "moda": 50
    }
   },
   "lya": {
    "consultas": 28,
-   "brutos": 1100,
+   "brutos": 1150,
    "aprovados": {
-    "moda": 94
+    "moda": 110
    }
   }
  }
