@@ -1,6 +1,236 @@
 {
-  "atualizado_em": "2026-12-24T08:29:26-03:00",
+  "atualizado_em": "2026-12-25T08:27:56-03:00",
   "itens": [
+    {
+      "id": "44755282100",
+      "titulo": "Bolsa Clutch Feminina Dourada Festa Casamento Elegante",
+      "titulo_completo": "Bolsa Clutch Feminina Dourada Festa Casamento Elegante",
+      "categoria": "moda-feminina",
+      "resumo": "Acompanha o dia a dia com alça prática e o tamanho que você vê na foto da loja.",
+      "preco": 44.9,
+      "preco_de": null,
+      "preco_max": 44.9,
+      "faixa_preco": "R$ 44,90",
+      "link_afiliado": "https://s.shopee.com.br/1W1DSrevbK",
+      "link_produto": "https://shopee.com.br/product/386692262/44755282100",
+      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-820lm-muni26do3thd9e",
+      "imagem_origem_local": "/work/vitrine/lya/imagens/bolsa-clutch-feminina-dourada-festa-casamento-el-44755282100.jpg",
+      "imagem": "imagens/bolsa-clutch-feminina-dourada-festa-casamento-el-44755282100.jpg",
+      "fontes": [
+        "api-shopee:Lya/cantinho",
+        "historico_pool.json"
+      ],
+      "ts": 1798197979,
+      "vendas": 585,
+      "visto_em": "2026-12-25T08:24:53-03:00"
+    },
+    {
+      "id": "21966376963",
+      "titulo": "Os Novos Óculos anti-Azuis TR90 São De Alta Qualidade .",
+      "titulo_completo": "Os Novos Óculos anti-Azuis TR90 São De Alta Qualidade .",
+      "categoria": "moda-feminina",
+      "resumo": "Óculos de moda feminina, no modelo e no caimento que aparecem na foto oficial da loja.",
+      "preco": 25.99,
+      "preco_de": null,
+      "preco_max": 25.99,
+      "faixa_preco": "R$ 25,99",
+      "link_afiliado": "https://s.shopee.com.br/4fyFiNFYh2",
+      "link_produto": "https://shopee.com.br/product/871722763/21966376963",
+      "imagem_remota": "https://cf.shopee.com.br/file/sg-11134201-22120-s1f7ftf50kkvf7",
+      "imagem_origem_local": "/work/vitrine/lya/imagens/os-novos-oculos-anti-azuis-tr90-sao-de-alta-qual-21966376963.jpg",
+      "imagem": "imagens/os-novos-oculos-anti-azuis-tr90-sao-de-alta-qual-21966376963.jpg",
+      "fontes": [
+        "api-shopee:Lya/cantinho",
+        "historico_pool.json"
+      ],
+      "ts": 1798198049,
+      "vendas": 72,
+      "visto_em": "2026-12-25T08:24:53-03:00"
+    },
+    {
+      "id": "58216281875",
+      "titulo": "Bolsa Feminina Transversal e de Mão com Alça Ajustável",
+      "titulo_completo": "Bolsa Feminina Transversal e de Mão com Alça Ajustável",
+      "categoria": "moda-feminina",
+      "resumo": "Acompanha o dia a dia com alça prática e o tamanho que você vê na foto da loja.",
+      "preco": 30.98,
+      "preco_de": null,
+      "preco_max": 44.99,
+      "faixa_preco": "R$ 30,98 a R$ 44,99",
+      "link_afiliado": "https://s.shopee.com.br/7pvGDEWDxI",
+      "link_produto": "https://shopee.com.br/product/1859382891/58216281875",
+      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-820lr-ms2nltd71ptz9a",
+      "imagem_origem_local": "/work/vitrine/lya/imagens/bolsa-feminina-transversal-e-de-mao-com-alca-aju-58216281875.jpg",
+      "imagem": "imagens/bolsa-feminina-transversal-e-de-mao-com-alca-aju-58216281875.jpg",
+      "fontes": [
+        "api-shopee:Lya/cantinho",
+        "historico_pool.json"
+      ],
+      "ts": 1798198005,
+      "vendas": 446,
+      "visto_em": "2026-12-25T08:24:53-03:00"
+    },
+    {
+      "id": "47202980302",
+      "titulo": "Lovito Macaquinho Feminino Estampado Com Cinto Cintura",
+      "titulo_completo": "Lovito Macaquinho Feminino Estampado Com Cinto Cintura",
+      "categoria": "moda-feminina",
+      "resumo": "Macaquinho de moda feminina, no modelo e no caimento que aparecem na foto oficial da loja.",
+      "preco": 38.9,
+      "preco_de": null,
+      "preco_max": null,
+      "faixa_preco": "R$ 38,90",
+      "link_afiliado": "https://s.shopee.com.br/2VtGkPBvZu",
+      "link_produto": "",
+      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk9x8q7h5x4y38",
+      "imagem_origem_local": "/work/vitrine/lya/imagens/lovito-macaquinho-feminino-estampado-com-cinto-c-47202980302.jpg",
+      "imagem": "imagens/lovito-macaquinho-feminino-estampado-com-cinto-c-47202980302.jpg",
+      "fontes": [
+        "pacote_2026-11-16.bak_regra_antiga/perola",
+        "historico_pool.json"
+      ],
+      "ts": 1798111766,
+      "vendas": 20,
+      "visto_em": "2026-12-25T08:24:53-03:00"
+    },
+    {
+      "id": "47659134556",
+      "titulo": "Lovito Blusa Bata Amarela Alcas BRTKB989BRL1019",
+      "titulo_completo": "Lovito Blusa Bata Amarela Alcas BRTKB989BRL1019",
+      "categoria": "moda-feminina",
+      "resumo": "Blusa de moda feminina, no modelo e no caimento que aparecem na foto oficial da loja.",
+      "preco": 43.9,
+      "preco_de": null,
+      "preco_max": null,
+      "faixa_preco": "R$ 43,90",
+      "link_afiliado": "https://s.shopee.com.br/9fMRHVQOnx",
+      "link_produto": "",
+      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-820lh-mo9pywoygikm05",
+      "imagem_origem_local": "/work/vitrine/lya/imagens/lovito-blusa-bata-amarela-alcas-brtkb989brl1019-47659134556.jpg",
+      "imagem": "imagens/lovito-blusa-bata-amarela-alcas-brtkb989brl1019-47659134556.jpg",
+      "fontes": [
+        "pacote_2026-11-16.bak_regra_antiga/perola",
+        "historico_pool.json"
+      ],
+      "ts": 1798111766,
+      "vendas": 16,
+      "visto_em": "2026-12-25T08:24:53-03:00"
+    },
+    {
+      "id": "22598213094",
+      "titulo": "Vestido feminino longo verão plissado com forro casual",
+      "titulo_completo": "Vestido feminino longo verão plissado com forro casual",
+      "categoria": "moda-feminina",
+      "resumo": "Vestido para o dia a dia ou uma ocasião, no caimento que aparece na foto oficial da loja.",
+      "preco": 88.75,
+      "preco_de": null,
+      "preco_max": null,
+      "faixa_preco": "R$ 88,75",
+      "link_afiliado": "https://s.shopee.com.br/4B1yhZNVYG",
+      "link_produto": "",
+      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-820ld-murzjshw0ohvb4",
+      "imagem_origem_local": "/work/vitrine/lya/imagens/vestido-feminino-longo-verao-plissado-com-forro--22598213094.jpg",
+      "imagem": "imagens/vestido-feminino-longo-verao-plissado-com-forro--22598213094.jpg",
+      "fontes": [
+        "pacote_2026-12-03/perola",
+        "historico_pool.json"
+      ],
+      "ts": 1798111766,
+      "vendas": 4,
+      "visto_em": "2026-12-25T08:24:53-03:00"
+    },
+    {
+      "id": "23493726321",
+      "titulo": "Vestido Longo Elastek Manga Longa PRIMAVERA/VERÃO",
+      "titulo_completo": "Vestido Longo Elastek Manga Longa PRIMAVERA/VERÃO",
+      "categoria": "moda-feminina",
+      "resumo": "Vestido para o dia a dia ou uma ocasião, no caimento que aparece na foto oficial da loja.",
+      "preco": 90.0,
+      "preco_de": null,
+      "preco_max": null,
+      "faixa_preco": "R$ 90,00",
+      "link_afiliado": "https://s.shopee.com.br/2gDAugWNgN",
+      "link_produto": "",
+      "imagem_remota": "https://cf.shopee.com.br/file/sg-11134201-7rd4o-m6p1bayi0sl855",
+      "imagem_origem_local": "/work/vitrine/lya/imagens/vestido-longo-elastek-manga-longa-primavera-vera-23493726321.jpg",
+      "imagem": "imagens/vestido-longo-elastek-manga-longa-primavera-vera-23493726321.jpg",
+      "fontes": [
+        "pacote_2026-12-03/perola",
+        "historico_pool.json"
+      ],
+      "ts": 1798111766,
+      "vendas": 0,
+      "visto_em": "2026-12-25T08:24:53-03:00"
+    },
+    {
+      "id": "18798329587",
+      "titulo": "Conjunto 3 Peças Feminino Prata Strass Colar Brincos Pulseira",
+      "titulo_completo": "Conjunto 3 Peças Feminino Prata Strass Colar Brincos Pulseira",
+      "categoria": "moda-feminina",
+      "resumo": "Um detalhe delicado para fechar o look, no acabamento que aparece na foto da loja.",
+      "preco": 30.99,
+      "preco_de": null,
+      "preco_max": 46.99,
+      "faixa_preco": "R$ 30,99 a R$ 46,99",
+      "link_afiliado": "https://s.shopee.com.br/AUw2J5U2g5",
+      "link_produto": "https://shopee.com.br/product/1631506221/18798329587",
+      "imagem_remota": "https://cf.shopee.com.br/file/sg-11134201-825ae-muxp5ew7cnb43c",
+      "imagem_origem_local": "/work/vitrine/lya/imagens/conjunto-3-pecas-feminino-prata-strass-colar-bri-18798329587.jpg",
+      "imagem": "imagens/conjunto-3-pecas-feminino-prata-strass-colar-bri-18798329587.jpg",
+      "fontes": [
+        "api-shopee:Lya/cantinho",
+        "historico_pool.json"
+      ],
+      "ts": 1798198022,
+      "vendas": 121,
+      "visto_em": "2026-12-25T08:24:53-03:00"
+    },
+    {
+      "id": "27294590829",
+      "titulo": "Lovito Blusa Casual Feminina Manga Longa com Botões na Manga",
+      "titulo_completo": "Lovito Blusa Casual Feminina Manga Longa com Botões na Manga",
+      "categoria": "moda-feminina",
+      "resumo": "Blusa de moda feminina, no modelo e no caimento que aparecem na foto oficial da loja.",
+      "preco": 38.9,
+      "preco_de": null,
+      "preco_max": null,
+      "faixa_preco": "R$ 38,90",
+      "link_afiliado": "https://s.shopee.com.br/7pun68XNWO",
+      "link_produto": "",
+      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-820m5-mqm182o96tj714",
+      "imagem_origem_local": "/work/vitrine/lya/imagens/lovito-blusa-casual-feminina-manga-longa-com-bot-27294590829.jpg",
+      "imagem": "imagens/lovito-blusa-casual-feminina-manga-longa-com-bot-27294590829.jpg",
+      "fontes": [
+        "pacote_2026-11-16.bak_regra_antiga/perola",
+        "historico_pool.json"
+      ],
+      "ts": 1798111766,
+      "vendas": 30,
+      "visto_em": "2026-12-25T08:24:53-03:00"
+    },
+    {
+      "id": "41077194434",
+      "titulo": "Lovito Bossa l Calça Feminina em Viscose Estampa Flores Brancas",
+      "titulo_completo": "Lovito Bossa l Calça Feminina em Viscose Estampa Flores Brancas",
+      "categoria": "moda-feminina",
+      "resumo": "Calça de moda feminina, no modelo e no caimento que aparecem na foto oficial da loja.",
+      "preco": 53.9,
+      "preco_de": null,
+      "preco_max": null,
+      "faixa_preco": "R$ 53,90",
+      "link_afiliado": "https://s.shopee.com.br/8AXdUkW6qY",
+      "link_produto": "",
+      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-820ld-mvhk967iq3ur3e",
+      "imagem_origem_local": "/work/vitrine/lya/imagens/lovito-bossa-l-calca-feminina-em-viscose-estampa-41077194434.jpg",
+      "imagem": "imagens/lovito-bossa-l-calca-feminina-em-viscose-estampa-41077194434.jpg",
+      "fontes": [
+        "pacote_2026-11-16.bak_regra_antiga/perola",
+        "historico_pool.json"
+      ],
+      "ts": 1798111766,
+      "vendas": 8,
+      "visto_em": "2026-12-25T08:24:53-03:00"
+    },
     {
       "id": "58067695427",
       "titulo": "Bolsa Feminina Transversal e de Mão com Alça Ajustável",
@@ -20,7 +250,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798025381,
+      "ts": 1798198005,
       "vendas": 1080,
       "visto_em": "2026-12-24T08:25:33-03:00"
     },
@@ -43,7 +273,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111739,
+      "ts": 1798198049,
       "vendas": 243,
       "visto_em": "2026-12-24T08:25:33-03:00"
     },
@@ -66,7 +296,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798025381,
+      "ts": 1798197979,
       "vendas": 619,
       "visto_em": "2026-12-24T08:25:33-03:00"
     },
@@ -181,7 +411,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111622,
+      "ts": 1798197960,
       "vendas": 2944,
       "visto_em": "2026-12-24T08:25:33-03:00"
     },
@@ -204,7 +434,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111622,
+      "ts": 1798197960,
       "vendas": 2876,
       "visto_em": "2026-12-24T08:25:33-03:00"
     },
@@ -227,239 +457,9 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111721,
+      "ts": 1798198022,
       "vendas": 132,
       "visto_em": "2026-12-24T08:25:33-03:00"
-    },
-    {
-      "id": "44755282100",
-      "titulo": "Bolsa Clutch Feminina Dourada Festa Casamento Elegante",
-      "titulo_completo": "Bolsa Clutch Feminina Dourada Festa Casamento Elegante",
-      "categoria": "moda-feminina",
-      "resumo": "Acompanha o dia a dia com alça prática e o tamanho que você vê na foto da loja.",
-      "preco": 44.9,
-      "preco_de": null,
-      "preco_max": 44.9,
-      "faixa_preco": "R$ 44,90",
-      "link_afiliado": "https://s.shopee.com.br/1W1DSrevbK",
-      "link_produto": "https://shopee.com.br/product/386692262/44755282100",
-      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-820lm-muni26do3thd9e",
-      "imagem_origem_local": "/work/vitrine/lya/imagens/bolsa-clutch-feminina-dourada-festa-casamento-el-44755282100.jpg",
-      "imagem": "imagens/bolsa-clutch-feminina-dourada-festa-casamento-el-44755282100.jpg",
-      "fontes": [
-        "api-shopee:Lya/cantinho",
-        "historico_pool.json"
-      ],
-      "ts": 1798111657,
-      "vendas": 585,
-      "visto_em": "2026-12-23T08:25:57-03:00"
-    },
-    {
-      "id": "58216281875",
-      "titulo": "Bolsa Feminina Transversal e de Mão com Alça Ajustável",
-      "titulo_completo": "Bolsa Feminina Transversal e de Mão com Alça Ajustável",
-      "categoria": "moda-feminina",
-      "resumo": "Acompanha o dia a dia com alça prática e o tamanho que você vê na foto da loja.",
-      "preco": 30.98,
-      "preco_de": null,
-      "preco_max": 44.99,
-      "faixa_preco": "R$ 30,98 a R$ 44,99",
-      "link_afiliado": "https://s.shopee.com.br/7pvGDEWDxI",
-      "link_produto": "https://shopee.com.br/product/1859382891/58216281875",
-      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-820lr-ms2nltd71ptz9a",
-      "imagem_origem_local": "/work/vitrine/lya/imagens/bolsa-feminina-transversal-e-de-mao-com-alca-aju-58216281875.jpg",
-      "imagem": "imagens/bolsa-feminina-transversal-e-de-mao-com-alca-aju-58216281875.jpg",
-      "fontes": [
-        "api-shopee:Lya/cantinho",
-        "historico_pool.json"
-      ],
-      "ts": 1798025301,
-      "vendas": 446,
-      "visto_em": "2026-12-23T08:25:57-03:00"
-    },
-    {
-      "id": "21966376963",
-      "titulo": "Os Novos Óculos anti-Azuis TR90 São De Alta Qualidade .",
-      "titulo_completo": "Os Novos Óculos anti-Azuis TR90 São De Alta Qualidade .",
-      "categoria": "moda-feminina",
-      "resumo": "Óculos de moda feminina, no modelo e no caimento que aparecem na foto oficial da loja.",
-      "preco": 25.99,
-      "preco_de": null,
-      "preco_max": 25.99,
-      "faixa_preco": "R$ 25,99",
-      "link_afiliado": "https://s.shopee.com.br/4fyFiNFYh2",
-      "link_produto": "https://shopee.com.br/product/871722763/21966376963",
-      "imagem_remota": "https://cf.shopee.com.br/file/sg-11134201-22120-s1f7ftf50kkvf7",
-      "imagem_origem_local": "/work/vitrine/lya/imagens/os-novos-oculos-anti-azuis-tr90-sao-de-alta-qual-21966376963.jpg",
-      "imagem": "imagens/os-novos-oculos-anti-azuis-tr90-sao-de-alta-qual-21966376963.jpg",
-      "fontes": [
-        "api-shopee:Lya/cantinho",
-        "historico_pool.json"
-      ],
-      "ts": 1798111739,
-      "vendas": 72,
-      "visto_em": "2026-12-23T08:25:57-03:00"
-    },
-    {
-      "id": "47202980302",
-      "titulo": "Lovito Macaquinho Feminino Estampado Com Cinto Cintura",
-      "titulo_completo": "Lovito Macaquinho Feminino Estampado Com Cinto Cintura",
-      "categoria": "moda-feminina",
-      "resumo": "Macaquinho de moda feminina, no modelo e no caimento que aparecem na foto oficial da loja.",
-      "preco": 38.9,
-      "preco_de": null,
-      "preco_max": null,
-      "faixa_preco": "R$ 38,90",
-      "link_afiliado": "https://s.shopee.com.br/2VtGkPBvZu",
-      "link_produto": "",
-      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk9x8q7h5x4y38",
-      "imagem_origem_local": "/work/vitrine/lya/imagens/lovito-macaquinho-feminino-estampado-com-cinto-c-47202980302.jpg",
-      "imagem": "imagens/lovito-macaquinho-feminino-estampado-com-cinto-c-47202980302.jpg",
-      "fontes": [
-        "pacote_2026-11-16.bak_regra_antiga/perola",
-        "historico_pool.json"
-      ],
-      "ts": 1797938937,
-      "vendas": 20,
-      "visto_em": "2026-12-23T08:25:57-03:00"
-    },
-    {
-      "id": "47659134556",
-      "titulo": "Lovito Blusa Bata Amarela Alcas BRTKB989BRL1019",
-      "titulo_completo": "Lovito Blusa Bata Amarela Alcas BRTKB989BRL1019",
-      "categoria": "moda-feminina",
-      "resumo": "Blusa de moda feminina, no modelo e no caimento que aparecem na foto oficial da loja.",
-      "preco": 43.9,
-      "preco_de": null,
-      "preco_max": null,
-      "faixa_preco": "R$ 43,90",
-      "link_afiliado": "https://s.shopee.com.br/9fMRHVQOnx",
-      "link_produto": "",
-      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-820lh-mo9pywoygikm05",
-      "imagem_origem_local": "/work/vitrine/lya/imagens/lovito-blusa-bata-amarela-alcas-brtkb989brl1019-47659134556.jpg",
-      "imagem": "imagens/lovito-blusa-bata-amarela-alcas-brtkb989brl1019-47659134556.jpg",
-      "fontes": [
-        "pacote_2026-11-16.bak_regra_antiga/perola",
-        "historico_pool.json"
-      ],
-      "ts": 1797938937,
-      "vendas": 16,
-      "visto_em": "2026-12-23T08:25:57-03:00"
-    },
-    {
-      "id": "22598213094",
-      "titulo": "Vestido feminino longo verão plissado com forro casual",
-      "titulo_completo": "Vestido feminino longo verão plissado com forro casual",
-      "categoria": "moda-feminina",
-      "resumo": "Vestido para o dia a dia ou uma ocasião, no caimento que aparece na foto oficial da loja.",
-      "preco": 88.75,
-      "preco_de": null,
-      "preco_max": null,
-      "faixa_preco": "R$ 88,75",
-      "link_afiliado": "https://s.shopee.com.br/4B1yhZNVYG",
-      "link_produto": "",
-      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-820ld-murzjshw0ohvb4",
-      "imagem_origem_local": "/work/vitrine/lya/imagens/vestido-feminino-longo-verao-plissado-com-forro--22598213094.jpg",
-      "imagem": "imagens/vestido-feminino-longo-verao-plissado-com-forro--22598213094.jpg",
-      "fontes": [
-        "pacote_2026-12-03/perola",
-        "historico_pool.json"
-      ],
-      "ts": 1797938937,
-      "vendas": 4,
-      "visto_em": "2026-12-23T08:25:57-03:00"
-    },
-    {
-      "id": "23493726321",
-      "titulo": "Vestido Longo Elastek Manga Longa PRIMAVERA/VERÃO",
-      "titulo_completo": "Vestido Longo Elastek Manga Longa PRIMAVERA/VERÃO",
-      "categoria": "moda-feminina",
-      "resumo": "Vestido para o dia a dia ou uma ocasião, no caimento que aparece na foto oficial da loja.",
-      "preco": 90.0,
-      "preco_de": null,
-      "preco_max": null,
-      "faixa_preco": "R$ 90,00",
-      "link_afiliado": "https://s.shopee.com.br/2gDAugWNgN",
-      "link_produto": "",
-      "imagem_remota": "https://cf.shopee.com.br/file/sg-11134201-7rd4o-m6p1bayi0sl855",
-      "imagem_origem_local": "/work/vitrine/lya/imagens/vestido-longo-elastek-manga-longa-primavera-vera-23493726321.jpg",
-      "imagem": "imagens/vestido-longo-elastek-manga-longa-primavera-vera-23493726321.jpg",
-      "fontes": [
-        "pacote_2026-12-03/perola",
-        "historico_pool.json"
-      ],
-      "ts": 1797938937,
-      "vendas": 0,
-      "visto_em": "2026-12-23T08:25:57-03:00"
-    },
-    {
-      "id": "18798329587",
-      "titulo": "Conjunto 3 Peças Feminino Prata Strass Colar Brincos Pulseira",
-      "titulo_completo": "Conjunto 3 Peças Feminino Prata Strass Colar Brincos Pulseira",
-      "categoria": "moda-feminina",
-      "resumo": "Um detalhe delicado para fechar o look, no acabamento que aparece na foto da loja.",
-      "preco": 30.99,
-      "preco_de": null,
-      "preco_max": 46.99,
-      "faixa_preco": "R$ 30,99 a R$ 46,99",
-      "link_afiliado": "https://s.shopee.com.br/AUw2J5U2g5",
-      "link_produto": "https://shopee.com.br/product/1631506221/18798329587",
-      "imagem_remota": "https://cf.shopee.com.br/file/sg-11134201-825ae-muxp5ew7cnb43c",
-      "imagem_origem_local": "/work/vitrine/lya/imagens/conjunto-3-pecas-feminino-prata-strass-colar-bri-18798329587.jpg",
-      "imagem": "imagens/conjunto-3-pecas-feminino-prata-strass-colar-bri-18798329587.jpg",
-      "fontes": [
-        "api-shopee:Lya/cantinho",
-        "historico_pool.json"
-      ],
-      "ts": 1798111721,
-      "vendas": 121,
-      "visto_em": "2026-12-23T08:25:57-03:00"
-    },
-    {
-      "id": "27294590829",
-      "titulo": "Lovito Blusa Casual Feminina Manga Longa com Botões na Manga",
-      "titulo_completo": "Lovito Blusa Casual Feminina Manga Longa com Botões na Manga",
-      "categoria": "moda-feminina",
-      "resumo": "Blusa de moda feminina, no modelo e no caimento que aparecem na foto oficial da loja.",
-      "preco": 38.9,
-      "preco_de": null,
-      "preco_max": null,
-      "faixa_preco": "R$ 38,90",
-      "link_afiliado": "https://s.shopee.com.br/7pun68XNWO",
-      "link_produto": "",
-      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-820m5-mqm182o96tj714",
-      "imagem_origem_local": "/work/vitrine/lya/imagens/lovito-blusa-casual-feminina-manga-longa-com-bot-27294590829.jpg",
-      "imagem": "imagens/lovito-blusa-casual-feminina-manga-longa-com-bot-27294590829.jpg",
-      "fontes": [
-        "pacote_2026-11-16.bak_regra_antiga/perola",
-        "historico_pool.json"
-      ],
-      "ts": 1797938937,
-      "vendas": 30,
-      "visto_em": "2026-12-23T08:25:57-03:00"
-    },
-    {
-      "id": "41077194434",
-      "titulo": "Lovito Bossa l Calça Feminina em Viscose Estampa Flores Brancas",
-      "titulo_completo": "Lovito Bossa l Calça Feminina em Viscose Estampa Flores Brancas",
-      "categoria": "moda-feminina",
-      "resumo": "Calça de moda feminina, no modelo e no caimento que aparecem na foto oficial da loja.",
-      "preco": 53.9,
-      "preco_de": null,
-      "preco_max": null,
-      "faixa_preco": "R$ 53,90",
-      "link_afiliado": "https://s.shopee.com.br/8AXdUkW6qY",
-      "link_produto": "",
-      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-820ld-mvhk967iq3ur3e",
-      "imagem_origem_local": "/work/vitrine/lya/imagens/lovito-bossa-l-calca-feminina-em-viscose-estampa-41077194434.jpg",
-      "imagem": "imagens/lovito-bossa-l-calca-feminina-em-viscose-estampa-41077194434.jpg",
-      "fontes": [
-        "pacote_2026-11-16.bak_regra_antiga/perola",
-        "historico_pool.json"
-      ],
-      "ts": 1797938937,
-      "vendas": 8,
-      "visto_em": "2026-12-23T08:25:57-03:00"
     },
     {
       "id": "41378905036",
@@ -526,7 +526,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111709,
+      "ts": 1798198014,
       "vendas": 302,
       "visto_em": "2026-12-07T08:22:09-03:00"
     },
@@ -784,8 +784,8 @@
         "historico_pool.json",
         "api-shopee:Lya/cantinho"
       ],
-      "ts": 1798111581,
-      "vendas": 919,
+      "ts": 1798197923,
+      "vendas": 936,
       "visto_em": "2026-12-02T17:48:23-03:00"
     },
     {
@@ -808,7 +808,7 @@
         "historico_pool.json",
         "api-shopee:Lya/cantinho"
       ],
-      "ts": 1798111581,
+      "ts": 1798197923,
       "vendas": 612,
       "visto_em": "2026-12-02T17:48:23-03:00"
     },
@@ -855,7 +855,7 @@
         "historico_pool.json",
         "api-shopee:Lya/cantinho"
       ],
-      "ts": 1798111538,
+      "ts": 1798197900,
       "vendas": 2109,
       "visto_em": "2026-12-02T17:48:23-03:00"
     },
@@ -1522,7 +1522,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111538,
+      "ts": 1798197900,
       "vendas": 1500,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -1545,7 +1545,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111538,
+      "ts": 1798197900,
       "vendas": 1639,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -1568,7 +1568,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111538,
+      "ts": 1798197900,
       "vendas": 1147,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -1591,7 +1591,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111538,
+      "ts": 1798197900,
       "vendas": 1952,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -1614,7 +1614,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111538,
+      "ts": 1798197900,
       "vendas": 1048,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -1637,7 +1637,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111538,
+      "ts": 1798197900,
       "vendas": 1432,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -1660,7 +1660,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111559,
+      "ts": 1798197911,
       "vendas": 1092,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -1683,7 +1683,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111559,
+      "ts": 1798197911,
       "vendas": 1099,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -1706,8 +1706,8 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111559,
-      "vendas": 1171,
+      "ts": 1798197911,
+      "vendas": 1190,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
     {
@@ -1729,7 +1729,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111581,
+      "ts": 1798197923,
       "vendas": 5794,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -1752,7 +1752,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111581,
+      "ts": 1798197923,
       "vendas": 3298,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -1775,8 +1775,8 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111581,
-      "vendas": 2476,
+      "ts": 1798197923,
+      "vendas": 2477,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
     {
@@ -1798,7 +1798,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111581,
+      "ts": 1798197923,
       "vendas": 1190,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -1821,8 +1821,8 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111581,
-      "vendas": 1653,
+      "ts": 1798197923,
+      "vendas": 1656,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
     {
@@ -1844,8 +1844,8 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111581,
-      "vendas": 1145,
+      "ts": 1798197923,
+      "vendas": 1181,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
     {
@@ -1867,7 +1867,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111581,
+      "ts": 1798197923,
       "vendas": 964,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -1890,8 +1890,8 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111581,
-      "vendas": 2075,
+      "ts": 1798197923,
+      "vendas": 2098,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
     {
@@ -1913,7 +1913,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111581,
+      "ts": 1798197923,
       "vendas": 484,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -1936,7 +1936,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111581,
+      "ts": 1798197923,
       "vendas": 618,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -1959,7 +1959,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111581,
+      "ts": 1798197923,
       "vendas": 701,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2005,8 +2005,8 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111592,
-      "vendas": 843,
+      "ts": 1798197932,
+      "vendas": 862,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
     {
@@ -2028,7 +2028,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111592,
+      "ts": 1798197932,
       "vendas": 901,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2051,7 +2051,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111592,
+      "ts": 1798197932,
       "vendas": 449,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2074,8 +2074,8 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111592,
-      "vendas": 811,
+      "ts": 1798197932,
+      "vendas": 829,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
     {
@@ -2097,8 +2097,8 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111592,
-      "vendas": 355,
+      "ts": 1798197932,
+      "vendas": 356,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
     {
@@ -2120,7 +2120,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111592,
+      "ts": 1798197932,
       "vendas": 322,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2143,7 +2143,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111592,
+      "ts": 1798197932,
       "vendas": 517,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2166,8 +2166,8 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111592,
-      "vendas": 280,
+      "ts": 1798197932,
+      "vendas": 281,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
     {
@@ -2189,7 +2189,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111592,
+      "ts": 1798197932,
       "vendas": 222,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2212,7 +2212,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111592,
+      "ts": 1798197932,
       "vendas": 201,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2258,7 +2258,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798025214,
+      "ts": 1798197951,
       "vendas": 1057,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2281,7 +2281,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111617,
+      "ts": 1798197951,
       "vendas": 728,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2304,8 +2304,8 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111617,
-      "vendas": 1426,
+      "ts": 1798197951,
+      "vendas": 1460,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
     {
@@ -2327,7 +2327,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798025214,
+      "ts": 1798197951,
       "vendas": 588,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2373,7 +2373,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798025214,
+      "ts": 1798197951,
       "vendas": 333,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2419,7 +2419,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798025214,
+      "ts": 1798197951,
       "vendas": 244,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2442,7 +2442,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798025214,
+      "ts": 1798197951,
       "vendas": 201,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2488,7 +2488,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111622,
+      "ts": 1798197960,
       "vendas": 4042,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2511,8 +2511,8 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111622,
-      "vendas": 4096,
+      "ts": 1798197960,
+      "vendas": 4185,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
     {
@@ -2534,7 +2534,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111622,
+      "ts": 1798197960,
       "vendas": 1544,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2557,7 +2557,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111622,
+      "ts": 1798197960,
       "vendas": 1512,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2580,7 +2580,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111622,
+      "ts": 1798197960,
       "vendas": 2067,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2603,7 +2603,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111622,
+      "ts": 1798197960,
       "vendas": 1272,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2649,7 +2649,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111622,
+      "ts": 1798197960,
       "vendas": 1086,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2672,8 +2672,8 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111622,
-      "vendas": 1750,
+      "ts": 1798197960,
+      "vendas": 1771,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
     {
@@ -2695,7 +2695,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111627,
+      "ts": 1798197973,
       "vendas": 101,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2741,7 +2741,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111657,
+      "ts": 1798197979,
       "vendas": 2668,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2764,7 +2764,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1797938801,
+      "ts": 1798197979,
       "vendas": 1074,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2787,7 +2787,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1797938801,
+      "ts": 1798197979,
       "vendas": 1101,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2810,7 +2810,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1797938801,
+      "ts": 1798197979,
       "vendas": 952,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2833,7 +2833,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1797938801,
+      "ts": 1798197979,
       "vendas": 712,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2856,7 +2856,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111657,
+      "ts": 1798197979,
       "vendas": 802,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2879,7 +2879,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1797938801,
+      "ts": 1798197979,
       "vendas": 556,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2902,7 +2902,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1797938801,
+      "ts": 1798197979,
       "vendas": 482,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2925,7 +2925,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111657,
+      "ts": 1798197979,
       "vendas": 402,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2948,7 +2948,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1797938801,
+      "ts": 1798197979,
       "vendas": 527,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2971,7 +2971,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1797938801,
+      "ts": 1798197979,
       "vendas": 723,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -2994,7 +2994,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1797938801,
+      "ts": 1798197979,
       "vendas": 431,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3017,7 +3017,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1797938801,
+      "ts": 1798197979,
       "vendas": 385,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3040,7 +3040,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111657,
+      "ts": 1798197979,
       "vendas": 266,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3109,7 +3109,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111654,
+      "ts": 1798197979,
       "vendas": 347,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3132,8 +3132,8 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1797938801,
-      "vendas": 798,
+      "ts": 1798197979,
+      "vendas": 817,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
     {
@@ -3155,7 +3155,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1797938801,
+      "ts": 1798197979,
       "vendas": 204,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3178,7 +3178,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1797938801,
+      "ts": 1798197979,
       "vendas": 252,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3201,7 +3201,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111657,
+      "ts": 1798197979,
       "vendas": 250,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3247,7 +3247,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111654,
+      "ts": 1798197979,
       "vendas": 244,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3270,7 +3270,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111654,
+      "ts": 1798197979,
       "vendas": 180,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3293,7 +3293,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111654,
+      "ts": 1798197984,
       "vendas": 175,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3316,7 +3316,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111657,
+      "ts": 1798197989,
       "vendas": 197,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3339,7 +3339,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111657,
+      "ts": 1798197989,
       "vendas": 174,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3362,7 +3362,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111657,
+      "ts": 1798197989,
       "vendas": 142,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3385,7 +3385,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111657,
+      "ts": 1798197989,
       "vendas": 148,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3408,8 +3408,8 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111657,
-      "vendas": 234,
+      "ts": 1798197989,
+      "vendas": 237,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
     {
@@ -3431,7 +3431,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111657,
+      "ts": 1798197989,
       "vendas": 129,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3454,7 +3454,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111657,
+      "ts": 1798197989,
       "vendas": 114,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3477,7 +3477,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111657,
+      "ts": 1798197989,
       "vendas": 64,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3500,7 +3500,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798025301,
+      "ts": 1798198005,
       "vendas": 2096,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3546,8 +3546,8 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798025301,
-      "vendas": 2868,
+      "ts": 1798198005,
+      "vendas": 2948,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
     {
@@ -3569,7 +3569,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798025301,
+      "ts": 1798198005,
       "vendas": 486,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3592,7 +3592,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798025301,
+      "ts": 1798198005,
       "vendas": 477,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3615,8 +3615,8 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798025301,
-      "vendas": 477,
+      "ts": 1798198005,
+      "vendas": 501,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
     {
@@ -3638,7 +3638,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798025301,
+      "ts": 1798198005,
       "vendas": 349,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3661,7 +3661,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798025301,
+      "ts": 1798198005,
       "vendas": 387,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3730,7 +3730,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111721,
+      "ts": 1798198022,
       "vendas": 100,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3776,7 +3776,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111730,
+      "ts": 1798198030,
       "vendas": 212,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3799,7 +3799,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111730,
+      "ts": 1798198030,
       "vendas": 222,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3822,7 +3822,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111730,
+      "ts": 1798198030,
       "vendas": 154,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3868,7 +3868,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111734,
+      "ts": 1798198037,
       "vendas": 74,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3891,7 +3891,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111739,
+      "ts": 1798198049,
       "vendas": 132,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3914,7 +3914,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1796988463,
+      "ts": 1798198049,
       "vendas": 87,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3960,7 +3960,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111739,
+      "ts": 1798198049,
       "vendas": 262,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
@@ -3983,8 +3983,8 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1797766073,
-      "vendas": 91,
+      "ts": 1798198060,
+      "vendas": 92,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
     {
@@ -4006,8 +4006,8 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798025376,
-      "vendas": 96,
+      "ts": 1798198060,
+      "vendas": 105,
       "visto_em": "2026-12-02T18:37:29-03:00"
     },
     {
@@ -4029,8 +4029,8 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798025169,
-      "vendas": 201,
+      "ts": 1798197906,
+      "vendas": 211,
       "visto_em": "2026-12-03T08:25:03-03:00"
     },
     {
@@ -4052,7 +4052,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798025214,
+      "ts": 1798197951,
       "vendas": 999,
       "visto_em": "2026-12-03T08:25:03-03:00"
     },
@@ -4075,7 +4075,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111617,
+      "ts": 1798197951,
       "vendas": 365,
       "visto_em": "2026-12-03T08:25:03-03:00"
     },
@@ -4167,8 +4167,8 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111627,
-      "vendas": 76,
+      "ts": 1798197973,
+      "vendas": 82,
       "visto_em": "2026-12-05T08:25:42-03:00"
     },
     {
@@ -4190,7 +4190,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111709,
+      "ts": 1798198014,
       "vendas": 132,
       "visto_em": "2026-12-05T08:25:42-03:00"
     },
@@ -4213,7 +4213,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798025301,
+      "ts": 1798198005,
       "vendas": 915,
       "visto_em": "2026-12-07T08:25:28-03:00"
     },
@@ -4282,7 +4282,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1797938801,
+      "ts": 1798197979,
       "vendas": 208,
       "visto_em": "2026-12-08T08:25:26-03:00"
     },
@@ -4328,7 +4328,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111730,
+      "ts": 1798198030,
       "vendas": 2755,
       "visto_em": "2026-12-11T08:28:13-03:00"
     },
@@ -4351,7 +4351,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111730,
+      "ts": 1798198030,
       "vendas": 158,
       "visto_em": "2026-12-13T08:27:52-03:00"
     },
@@ -4397,7 +4397,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1797938801,
+      "ts": 1798197979,
       "vendas": 261,
       "visto_em": "2026-12-16T08:28:44-03:00"
     },
@@ -4420,7 +4420,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111588,
+      "ts": 1798197927,
       "vendas": 74,
       "visto_em": "2026-12-17T08:27:50-03:00"
     },
@@ -4443,7 +4443,7 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111538,
+      "ts": 1798197900,
       "vendas": 945,
       "visto_em": "2026-12-18T08:28:20-03:00"
     },
@@ -4489,8 +4489,8 @@
         "api-shopee:Lya/cantinho",
         "historico_pool.json"
       ],
-      "ts": 1798111657,
-      "vendas": 56,
+      "ts": 1798197989,
+      "vendas": 57,
       "visto_em": "2026-12-19T08:27:35-03:00"
     },
     {
@@ -4517,38 +4517,104 @@
       "visto_em": "2026-12-21T08:28:40-03:00"
     },
     {
-      "id": "55409621093",
-      "titulo": "Clutch Dourada e com Strass, Bolsa de Festa Transversal",
-      "titulo_completo": "Clutch Dourada e com Strass, Bolsa de Festa Transversal Elegante para Casamento",
+      "id": "23798891761",
+      "titulo": "Vestido Longo Casual Festa Forrado com Renda Elegante",
+      "titulo_completo": "Moda Feminina Vestido Longo Casual Festa Forrado com Renda Elegante Confortável Versátil",
       "categoria": "moda-feminina",
-      "resumo": "Acompanha o dia a dia com alça prática e o tamanho que você vê na foto da loja.",
-      "preco": 63.99,
+      "resumo": "Vestido para o dia a dia ou uma ocasião, no caimento que aparece na foto oficial da loja.",
+      "preco": 69.0,
       "preco_de": null,
-      "preco_max": 63.99,
-      "faixa_preco": "R$ 63,99",
-      "link_afiliado": "https://s.shopee.com.br/907nL6BTJa",
-      "link_produto": "https://shopee.com.br/product/1750608967/55409621093",
-      "imagem_remota": "https://cf.shopee.com.br/file/cn-11134207-820l4-mnl7tm2lp62r6f",
+      "preco_max": 140.0,
+      "faixa_preco": "R$ 69,00 a R$ 140,00",
+      "link_afiliado": "https://s.shopee.com.br/3LTSBP2KCa",
+      "link_produto": "https://shopee.com.br/product/1510769713/23798891761",
+      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-820ly-mv6htutkav416a",
       "imagem_origem_local": "",
       "imagem": "",
       "fontes": [
         "api-shopee:Lya/cantinho"
       ],
-      "ts": 1798111657,
-      "vendas": 177,
-      "visto_em": "2026-12-24T08:29:25-03:00"
+      "ts": 1798197906,
+      "vendas": 674,
+      "visto_em": "2026-12-25T08:27:56-03:00"
+    },
+    {
+      "id": "51568426246",
+      "titulo": "Macacão Longo Feminino Pantalona Manga Longa Elegante Social",
+      "titulo_completo": "Macacão Longo Feminino Pantalona Manga Longa Elegante Social Festa Casamento",
+      "categoria": "moda-feminina",
+      "resumo": "Macacão de moda feminina, no modelo e no caimento que aparecem na foto oficial da loja.",
+      "preco": 72.9,
+      "preco_de": null,
+      "preco_max": 72.9,
+      "faixa_preco": "R$ 72,90",
+      "link_afiliado": "https://s.shopee.com.br/AKdBVwrsre",
+      "link_produto": "https://shopee.com.br/product/291191963/51568426246",
+      "imagem_remota": "https://cf.shopee.com.br/file/sg-11134201-825b0-mtjugl9dujnm3b",
+      "imagem_origem_local": "",
+      "imagem": "",
+      "fontes": [
+        "api-shopee:Lya/cantinho"
+      ],
+      "ts": 1798197956,
+      "vendas": 50,
+      "visto_em": "2026-12-25T08:27:56-03:00"
+    },
+    {
+      "id": "48717239831",
+      "titulo": "Colar Feminino de Letra Inicial Cursiva - Mix de Banhos",
+      "titulo_completo": "Colar Feminino de Letra Inicial Cursiva -  Mix de Banhos com Zircônias – Semijoia Banhada em Ouro 18K e a Ródio",
+      "categoria": "moda-feminina",
+      "resumo": "Um detalhe delicado para fechar o look, no acabamento que aparece na foto da loja.",
+      "preco": 69.0,
+      "preco_de": null,
+      "preco_max": 69.0,
+      "faixa_preco": "R$ 69,00",
+      "link_afiliado": "https://s.shopee.com.br/AKdAvbnFYf",
+      "link_produto": "https://shopee.com.br/product/1516586366/48717239831",
+      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-820ld-msmtaujwhc79a5",
+      "imagem_origem_local": "",
+      "imagem": "",
+      "fontes": [
+        "api-shopee:Lya/cantinho"
+      ],
+      "ts": 1798198014,
+      "vendas": 165,
+      "visto_em": "2026-12-25T08:27:56-03:00"
+    },
+    {
+      "id": "23793679586",
+      "titulo": "Colar Ponto de Luz Feminino Banhado a Ouro 18K com Zircônia",
+      "titulo_completo": "Colar Ponto de Luz Feminino Banhado a Ouro 18K com Zircônia Hipoalergênico Delicado Semijoia",
+      "categoria": "moda-feminina",
+      "resumo": "Um detalhe delicado para fechar o look, no acabamento que aparece na foto da loja.",
+      "preco": 29.89,
+      "preco_de": null,
+      "preco_max": 29.89,
+      "faixa_preco": "R$ 29,89",
+      "link_afiliado": "https://s.shopee.com.br/7pvpx1IhDz",
+      "link_produto": "https://shopee.com.br/product/1462762863/23793679586",
+      "imagem_remota": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbcjf3hhredr88",
+      "imagem_origem_local": "",
+      "imagem": "",
+      "fontes": [
+        "api-shopee:Lya/cantinho"
+      ],
+      "ts": 1798198018,
+      "vendas": 52,
+      "visto_em": "2026-12-25T08:27:56-03:00"
     }
   ],
   "ultimos_publicados": [
-    "44755282100",
-    "21966376963",
-    "58216281875",
-    "47202980302",
-    "47659134556",
-    "22598213094",
-    "23493726321",
-    "18798329587",
-    "27294590829",
-    "41077194434"
+    "58067695427",
+    "22599184488",
+    "19099647654",
+    "22694275293",
+    "52809123526",
+    "58220708715",
+    "20399564000",
+    "46957304505",
+    "58265673766",
+    "58261132800"
   ]
 }
