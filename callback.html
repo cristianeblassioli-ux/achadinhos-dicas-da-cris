@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Lovito — autorização TikTok</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 16px;line-height:1.5;color:#222}
+textarea{width:100%;box-sizing:border-box;font-family:monospace;font-size:14px;padding:10px}
+button{font-size:16px;padding:10px 20px;margin-top:10px;cursor:pointer}
+.aviso{background:#fff4e5;border:1px solid #e0a800;padding:10px 14px;border-radius:8px}
+.ok{background:#e8f7e8;border:1px solid #4a4;padding:10px 14px;border-radius:8px}
+.erro{background:#fdeaea;border:1px solid #c44;padding:10px 14px;border-radius:8px}
+</style>
+</head>
+<body>
+<h1>Lovito — autorização TikTok Shop</h1>
+<div id="conteudo"></div>
+<script>
+// Esta página NÃO envia nada a nenhum servidor: sem fetch, sem formulário,
+// sem recursos externos. Ela só lê o código da própria URL e mostra na tela
+// para o Diego copiar e colar no Lovito. Depois de ler, limpa a URL da
+// barra de endereços para o código não ficar no histórico do navegador.
+(function () {
+  var params = new URLSearchParams(window.location.search);
+  var code = params.get('code') || params.get('auth_code') || '';
+  var state = params.get('state') || '';
+  var erro = params.get('error') || params.get('error_description') || '';
+  history.replaceState(null, '', window.location.pathname);
+  var div = document.getElementById('conteudo');
+  function esc(s) {
+    return s.replace(/[&<>"']/g, function (c) {
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+  if (erro) {
+    div.innerHTML = '<p class="erro"><strong>A autorização não foi concluída.</strong><br>' +
+      esc(erro) + '</p><p>Feche esta aba e tente autorizar de novo pelo Lovito.</p>';
+    return;
+  }
+  if (!code) {
+    div.innerHTML = '<p class="aviso">Nenhum código de autorização veio nesta URL. ' +
+      'Esta página só funciona logo depois de autorizar a conta no TikTok Shop. ' +
+      'Feche esta aba e inicie a autorização pelo Lovito.</p>';
+    return;
+  }
+  div.innerHTML =
+    '<p class="ok"><strong>Autorização recebida.</strong> Copie o código abaixo e cole no Lovito.</p>' +
+    '<label for="codigo"><strong>Código de autorização</strong> (vale por poucos minutos, uso único):</label>' +
+    '<textarea id="codigo" rows="3" readonly>' + esc(code) + '</textarea>' +
+    '<button id="copiar" type="button">Copiar código</button>' +
+    (state ? '<p>Estado (state): <code>' + esc(state) + '</code></p>' : '') +
+    '<p class="aviso">Não compartilhe este código com ninguém além do Lovito. ' +
+    'Ele não foi enviado a nenhum servidor por esta página.</p>';
+  document.getElementById('copiar').addEventListener('click', function () {
+    var ta = document.getElementById('codigo');
+    ta.select();
+    var btn = this;
+    function feito() { btn.textContent = 'Copiado ✓'; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(ta.value).then(feito, function () {
+        document.execCommand('copy'); feito();
+      });
+    } else {
+      document.execCommand('copy'); feito();
+    }
+  });
+})();
+</script>
+</body>
+</html>
