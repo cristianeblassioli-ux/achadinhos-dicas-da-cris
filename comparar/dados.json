@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-27T08:37:22-03:00",
+ "atualizado_em": "2026-12-28T08:37:57-03:00",
  "indexavel": true,
  "versao_site": "guias_v2",
  "total_itens": 32,
@@ -38,7 +38,7 @@
    "slug": "melhores-calcas-femininas",
    "titulo": "As 10 melhores calças femininas de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-02T21:43:36-03:00",
-   "atualizado_em": "2026-12-27T08:36:55-03:00",
+   "atualizado_em": "2026-12-28T08:37:30-03:00",
    "itens": [
     {
      "id": "d94fdda036",
@@ -57,20 +57,20 @@
      "shopee_preco": 69.9
     },
     {
+     "id": "8bd46fe3b4",
+     "titulo": "Calça Alfaiataria Feminina Wide Leg Social Cintura Alta",
+     "ml_link": "https://meli.la/1kZQq5q",
+     "shopee_link": "https://s.shopee.com.br/4LLPJNQWSk",
+     "ml_preco": 49.9,
+     "shopee_preco": 34.9
+    },
+    {
      "id": "8225ce9759",
      "titulo": "Calça Jeans Flare Feminina Cintura Alta Com Elastano",
      "ml_link": "https://meli.la/25RDqEg",
      "shopee_link": "https://s.shopee.com.br/1W1DwLFKqu",
      "ml_preco": 69.99,
      "shopee_preco": 49.59
-    },
-    {
-     "id": "8bd46fe3b4",
-     "titulo": "Calça Alfaiataria Feminina Wide Leg Social Cintura Alta",
-     "ml_link": "https://meli.la/1kZQq5q",
-     "shopee_link": "https://s.shopee.com.br/4LLPJNQWSk",
-     "ml_preco": 41.57,
-     "shopee_preco": 34.9
     },
     {
      "id": "f6857a5865",
@@ -127,7 +127,7 @@
    "slug": "melhores-bolsas-femininas",
    "titulo": "As 10 melhores bolsas femininas de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-03T08:31:16-03:00",
-   "atualizado_em": "2026-12-27T08:36:55-03:00",
+   "atualizado_em": "2026-12-28T08:37:30-03:00",
    "itens": [
     {
      "id": "55a6b5bb11",
@@ -216,7 +216,7 @@
    "slug": "melhores-calcas-wide-leg",
    "titulo": "As 6 melhores calças wide leg de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-04T08:33:30-03:00",
-   "atualizado_em": "2026-12-27T08:36:55-03:00",
+   "atualizado_em": "2026-12-28T08:37:30-03:00",
    "itens": [
     {
      "id": "d94fdda036",
@@ -231,7 +231,7 @@
      "titulo": "Calça Alfaiataria Feminina Wide Leg Social Cintura Alta",
      "ml_link": "https://meli.la/1kZQq5q",
      "shopee_link": "https://s.shopee.com.br/4LLPJNQWSk",
-     "ml_preco": 41.57,
+     "ml_preco": 49.9,
      "shopee_preco": 34.9
     },
     {
@@ -273,7 +273,7 @@
    "slug": "melhores-calcas-jeans-femininas",
    "titulo": "As 10 melhores calças jeans femininas de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-05T08:34:32-03:00",
-   "atualizado_em": "2026-12-27T08:36:55-03:00",
+   "atualizado_em": "2026-12-28T08:37:30-03:00",
    "itens": [
     {
      "id": "d94fdda036",
@@ -352,7 +352,7 @@
      "titulo": "Calça Jeans Flare Feminina Cintura Alta Elastano Blogueira",
      "ml_link": "https://meli.la/2tccxUP",
      "shopee_link": null,
-     "ml_preco": 69.9,
+     "ml_preco": 69.99,
      "shopee_preco": null
     }
    ]
@@ -362,7 +362,7 @@
    "slug": "melhores-vestidos-femininos",
    "titulo": "Os 10 melhores vestidos femininos de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-06T08:33:37-03:00",
-   "atualizado_em": "2026-12-27T08:36:55-03:00",
+   "atualizado_em": "2026-12-28T08:37:30-03:00",
    "itens": [
     {
      "id": "30b29eff19",
@@ -451,14 +451,14 @@
    "slug": "melhores-shorts-femininos",
    "titulo": "Os 5 melhores shorts femininos de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-07T08:34:10-03:00",
-   "atualizado_em": "2026-12-27T08:36:55-03:00",
+   "atualizado_em": "2026-12-28T08:37:30-03:00",
    "itens": [
     {
      "id": "08de14c3ca",
      "titulo": "Short Jeans Feminino Cintura Alta Cargo Com Lycra Hot Pants",
      "ml_link": "https://meli.la/2byKsuF",
      "shopee_link": "https://s.shopee.com.br/3LSs7YGnMh",
-     "ml_preco": 47.8,
+     "ml_preco": 49.99,
      "shopee_preco": 39.98
     },
     {
@@ -466,7 +466,7 @@
      "titulo": "Short Saia Jeans Feminino Cintura Alta Com Lycra Stillger",
      "ml_link": "https://meli.la/2de7GA8",
      "shopee_link": null,
-     "ml_preco": 47.0,
+     "ml_preco": 48.0,
      "shopee_preco": null
     },
     {
@@ -490,7 +490,7 @@
      "titulo": "Bermuda Jeans Feminina Comprida Jorts Cintura Alta Casual",
      "ml_link": "https://meli.la/1rFUBHR",
      "shopee_link": null,
-     "ml_preco": 74.9,
+     "ml_preco": 73.15,
      "shopee_preco": null
     }
    ]
@@ -500,14 +500,14 @@
    "slug": "melhores-calcas-de-alfaiataria",
    "titulo": "As 6 melhores calças de alfaiataria de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-08T08:34:31-03:00",
-   "atualizado_em": "2026-12-27T08:36:55-03:00",
+   "atualizado_em": "2026-12-28T08:37:30-03:00",
    "itens": [
     {
      "id": "8bd46fe3b4",
      "titulo": "Calça Alfaiataria Feminina Wide Leg Social Cintura Alta",
      "ml_link": "https://meli.la/1kZQq5q",
      "shopee_link": "https://s.shopee.com.br/4LLPJNQWSk",
-     "ml_preco": 41.57,
+     "ml_preco": 49.9,
      "shopee_preco": 34.9
     },
     {
@@ -557,7 +557,7 @@
    "slug": "melhores-vestidos-longos",
    "titulo": "Os 10 melhores vestidos longos de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-09T08:35:36-03:00",
-   "atualizado_em": "2026-12-27T08:36:55-03:00",
+   "atualizado_em": "2026-12-28T08:37:30-03:00",
    "itens": [
     {
      "id": "6d82eb12ce",
@@ -646,7 +646,7 @@
    "slug": "melhores-vestidos-de-festa",
    "titulo": "Os 10 melhores vestidos de festa de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-10T08:35:37-03:00",
-   "atualizado_em": "2026-12-27T08:36:55-03:00",
+   "atualizado_em": "2026-12-28T08:37:30-03:00",
    "itens": [
     {
      "id": "30b29eff19",
@@ -735,7 +735,7 @@
    "slug": "melhores-bolsas-de-ombro",
    "titulo": "As 10 melhores bolsas de ombro de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-11T08:35:08-03:00",
-   "atualizado_em": "2026-12-27T08:36:55-03:00",
+   "atualizado_em": "2026-12-28T08:37:30-03:00",
    "itens": [
     {
      "id": "55a6b5bb11",
@@ -824,7 +824,7 @@
    "slug": "melhores-conjuntos-femininos",
    "titulo": "Os 10 melhores conjuntos femininos de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-15T08:35:59-03:00",
-   "atualizado_em": "2026-12-27T08:36:55-03:00",
+   "atualizado_em": "2026-12-28T08:37:30-03:00",
    "itens": [
     {
      "id": "a8b70b7c96",
@@ -951,6 +951,16 @@
    "shopee_link": "https://s.shopee.com.br/qlX8vn7R8"
   },
   {
+   "id": "8bd46fe3b4",
+   "categoria": "moda",
+   "titulo": "Calça Alfaiataria Feminina Wide Leg Social Cintura Alta",
+   "nivel": "equivalente",
+   "ml_preco": 49.9,
+   "ml_link": "https://meli.la/1kZQq5q",
+   "shopee_preco": 34.9,
+   "shopee_link": "https://s.shopee.com.br/4LLPJNQWSk"
+  },
+  {
    "id": "8225ce9759",
    "categoria": "moda",
    "titulo": "Calça Jeans Flare Feminina Cintura Alta Com Elastano",
@@ -965,20 +975,10 @@
    "categoria": "moda",
    "titulo": "Short Jeans Feminino Cintura Alta Cargo Com Lycra Hot Pants",
    "nivel": "equivalente",
-   "ml_preco": 47.8,
+   "ml_preco": 49.99,
    "ml_link": "https://meli.la/2byKsuF",
    "shopee_preco": 39.98,
    "shopee_link": "https://s.shopee.com.br/3LSs7YGnMh"
-  },
-  {
-   "id": "8bd46fe3b4",
-   "categoria": "moda",
-   "titulo": "Calça Alfaiataria Feminina Wide Leg Social Cintura Alta",
-   "nivel": "equivalente",
-   "ml_preco": 41.57,
-   "ml_link": "https://meli.la/1kZQq5q",
-   "shopee_preco": 34.9,
-   "shopee_link": "https://s.shopee.com.br/4LLPJNQWSk"
   },
   {
    "id": "55a6b5bb11",
@@ -1055,7 +1055,7 @@
    "categoria": "casa",
    "titulo": "Jogo Toalhas Banho Grossas Macias Algodão 4pç Absorventes",
    "nivel": "equivalente",
-   "ml_preco": 139.9,
+   "ml_preco": 74.79,
    "ml_link": "https://meli.la/2tuQt6X",
    "shopee_preco": 57.49,
    "shopee_link": "https://s.shopee.com.br/9KkForN6QE"
@@ -1091,22 +1091,22 @@
    "shopee_link": "https://s.shopee.com.br/5LDQTNRazB"
   },
   {
-   "id": "955209c955",
-   "categoria": "casa",
-   "titulo": "Aparelho De Jantar 30 Peças - Pratos, Copos E Talheres Transparente",
-   "nivel": "so_ml",
-   "ml_preco": 59.99,
-   "ml_link": "https://meli.la/2JaaUVs",
-   "shopee_preco": null,
-   "shopee_link": null
-  },
-  {
    "id": "9486083c1f",
    "categoria": "casa",
    "titulo": "Lixeira Quadrada Preta 16L Inteligente Automática com Sensor para Banheiro e",
    "nivel": "so_ml",
    "ml_preco": 61.73,
    "ml_link": "https://meli.la/13bPRNk",
+   "shopee_preco": null,
+   "shopee_link": null
+  },
+  {
+   "id": "955209c955",
+   "categoria": "casa",
+   "titulo": "Aparelho De Jantar 30 Peças - Pratos, Copos E Talheres Transparente",
+   "nivel": "so_ml",
+   "ml_preco": 65.9,
+   "ml_link": "https://meli.la/2JaaUVs",
    "shopee_preco": null,
    "shopee_link": null
   },
@@ -1125,7 +1125,7 @@
    "categoria": "casa",
    "titulo": "Conj de Panelas 8 Peças Ceramic Life Smart Plus Vanilla - Brinox",
    "nivel": "so_ml",
-   "ml_preco": 519.0,
+   "ml_preco": 489.9,
    "ml_link": "https://meli.la/2RM7xTD",
    "shopee_preco": null,
    "shopee_link": null
