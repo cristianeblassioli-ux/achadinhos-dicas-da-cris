@@ -1,16 +1,17 @@
 {
- "atualizado_em": "2026-12-30T08:38:43-03:00",
+ "atualizado_em": "2026-12-30T10:32:38-03:00",
  "indexavel": true,
  "versao_site": "guias_v2",
- "total_itens": 32,
+ "total_itens": 48,
  "pares_shopee_ml": 16,
- "so_shopee": 8,
+ "so_shopee": 24,
  "so_ml": 8,
  "paginas": [
   "moda-feminina.html",
   "casa-e-cozinha.html",
   "natal-e-reveillon.html",
   "beleza.html",
+  "eletronicos.html",
   "melhores-calcas-femininas.html",
   "melhores-bolsas-femininas.html",
   "melhores-calcas-wide-leg.html",
@@ -22,6 +23,12 @@
   "melhores-vestidos-de-festa.html",
   "melhores-bolsas-de-ombro.html",
   "melhores-conjuntos-femininos.html",
+  "ar-condicionado-inverter-12000-btus.html",
+  "robo-aspirador-ate-2000.html",
+  "air-fryer-para-familia.html",
+  "smart-tv-50-polegadas-4k.html",
+  "ventilador-ou-climatizador.html",
+  "air-fryer-ate-500.html",
   "autora/",
   "como-avaliamos.html",
   "correcoes.html"
@@ -30,7 +37,8 @@
   "moda-feminina.html",
   "casa-e-cozinha.html",
   "natal-e-reveillon.html",
-  "beleza.html"
+  "beleza.html",
+  "eletronicos.html"
  ],
  "guias": [
   {
@@ -38,7 +46,7 @@
    "slug": "melhores-calcas-femininas",
    "titulo": "As 10 melhores calças femininas de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-02T21:43:36-03:00",
-   "atualizado_em": "2026-12-30T08:38:23-03:00",
+   "atualizado_em": "2026-12-30T10:32:08-03:00",
    "itens": [
     {
      "id": "8bd46fe3b4",
@@ -157,7 +165,7 @@
    "slug": "melhores-bolsas-femininas",
    "titulo": "As 10 melhores bolsas femininas de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-03T08:31:16-03:00",
-   "atualizado_em": "2026-12-30T08:38:23-03:00",
+   "atualizado_em": "2026-12-30T10:32:08-03:00",
    "itens": [
     {
      "id": "38fe17c362",
@@ -276,7 +284,7 @@
    "slug": "melhores-calcas-wide-leg",
    "titulo": "As 10 melhores calças wide leg de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-04T08:33:30-03:00",
-   "atualizado_em": "2026-12-30T08:38:23-03:00",
+   "atualizado_em": "2026-12-30T10:32:08-03:00",
    "itens": [
     {
      "id": "8bd46fe3b4",
@@ -395,7 +403,7 @@
    "slug": "melhores-calcas-jeans-femininas",
    "titulo": "As 10 melhores calças jeans femininas de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-05T08:34:32-03:00",
-   "atualizado_em": "2026-12-30T08:38:23-03:00",
+   "atualizado_em": "2026-12-30T10:32:08-03:00",
    "itens": [
     {
      "id": "d94fdda036",
@@ -514,7 +522,7 @@
    "slug": "melhores-vestidos-femininos",
    "titulo": "Os 10 melhores vestidos femininos de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-06T08:33:37-03:00",
-   "atualizado_em": "2026-12-30T08:38:23-03:00",
+   "atualizado_em": "2026-12-30T10:32:08-03:00",
    "itens": [
     {
      "id": "2e5593b0b6",
@@ -633,7 +641,7 @@
    "slug": "melhores-shorts-femininos",
    "titulo": "Os 10 melhores shorts femininos de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-07T08:34:10-03:00",
-   "atualizado_em": "2026-12-30T08:38:23-03:00",
+   "atualizado_em": "2026-12-30T10:32:08-03:00",
    "itens": [
     {
      "id": "6ee5c76eb3",
@@ -642,7 +650,7 @@
      "shopee_link": "https://s.shopee.com.br/6L7AQJGnle",
      "ml_preco": 54.9,
      "shopee_preco": 84.99,
-     "shopee_visto_em": "2026-12-29T12:44:34-03:00",
+     "shopee_visto_em": "2026-12-30T10:28:44-03:00",
      "ml_visto_em": "2026-12-30T08:34:38-03:00",
      "shopee_item_id": "51707340435"
     },
@@ -708,7 +716,7 @@
      "shopee_link": "https://s.shopee.com.br/7AgHPIvgE0",
      "ml_preco": null,
      "shopee_preco": 27.48,
-     "shopee_visto_em": "2026-12-29T12:36:45-03:00",
+     "shopee_visto_em": "2026-12-30T10:28:46-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "22594717494"
     },
@@ -752,7 +760,7 @@
    "slug": "melhores-calcas-de-alfaiataria",
    "titulo": "As 10 melhores calças de alfaiataria de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-08T08:34:31-03:00",
-   "atualizado_em": "2026-12-30T08:38:23-03:00",
+   "atualizado_em": "2026-12-30T10:32:08-03:00",
    "itens": [
     {
      "id": "8bd46fe3b4",
@@ -871,7 +879,7 @@
    "slug": "melhores-vestidos-longos",
    "titulo": "Os 10 melhores vestidos longos de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-09T08:35:36-03:00",
-   "atualizado_em": "2026-12-30T08:38:23-03:00",
+   "atualizado_em": "2026-12-30T10:32:08-03:00",
    "itens": [
     {
      "id": "2e5593b0b6",
@@ -990,7 +998,7 @@
    "slug": "melhores-vestidos-de-festa",
    "titulo": "Os 10 melhores vestidos de festa de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-10T08:35:37-03:00",
-   "atualizado_em": "2026-12-30T08:38:23-03:00",
+   "atualizado_em": "2026-12-30T10:32:08-03:00",
    "itens": [
     {
      "id": "2e5593b0b6",
@@ -1092,15 +1100,15 @@
      "shopee_item_id": "58256459079"
     },
     {
-     "id": "f209d1bf8d",
-     "titulo": "Vestido Feminino Sem Manga Midi Elegante Soltinho Casual Festa Linho Premium",
+     "id": "bee5466eb9",
+     "titulo": "Vestido Midi Feminino Rodado Elegante Manga Curta Festa Casual",
      "ml_link": null,
-     "shopee_link": "https://s.shopee.com.br/4qIKkcgmS2",
+     "shopee_link": "https://s.shopee.com.br/3LSZ0iN4Fy",
      "ml_preco": null,
-     "shopee_preco": 69.79,
-     "shopee_visto_em": "2026-12-29T12:42:21-03:00",
+     "shopee_preco": 71.9,
+     "shopee_visto_em": "2026-12-30T08:36:33-03:00",
      "ml_visto_em": null,
-     "shopee_item_id": "44221756147"
+     "shopee_item_id": "22299306203"
     }
    ]
   },
@@ -1109,7 +1117,7 @@
    "slug": "melhores-bolsas-de-ombro",
    "titulo": "As 10 melhores bolsas de ombro de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-11T08:35:08-03:00",
-   "atualizado_em": "2026-12-30T08:38:23-03:00",
+   "atualizado_em": "2026-12-30T10:32:08-03:00",
    "itens": [
     {
      "id": "38fe17c362",
@@ -1211,15 +1219,15 @@
      "shopee_item_id": "54651903300"
     },
     {
-     "id": "f3ef6b17ed",
-     "titulo": "Bolsa Femina Vega Metal Metalizado Com Alca De Mao E Alca De Ombro",
+     "id": "ce2b81b920",
+     "titulo": "ROMANTIC CROWN Bolsa Feminina Pequena de Ombro Impermeável, Mini Tiracolo de",
      "ml_link": null,
-     "shopee_link": "https://s.shopee.com.br/7VJ5YGyPbA",
+     "shopee_link": "https://s.shopee.com.br/5VY185yaNl",
      "ml_preco": null,
-     "shopee_preco": 39.9,
-     "shopee_visto_em": "2026-12-29T12:36:16-03:00",
+     "shopee_preco": 69.98,
+     "shopee_visto_em": "2026-12-30T10:31:43-03:00",
      "ml_visto_em": null,
-     "shopee_item_id": "22098728163"
+     "shopee_item_id": "21099546181"
     }
    ]
   },
@@ -1228,7 +1236,7 @@
    "slug": "melhores-conjuntos-femininos",
    "titulo": "Os 10 melhores conjuntos femininos de 2026: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-15T08:35:59-03:00",
-   "atualizado_em": "2026-12-30T08:38:23-03:00",
+   "atualizado_em": "2026-12-30T10:32:08-03:00",
    "itens": [
     {
      "id": "a8b70b7c96",
@@ -1341,14 +1349,457 @@
      "shopee_item_id": "43567880903"
     }
    ]
+  },
+  {
+   "arq": "ar-condicionado-inverter-12000-btus.html",
+   "slug": "ar-condicionado-inverter-12000-btus",
+   "titulo": "Ar-condicionado inverter 12.000 BTUs: opções e preços (2026)",
+   "criado_em": "2026-12-30T10:32:08-03:00",
+   "atualizado_em": "2026-12-30T10:32:08-03:00",
+   "itens": [
+    {
+     "id": "5dd9991f1a",
+     "titulo": "Ar Condicionado Split Inverter 12000 BTUs Midea Air Volution Lite Frio",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/AKdJTGDYY8",
+     "ml_preco": null,
+     "shopee_preco": 3998.91,
+     "shopee_visto_em": "2026-12-30T10:28:54-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "58266067736"
+    },
+    {
+     "id": "e64d8ef146",
+     "titulo": "Ar Condicionado Bi Split Inverter Philco 9000 e 12000 BTU/h Quente e Frio",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/20yChcRckv",
+     "ml_preco": null,
+     "shopee_preco": 4798.0,
+     "shopee_visto_em": "2026-12-30T10:28:54-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "58253762679"
+    },
+    {
+     "id": "b0f541e8b0",
+     "titulo": "Ar Condicionado Split 12000 BTUs LG Dual Inverter Compact + IA Frio",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/1W1w6hTWlk",
+     "ml_preco": null,
+     "shopee_preco": 3177.89,
+     "shopee_visto_em": "2026-12-30T10:28:54-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "22295086445"
+    },
+    {
+     "id": "272bac2ea5",
+     "titulo": "Ar-Condicionado LG AI Smart Inverter Voice 12.000 BTU Frio 220V S3-Q12JA31E",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/1BP5i5UnRe",
+     "ml_preco": null,
+     "shopee_preco": 3218.0,
+     "shopee_visto_em": "2026-12-30T10:28:54-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "22399141711"
+    },
+    {
+     "id": "f7cdedbf41",
+     "titulo": "Ar Condicionado Split Hi-wall Hisense Eco Plus Ii 12000 Btus Frio",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/gSp7AWhSX",
+     "ml_preco": null,
+     "shopee_preco": 2172.83,
+     "shopee_visto_em": "2026-12-30T10:28:54-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "52468625726"
+    },
+    {
+     "id": "3220585833",
+     "titulo": "Ar Condicionado Split Inverter Hitachi AirHome 600 12000 BTU/h Frio",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/qmFJTW47Y",
+     "ml_preco": null,
+     "shopee_preco": 2648.0,
+     "shopee_visto_em": "2026-12-30T10:28:54-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "58219277527"
+    }
+   ]
+  },
+  {
+   "arq": "robo-aspirador-ate-2000.html",
+   "slug": "robo-aspirador-ate-2000",
+   "titulo": "Robô aspirador até R$ 2.000: qual escolher (2026)",
+   "criado_em": "2026-12-30T10:32:08-03:00",
+   "atualizado_em": "2026-12-30T10:32:08-03:00",
+   "itens": [
+    {
+     "id": "6a37d951f5",
+     "titulo": "Robô Aspirador Pó Inteligente 110V 10.000 Pa App Tuya Smart Life Wi-Fi Passa",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/50boH8gbMi",
+     "ml_preco": null,
+     "shopee_preco": 1519.0,
+     "shopee_visto_em": "2026-12-30T10:29:02-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "23499427738"
+    },
+    {
+     "id": "f882621ff4",
+     "titulo": "Robô Aspirador/Varredora e Passa Pano | Robô de Limpeza Inteligente 127/220V",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/8VBgRZTHFx",
+     "ml_preco": null,
+     "shopee_preco": 1538.99,
+     "shopee_visto_em": "2026-12-30T10:29:02-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "58212379081"
+    },
+    {
+     "id": "3c7ff9025c",
+     "titulo": "Robô Aspirador de Pó 3-em-1 Lydsto G1 Inteligente para Limpeza e Recarga",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/6fk2GCaFyk",
+     "ml_preco": null,
+     "shopee_preco": 749.0,
+     "shopee_visto_em": "2026-12-30T10:29:02-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "23898911802"
+    },
+    {
+     "id": "16b7e10077",
+     "titulo": "Robô Aspirador Xiaomi S40 110/220v Passa Pano 10.000Pa Wi-Fi Bivolt",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/70MseoYzIm",
+     "ml_preco": null,
+     "shopee_preco": 1199.9,
+     "shopee_visto_em": "2026-12-30T10:29:02-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "58271026097"
+    },
+    {
+     "id": "05aa1fb1ef",
+     "titulo": "Aspirador Robô 3x1 Aspira Varre e Passa Pano Sensor Antiqueda 127v 220v",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/5qAvGfdQfh",
+     "ml_preco": null,
+     "shopee_preco": 847.72,
+     "shopee_visto_em": "2026-12-30T10:29:02-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "29141542981"
+    },
+    {
+     "id": "94387b9ef6",
+     "titulo": "Robô Aspirador Positivo PRA90 3 em 1 Varre Aspira Passa Pano Wi-Fi Alexa",
+     "ml_link": "https://meli.la/2TsAZsh",
+     "shopee_link": null,
+     "ml_preco": 272.8,
+     "shopee_preco": null,
+     "shopee_visto_em": null,
+     "ml_visto_em": "2026-12-29T08:35:28-03:00",
+     "shopee_item_id": null
+    }
+   ]
+  },
+  {
+   "arq": "air-fryer-para-familia.html",
+   "slug": "air-fryer-para-familia",
+   "titulo": "Air fryer para família: modelos oven e grandes (2026)",
+   "criado_em": "2026-12-30T10:32:08-03:00",
+   "atualizado_em": "2026-12-30T10:32:08-03:00",
+   "itens": [
+    {
+     "id": "a1f06857e7",
+     "titulo": "Airfryer Barbecue Smoker Digital WAP WC AB1090 10L 1700W 12 Funções",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/3BAA5odZNf",
+     "ml_preco": null,
+     "shopee_preco": 1529.9,
+     "shopee_visto_em": "2026-12-30T10:29:48-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "58208910881"
+    },
+    {
+     "id": "748440a5ee",
+     "titulo": "Fritadeira Elétrica sem Óleo Air Fryer 12 em 1 WAP 1800W Barbecue 10L digital",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/30qjtVeCic",
+     "ml_preco": null,
+     "shopee_preco": 1189.9,
+     "shopee_visto_em": "2026-12-30T10:29:48-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "22793612860"
+    },
+    {
+     "id": "6c35a1eae9",
+     "titulo": "Gaabor Air Fryer Oven 12L Digital Touch Sem Óleo Fritadeira Elétrica Bivolt",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/7pvzeLnl3p",
+     "ml_preco": null,
+     "shopee_preco": 529.0,
+     "shopee_visto_em": "2026-12-30T10:29:22-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "23294226344"
+    },
+    {
+     "id": "1ef4f1ff47",
+     "titulo": "Gaabor Air Fryer Oven Eletrica sem Oleo com 12 Litros de Capacidade Digital",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/7fcZS2oOOm",
+     "ml_preco": null,
+     "shopee_preco": 509.0,
+     "shopee_visto_em": "2026-12-30T10:29:22-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "21399772815"
+    },
+    {
+     "id": "72a0af407d",
+     "titulo": "Fritadeira Air Fryer Oven Forno Elétrico Digital Extream 17L / 10L",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/4B2hHeZlLh",
+     "ml_preco": null,
+     "shopee_preco": 509.9,
+     "shopee_visto_em": "2026-12-30T10:29:48-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "20197668719"
+    },
+    {
+     "id": "579e0098a8",
+     "titulo": "Fritadeira Air Fryer Forno Oven Digital 25L Mondial Preto e Inox 2000W -",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/2gDtUtfTOW",
+     "ml_preco": null,
+     "shopee_preco": 1499.9,
+     "shopee_visto_em": "2026-12-30T10:29:48-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "20299605955"
+    }
+   ]
+  },
+  {
+   "arq": "smart-tv-50-polegadas-4k.html",
+   "slug": "smart-tv-50-polegadas-4k",
+   "titulo": "Smart TV 50 polegadas 4K: opções e preços (2026)",
+   "criado_em": "2026-12-30T10:32:08-03:00",
+   "atualizado_em": "2026-12-30T10:32:08-03:00",
+   "itens": [
+    {
+     "id": "9d500ccd27",
+     "titulo": "Smart TV 50 Polegadas QNED Mini LED AI 4K QNED70 webOS 2026 LG",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/907x2VIeV0",
+     "ml_preco": null,
+     "shopee_preco": 2799.9,
+     "shopee_visto_em": "2026-12-30T10:29:27-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "58216580529"
+    },
+    {
+     "id": "b2204c85fc",
+     "titulo": "Smart TV 50 Polegadas 4K AOC - 50U6125/78G",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/AUwkpGCwSR",
+     "ml_preco": null,
+     "shopee_preco": 2452.9,
+     "shopee_visto_em": "2026-12-30T10:29:27-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "58212353241"
+    },
+    {
+     "id": "d336423888",
+     "titulo": "Smart TV Philips 50 Polegadas 4K 50PUG7300/78 UHD Titan OS Pixel Precise",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/2BHctwifMY",
+     "ml_preco": null,
+     "shopee_preco": 2299.9,
+     "shopee_visto_em": "2026-12-30T10:29:27-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "58266566152"
+    },
+    {
+     "id": "821b719ada",
+     "titulo": "Smart TV HQ QLED 50 Polegadas HQ-QLED50SM 4K Wi-Fi Bluetooth, Dolby Audio,",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/2VuTIYhOga",
+     "ml_preco": null,
+     "shopee_preco": 1955.44,
+     "shopee_visto_em": "2026-12-30T10:29:27-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "22799496627"
+    },
+    {
+     "id": "df5ccf590e",
+     "titulo": "Smart TV Toshiba QLED 4K 50 Polegadas Processador de AI ZR, Dolby Atmos, Som",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/9KknR7HNpE",
+     "ml_preco": null,
+     "shopee_preco": 2281.53,
+     "shopee_visto_em": "2026-12-30T10:29:27-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "58221788864"
+    }
+   ]
+  },
+  {
+   "arq": "ventilador-ou-climatizador.html",
+   "slug": "ventilador-ou-climatizador",
+   "titulo": "Ventilador e climatizador para o verão: opções e preços (2026)",
+   "criado_em": "2026-12-30T10:32:08-03:00",
+   "atualizado_em": "2026-12-30T10:32:08-03:00",
+   "itens": [
+    {
+     "id": "634e97b865",
+     "titulo": "Ventilador de Coluna Arno VE7C X-treme 40CM 7 Pás Preto e Azul 127V",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/5LEefmrixq",
+     "ml_preco": null,
+     "shopee_preco": 433.66,
+     "shopee_visto_em": "2026-12-30T10:29:42-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "23793513220"
+    },
+    {
+     "id": "d37f7bbb8c",
+     "titulo": "Ventilador de Coluna Arno VE7C X-treme 40CM 7 Pás Preto e Azul 220V",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/AAJuQfZKA7",
+     "ml_preco": null,
+     "shopee_preco": 367.37,
+     "shopee_visto_em": "2026-12-30T10:29:42-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "19299559929"
+    },
+    {
+     "id": "f8568c3965",
+     "titulo": "Ventilador de Coluna Arno X-treme 7 VE7C 40cm 7 Pás 3 Velocidades Preto e",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/AUwkpHY3U9",
+     "ml_preco": null,
+     "shopee_preco": 389.9,
+     "shopee_visto_em": "2026-12-30T10:29:42-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "58219335975"
+    },
+    {
+     "id": "521b7477fb",
+     "titulo": "Ventilador de Coluna Pedestal 40cm 3 Velocidades 45W 127V",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/7fcZS4iqEK",
+     "ml_preco": null,
+     "shopee_preco": 149.99,
+     "shopee_visto_em": "2026-12-30T10:29:42-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "29996172262"
+    },
+    {
+     "id": "725d93c844",
+     "titulo": "Ventilador de Coluna Pedestal 40cm 3 Velocidades 45W 220V",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/AKdKcyYgp6",
+     "ml_preco": null,
+     "shopee_preco": 149.99,
+     "shopee_visto_em": "2026-12-30T10:29:42-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "45071397523"
+    },
+    {
+     "id": "1232e255af",
+     "titulo": "Ventilador de Coluna Silencioso 40cm Pedestal 3 Velocidades Grande Alta",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/6fk2GEmeGE",
+     "ml_preco": null,
+     "shopee_preco": 152.9,
+     "shopee_visto_em": "2026-12-30T10:29:42-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "22492824839"
+    }
+   ]
+  },
+  {
+   "arq": "air-fryer-ate-500.html",
+   "slug": "air-fryer-ate-500",
+   "titulo": "Air fryer até R$ 500: opções e preços (2026)",
+   "criado_em": "2026-12-30T10:32:08-03:00",
+   "atualizado_em": "2026-12-30T10:32:08-03:00",
+   "itens": [
+    {
+     "id": "798dbe372b",
+     "titulo": "Air Fryer Oven 12L Novoon 4 em 1 Digital com Vidro Grande Capacidade Forno",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/1BP5i8lBRT",
+     "ml_preco": null,
+     "shopee_preco": 489.9,
+     "shopee_visto_em": "2026-12-30T10:29:48-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "22393596245"
+    },
+    {
+     "id": "38b70acb68",
+     "titulo": "Fritadeira Air Fryer Family Oven Fry Elgin 12 Litros 1900W",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/4qIO4sXDzl",
+     "ml_preco": null,
+     "shopee_preco": 479.99,
+     "shopee_visto_em": "2026-12-30T10:29:48-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "20999264352"
+    },
+    {
+     "id": "83b1411f0f",
+     "titulo": "Fritadeira Air Fry Oven Bfr2100p 12 Litros 1800w Britânia Cor Preto",
+     "ml_link": "https://meli.la/1g5CZjZ",
+     "shopee_link": null,
+     "ml_preco": 466.89,
+     "shopee_preco": null,
+     "shopee_visto_em": null,
+     "ml_visto_em": "2026-12-30T08:35:26-03:00",
+     "shopee_item_id": null
+    },
+    {
+     "id": "4f8400a649",
+     "titulo": "Fritadeira sem óleo air fryer 4L Mondial 1500W AFN-40-BFT",
+     "ml_link": "https://meli.la/1mYzN2F",
+     "shopee_link": null,
+     "ml_preco": 396.82,
+     "shopee_preco": null,
+     "shopee_visto_em": null,
+     "ml_visto_em": "2026-12-30T08:31:34-03:00",
+     "shopee_item_id": null
+    },
+    {
+     "id": "84604c0019",
+     "titulo": "Fritadeira Sem Óleo AirFryer Oven HQ 5 em 1 12 litros Digital Com visor Preta",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/1LiVuRkY6O",
+     "ml_preco": null,
+     "shopee_preco": 420.0,
+     "shopee_visto_em": "2026-12-30T10:29:22-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "22993974923"
+    },
+    {
+     "id": "6ef95e107a",
+     "titulo": "Fritadeira Air Fryer 5,5l Widemax Com Interior De Alumínio 1900w Midea",
+     "ml_link": "https://meli.la/1R4KZMp",
+     "shopee_link": null,
+     "ml_preco": 319.0,
+     "shopee_preco": null,
+     "shopee_visto_em": null,
+     "ml_visto_em": "2026-12-30T08:31:58-03:00",
+     "shopee_item_id": null
+    }
+   ]
   }
  ],
- "guia_novo_hoje": false,
+ "guia_novo_hoje": true,
  "motivo_sem_guia_novo": "nenhum tipo novo com >=3 itens e >=1 par Shopee x ML hoje",
  "capas": [
+  "img/capa-air-fryer-ate-500.jpg",
+  "img/capa-air-fryer-para-familia.jpg",
+  "img/capa-ar-condicionado-inverter-12000-btus.jpg",
   "img/capa-beleza.jpg",
   "img/capa-casa-e-cozinha.jpg",
   "img/capa-comparador.jpg",
+  "img/capa-eletronicos.jpg",
   "img/capa-melhores-bolsas-de-ombro.jpg",
   "img/capa-melhores-bolsas-femininas.jpg",
   "img/capa-melhores-calcas-de-alfaiataria.jpg",
@@ -1361,7 +1812,10 @@
   "img/capa-melhores-vestidos-femininos.jpg",
   "img/capa-melhores-vestidos-longos.jpg",
   "img/capa-moda-feminina.jpg",
-  "img/capa-natal-e-reveillon.jpg"
+  "img/capa-natal-e-reveillon.jpg",
+  "img/capa-robo-aspirador-ate-2000.jpg",
+  "img/capa-smart-tv-50-polegadas-4k.jpg",
+  "img/capa-ventilador-ou-climatizador.jpg"
  ],
  "itens": [
   {
@@ -1779,6 +2233,214 @@
    "shopee_visto_em": null,
    "ml_visto_em": "2026-12-30T08:31:36-03:00",
    "shopee_item_id": null
+  },
+  {
+   "id": "6a37d951f5",
+   "categoria": "eletronicos",
+   "titulo": "Robô Aspirador Pó Inteligente 110V 10.000 Pa App Tuya Smart Life Wi-Fi Passa",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 1519.0,
+   "shopee_link": "https://s.shopee.com.br/50boH8gbMi",
+   "shopee_visto_em": "2026-12-30T10:29:02-03:00",
+   "ml_visto_em": null,
+   "shopee_item_id": "23499427738"
+  },
+  {
+   "id": "fb05d21823",
+   "categoria": "eletronicos",
+   "titulo": "Smartphone Motorola Moto G Max 5G 8GB RAM 256GB Grafite",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 2254.93,
+   "shopee_link": "https://s.shopee.com.br/5frV4OQOsb",
+   "shopee_visto_em": "2026-12-30T10:29:35-03:00",
+   "ml_visto_em": null,
+   "shopee_item_id": "44234312572"
+  },
+  {
+   "id": "80370a6ea8",
+   "categoria": "eletronicos",
+   "titulo": "Smartphone Motorola Moto G86 5G Tela 6.7 pOLED 256GB 8GB RAM Câmera 50MP 4K",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 2265.53,
+   "shopee_link": "https://s.shopee.com.br/60ULT0P8Cl",
+   "shopee_visto_em": "2026-12-30T10:29:35-03:00",
+   "ml_visto_em": null,
+   "shopee_item_id": "58256288690"
+  },
+  {
+   "id": "d336423888",
+   "categoria": "eletronicos",
+   "titulo": "Smart TV Philips 50 Polegadas 4K 50PUG7300/78 UHD Titan OS Pixel Precise",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 2299.9,
+   "shopee_link": "https://s.shopee.com.br/2BHctwifMY",
+   "shopee_visto_em": "2026-12-30T10:29:27-03:00",
+   "ml_visto_em": null,
+   "shopee_item_id": "58266566152"
+  },
+  {
+   "id": "b2204c85fc",
+   "categoria": "eletronicos",
+   "titulo": "Smart TV 50 Polegadas 4K AOC - 50U6125/78G",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 2452.9,
+   "shopee_link": "https://s.shopee.com.br/AUwkpGCwSR",
+   "shopee_visto_em": "2026-12-30T10:29:27-03:00",
+   "ml_visto_em": null,
+   "shopee_item_id": "58212353241"
+  },
+  {
+   "id": "9d500ccd27",
+   "categoria": "eletronicos",
+   "titulo": "Smart TV 50 Polegadas QNED Mini LED AI 4K QNED70 webOS 2026 LG",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 2799.9,
+   "shopee_link": "https://s.shopee.com.br/907x2VIeV0",
+   "shopee_visto_em": "2026-12-30T10:29:27-03:00",
+   "ml_visto_em": null,
+   "shopee_item_id": "58216580529"
+  },
+  {
+   "id": "3ff2403b1f",
+   "categoria": "eletronicos",
+   "titulo": "Robô Aspirador 220V Wi-Fi Inteligente 20000Pa Autolimpante com Água Kuanttum",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 3099.0,
+   "shopee_link": "https://s.shopee.com.br/6VQc3tatJt",
+   "shopee_visto_em": "2026-12-30T10:29:02-03:00",
+   "ml_visto_em": null,
+   "shopee_item_id": "58208847719"
+  },
+  {
+   "id": "b0f541e8b0",
+   "categoria": "eletronicos",
+   "titulo": "Ar Condicionado Split 12000 BTUs LG Dual Inverter Compact + IA Frio",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 3177.89,
+   "shopee_link": "https://s.shopee.com.br/1W1w6hTWlk",
+   "shopee_visto_em": "2026-12-30T10:28:54-03:00",
+   "ml_visto_em": null,
+   "shopee_item_id": "22295086445"
+  },
+  {
+   "id": "272bac2ea5",
+   "categoria": "eletronicos",
+   "titulo": "Ar-Condicionado LG AI Smart Inverter Voice 12.000 BTU Frio 220V S3-Q12JA31E",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 3218.0,
+   "shopee_link": "https://s.shopee.com.br/1BP5i5UnRe",
+   "shopee_visto_em": "2026-12-30T10:28:54-03:00",
+   "ml_visto_em": null,
+   "shopee_item_id": "22399141711"
+  },
+  {
+   "id": "97e88b6f60",
+   "categoria": "eletronicos",
+   "titulo": "Ar Condicionado Split LG Dual Inverter AI Compact 12000 BTU/h Frio",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 3228.0,
+   "shopee_link": "https://s.shopee.com.br/AUwjfZCvDB",
+   "shopee_visto_em": "2026-12-30T10:28:54-03:00",
+   "ml_visto_em": null,
+   "shopee_item_id": "23599527856"
+  },
+  {
+   "id": "82869b9cbe",
+   "categoria": "eletronicos",
+   "titulo": "Smartphone Realme P4 Power 5G 256GB / 512GB 8GB RAM / 12GB RAM, Bateria",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 3730.0,
+   "shopee_link": "https://s.shopee.com.br/AAJuQf9Gkg",
+   "shopee_visto_em": "2026-12-30T10:29:35-03:00",
+   "ml_visto_em": null,
+   "shopee_item_id": "58218949978"
+  },
+  {
+   "id": "78c43f0370",
+   "categoria": "eletronicos",
+   "titulo": "Robô Aspirador Xiaomi H50 Pro 15.000PA Potência e Inteligência (PARA ALGUNS",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 3794.0,
+   "shopee_link": "https://s.shopee.com.br/7fcZS2WRwy",
+   "shopee_visto_em": "2026-12-30T10:29:02-03:00",
+   "ml_visto_em": null,
+   "shopee_item_id": "23494734902"
+  },
+  {
+   "id": "5dd9991f1a",
+   "categoria": "eletronicos",
+   "titulo": "Ar Condicionado Split Inverter 12000 BTUs Midea Air Volution Lite Frio",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 3998.91,
+   "shopee_link": "https://s.shopee.com.br/AKdJTGDYY8",
+   "shopee_visto_em": "2026-12-30T10:28:54-03:00",
+   "ml_visto_em": null,
+   "shopee_item_id": "58266067736"
+  },
+  {
+   "id": "e64d8ef146",
+   "categoria": "eletronicos",
+   "titulo": "Ar Condicionado Bi Split Inverter Philco 9000 e 12000 BTU/h Quente e Frio",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 4798.0,
+   "shopee_link": "https://s.shopee.com.br/20yChcRckv",
+   "shopee_visto_em": "2026-12-30T10:28:54-03:00",
+   "ml_visto_em": null,
+   "shopee_item_id": "58253762679"
+  },
+  {
+   "id": "0fee76634e",
+   "categoria": "eletronicos",
+   "titulo": "Smartphone Motorola Signature 5G - 256GB 12GB RAM + 12GB RAM Boost, 3 cameras",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 4999.0,
+   "shopee_link": "https://s.shopee.com.br/1W1w6jgGLC",
+   "shopee_visto_em": "2026-12-30T10:29:35-03:00",
+   "ml_visto_em": null,
+   "shopee_item_id": "58269183489"
+  },
+  {
+   "id": "be63fbae37",
+   "categoria": "eletronicos",
+   "titulo": "Robô Aspirador Vacuum 6 Pro 30.000Pa Passa Pano Base Autolimpante 110/220V",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 6599.0,
+   "shopee_link": "https://s.shopee.com.br/4B2hHbjm3X",
+   "shopee_visto_em": "2026-12-30T10:29:02-03:00",
+   "ml_visto_em": null,
+   "shopee_item_id": "58269762604"
   }
  ],
  "preco_max_dias": 2
