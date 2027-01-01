@@ -1,10 +1,10 @@
 {
- "atualizado_em": "2026-12-31T08:37:36-03:00",
+ "atualizado_em": "2027-01-01T08:42:31-03:00",
  "indexavel": true,
  "versao_site": "guias_v2",
  "total_itens": 48,
- "pares_shopee_ml": 18,
- "so_shopee": 22,
+ "pares_shopee_ml": 20,
+ "so_shopee": 20,
  "so_ml": 8,
  "paginas": [
   "moda-feminina.html",
@@ -44,41 +44,30 @@
   {
    "arq": "melhores-calcas-femininas.html",
    "slug": "melhores-calcas-femininas",
-   "titulo": "As 10 melhores calças femininas de 2026: Shopee ou Mercado Livre?",
+   "titulo": "As 10 melhores calças femininas de 2027: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-02T21:43:36-03:00",
-   "atualizado_em": "2026-12-31T08:37:13-03:00",
+   "atualizado_em": "2027-01-01T08:41:50-03:00",
    "itens": [
     {
      "id": "8bd46fe3b4",
      "titulo": "Calça Alfaiataria Feminina Wide Leg Social Cintura Alta",
      "ml_link": "https://meli.la/1kZQq5q",
      "shopee_link": "https://s.shopee.com.br/4LLPJNQWSk",
-     "ml_preco": 49.9,
+     "ml_preco": 46.99,
      "shopee_preco": 34.9,
-     "shopee_visto_em": "2026-12-31T08:36:15-03:00",
-     "ml_visto_em": "2026-12-31T08:31:39-03:00",
+     "shopee_visto_em": "2027-01-01T08:36:55-03:00",
+     "ml_visto_em": "2027-01-01T08:31:49-03:00",
      "shopee_item_id": "23198467171"
-    },
-    {
-     "id": "ca63b55f49",
-     "titulo": "Calça Jeans Feminina Wide Leg Cintura Alta Cargo Pantalona",
-     "ml_link": "https://meli.la/2Fn1SQa",
-     "shopee_link": "https://s.shopee.com.br/1D6sizDZN",
-     "ml_preco": 119.9,
-     "shopee_preco": 57.0,
-     "shopee_visto_em": "2026-12-31T08:36:15-03:00",
-     "ml_visto_em": "2026-12-31T08:30:08-03:00",
-     "shopee_item_id": "23697365380"
     },
     {
      "id": "6f4be2ef56",
      "titulo": "Calça Jeans Flare Feminina Cintura Alta Elastano Blogueira",
      "ml_link": "https://meli.la/2tccxUP",
      "shopee_link": "https://s.shopee.com.br/60UK14tkom",
-     "ml_preco": 78.9,
+     "ml_preco": 69.99,
      "shopee_preco": 48.0,
-     "shopee_visto_em": "2026-12-31T08:36:15-03:00",
-     "ml_visto_em": "2026-12-31T08:34:50-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:41-03:00",
+     "ml_visto_em": "2027-01-01T08:35:13-03:00",
      "shopee_item_id": "22099043339"
     },
     {
@@ -88,9 +77,20 @@
      "shopee_link": "https://s.shopee.com.br/qlX8vn7R8",
      "ml_preco": 51.95,
      "shopee_preco": 38.9,
-     "shopee_visto_em": "2026-12-31T08:36:15-03:00",
-     "ml_visto_em": "2026-12-31T08:30:33-03:00",
+     "shopee_visto_em": "2027-01-01T08:36:55-03:00",
+     "ml_visto_em": "2027-01-01T08:30:38-03:00",
      "shopee_item_id": "58269122644"
+    },
+    {
+     "id": "fc1e142c9f",
+     "titulo": "Calça Jeans Mom Stillger Feminina Cintura Alta Cor Clara",
+     "ml_link": "https://meli.la/2zj8YyS",
+     "shopee_link": "https://s.shopee.com.br/5frTcSv1Ug",
+     "ml_preco": 74.9,
+     "shopee_preco": 56.2,
+     "shopee_visto_em": "2027-01-01T08:37:41-03:00",
+     "ml_visto_em": "2027-01-01T08:33:12-03:00",
+     "shopee_item_id": "22096426333"
     },
     {
      "id": "83c36e6436",
@@ -99,20 +99,9 @@
      "shopee_link": "https://s.shopee.com.br/30qiRYA30K",
      "ml_preco": 69.9,
      "shopee_preco": 59.89,
-     "shopee_visto_em": "2026-12-31T08:36:23-03:00",
-     "ml_visto_em": "2026-12-31T08:30:25-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:32-03:00",
+     "ml_visto_em": "2027-01-01T08:30:28-03:00",
      "shopee_item_id": "2923336344"
-    },
-    {
-     "id": "fc1e142c9f",
-     "titulo": "Calça Jeans Mom Stillger Feminina Cintura Alta Cor Clara",
-     "ml_link": "https://meli.la/2zj8YyS",
-     "shopee_link": "https://s.shopee.com.br/5frTcSv1Ug",
-     "ml_preco": 59.9,
-     "shopee_preco": 69.9,
-     "shopee_visto_em": "2026-12-31T08:36:23-03:00",
-     "ml_visto_em": "2026-12-31T08:32:56-03:00",
-     "shopee_item_id": "22096426333"
     },
     {
      "id": "f6857a5865",
@@ -121,8 +110,8 @@
      "shopee_link": "https://s.shopee.com.br/1BONXYGiTV",
      "ml_preco": 62.99,
      "shopee_preco": 54.99,
-     "shopee_visto_em": "2026-12-31T08:36:15-03:00",
-     "ml_visto_em": "2026-12-31T08:32:03-03:00",
+     "shopee_visto_em": "2027-01-01T08:36:55-03:00",
+     "ml_visto_em": "2027-01-01T08:32:14-03:00",
      "shopee_item_id": "58210307709"
     },
     {
@@ -131,9 +120,9 @@
      "ml_link": "https://meli.la/2jS8omc",
      "shopee_link": "https://s.shopee.com.br/1LiUSUGONu",
      "ml_preco": 52.9,
-     "shopee_preco": 59.9,
-     "shopee_visto_em": "2026-12-31T08:36:23-03:00",
-     "ml_visto_em": "2026-12-31T08:33:34-03:00",
+     "shopee_preco": 59.99,
+     "shopee_visto_em": "2027-01-01T08:37:41-03:00",
+     "ml_visto_em": "2027-01-01T08:33:53-03:00",
      "shopee_item_id": "22197697652"
     },
     {
@@ -143,8 +132,8 @@
      "shopee_link": "https://s.shopee.com.br/8poVOtl9Eo",
      "ml_preco": 57.99,
      "shopee_preco": 59.99,
-     "shopee_visto_em": "2026-12-31T08:36:25-03:00",
-     "ml_visto_em": "2026-12-31T08:30:44-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:07-03:00",
+     "ml_visto_em": "2027-01-01T08:30:50-03:00",
      "shopee_item_id": "53268278858"
     },
     {
@@ -152,20 +141,31 @@
      "titulo": "Calça Jeans Feminina Wide Leg Marmorizada 100% Algodão",
      "ml_link": "https://meli.la/1Dk9UYn",
      "shopee_link": "https://s.shopee.com.br/30qiS9LQlL",
-     "ml_preco": 58.9,
+     "ml_preco": 59.9,
      "shopee_preco": 57.99,
-     "shopee_visto_em": "2026-12-31T08:36:25-03:00",
-     "ml_visto_em": "2026-12-31T08:35:56-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:07-03:00",
+     "ml_visto_em": "2027-01-01T08:36:23-03:00",
      "shopee_item_id": "23293981425"
+    },
+    {
+     "id": "ca63b55f49",
+     "titulo": "Calça Jeans Feminina Wide Leg Cintura Alta Cargo Pantalona",
+     "ml_link": "https://meli.la/2Fn1SQa",
+     "shopee_link": "https://s.shopee.com.br/1D6sizDZN",
+     "ml_preco": 119.9,
+     "shopee_preco": 120.0,
+     "shopee_visto_em": "2027-01-01T08:36:55-03:00",
+     "ml_visto_em": "2027-01-01T08:30:09-03:00",
+     "shopee_item_id": "23697365380"
     }
    ]
   },
   {
    "arq": "melhores-bolsas-femininas.html",
    "slug": "melhores-bolsas-femininas",
-   "titulo": "As 10 melhores bolsas femininas de 2026: Shopee ou Mercado Livre?",
+   "titulo": "As 10 melhores bolsas femininas de 2027: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-03T08:31:16-03:00",
-   "atualizado_em": "2026-12-31T08:37:13-03:00",
+   "atualizado_em": "2027-01-01T08:41:50-03:00",
    "itens": [
     {
      "id": "38fe17c362",
@@ -174,8 +174,8 @@
      "shopee_link": "https://s.shopee.com.br/1gKIvdLNyQ",
      "ml_preco": 39.9,
      "shopee_preco": 33.9,
-     "shopee_visto_em": "2026-12-31T08:36:23-03:00",
-     "ml_visto_em": "2026-12-31T08:30:23-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:06-03:00",
+     "ml_visto_em": "2027-01-01T08:30:26-03:00",
      "shopee_item_id": "50052464135"
     },
     {
@@ -183,10 +183,10 @@
      "titulo": "Bolsa Feminina Baguete De Ombro Com Detalhes Em Dourado",
      "ml_link": "https://meli.la/1ax4btB",
      "shopee_link": "https://s.shopee.com.br/W8gkUFDNS",
-     "ml_preco": 32.21,
-     "shopee_preco": 34.68,
-     "shopee_visto_em": "2026-12-31T08:36:15-03:00",
-     "ml_visto_em": "2026-12-31T08:30:04-03:00",
+     "ml_preco": 69.9,
+     "shopee_preco": 68.0,
+     "shopee_visto_em": "2027-01-01T08:36:57-03:00",
+     "ml_visto_em": "2027-01-01T08:30:06-03:00",
      "shopee_item_id": "23694059682"
     },
     {
@@ -195,9 +195,9 @@
      "ml_link": "https://meli.la/2NLENN4",
      "shopee_link": "https://s.shopee.com.br/2VuRrHDFoK",
      "ml_preco": 170.9,
-     "shopee_preco": 164.9,
-     "shopee_visto_em": "2026-12-31T08:36:25-03:00",
-     "ml_visto_em": "2026-12-31T08:33:04-03:00",
+     "shopee_preco": 170.9,
+     "shopee_visto_em": "2027-01-01T08:37:07-03:00",
+     "ml_visto_em": "2027-01-01T08:33:22-03:00",
      "shopee_item_id": "23493679589"
     },
     {
@@ -207,7 +207,7 @@
      "shopee_link": "https://s.shopee.com.br/5fqfAkUjiY",
      "ml_preco": null,
      "shopee_preco": 27.99,
-     "shopee_visto_em": "2026-12-31T08:36:30-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:12-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "58268145995"
     },
@@ -218,7 +218,7 @@
      "shopee_link": "https://s.shopee.com.br/7fbjYEWIi4",
      "ml_preco": null,
      "shopee_preco": 27.99,
-     "shopee_visto_em": "2026-12-31T08:36:30-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:12-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "22498949317"
     },
@@ -229,7 +229,7 @@
      "shopee_link": "https://s.shopee.com.br/3B9K9q5YUl",
      "ml_preco": null,
      "shopee_preco": 27.99,
-     "shopee_visto_em": "2026-12-31T08:36:30-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:12-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "58218612491"
     },
@@ -240,7 +240,7 @@
      "shopee_link": "https://s.shopee.com.br/3g5O6hM0M5",
      "ml_preco": null,
      "shopee_preco": 29.9,
-     "shopee_visto_em": "2026-12-31T08:36:30-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:12-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "21999561004"
     },
@@ -251,7 +251,7 @@
      "shopee_link": "https://s.shopee.com.br/40ibmSCYTj",
      "ml_preco": null,
      "shopee_preco": 30.9,
-     "shopee_visto_em": "2026-12-31T08:36:30-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:12-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "44361327818"
     },
@@ -262,7 +262,7 @@
      "shopee_link": "https://s.shopee.com.br/7pvGDEWDxI",
      "ml_preco": null,
      "shopee_preco": 30.98,
-     "shopee_visto_em": "2026-12-31T08:36:30-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:09-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "58216281875"
     },
@@ -273,7 +273,7 @@
      "shopee_link": "https://s.shopee.com.br/6q3OiXtVg9",
      "ml_preco": null,
      "shopee_preco": 32.36,
-     "shopee_visto_em": "2026-12-31T08:36:30-03:00",
+     "shopee_visto_em": "2027-01-01T08:38:29-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "23298047888"
     }
@@ -282,31 +282,20 @@
   {
    "arq": "melhores-calcas-wide-leg.html",
    "slug": "melhores-calcas-wide-leg",
-   "titulo": "As 10 melhores calças wide leg de 2026: Shopee ou Mercado Livre?",
+   "titulo": "As 10 melhores calças wide leg de 2027: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-04T08:33:30-03:00",
-   "atualizado_em": "2026-12-31T08:37:13-03:00",
+   "atualizado_em": "2027-01-01T08:41:50-03:00",
    "itens": [
     {
      "id": "8bd46fe3b4",
      "titulo": "Calça Alfaiataria Feminina Wide Leg Social Cintura Alta",
      "ml_link": "https://meli.la/1kZQq5q",
      "shopee_link": "https://s.shopee.com.br/4LLPJNQWSk",
-     "ml_preco": 49.9,
+     "ml_preco": 46.99,
      "shopee_preco": 34.9,
-     "shopee_visto_em": "2026-12-31T08:36:15-03:00",
-     "ml_visto_em": "2026-12-31T08:31:39-03:00",
+     "shopee_visto_em": "2027-01-01T08:36:55-03:00",
+     "ml_visto_em": "2027-01-01T08:31:49-03:00",
      "shopee_item_id": "23198467171"
-    },
-    {
-     "id": "ca63b55f49",
-     "titulo": "Calça Jeans Feminina Wide Leg Cintura Alta Cargo Pantalona",
-     "ml_link": "https://meli.la/2Fn1SQa",
-     "shopee_link": "https://s.shopee.com.br/1D6sizDZN",
-     "ml_preco": 119.9,
-     "shopee_preco": 57.0,
-     "shopee_visto_em": "2026-12-31T08:36:15-03:00",
-     "ml_visto_em": "2026-12-31T08:30:08-03:00",
-     "shopee_item_id": "23697365380"
     },
     {
      "id": "d94fdda036",
@@ -315,8 +304,8 @@
      "shopee_link": "https://s.shopee.com.br/qlX8vn7R8",
      "ml_preco": 51.95,
      "shopee_preco": 38.9,
-     "shopee_visto_em": "2026-12-31T08:36:15-03:00",
-     "ml_visto_em": "2026-12-31T08:30:33-03:00",
+     "shopee_visto_em": "2027-01-01T08:36:55-03:00",
+     "ml_visto_em": "2027-01-01T08:30:38-03:00",
      "shopee_item_id": "58269122644"
     },
     {
@@ -326,8 +315,8 @@
      "shopee_link": "https://s.shopee.com.br/30qiRYA30K",
      "ml_preco": 69.9,
      "shopee_preco": 59.89,
-     "shopee_visto_em": "2026-12-31T08:36:23-03:00",
-     "ml_visto_em": "2026-12-31T08:30:25-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:32-03:00",
+     "ml_visto_em": "2027-01-01T08:30:28-03:00",
      "shopee_item_id": "2923336344"
     },
     {
@@ -337,8 +326,8 @@
      "shopee_link": "https://s.shopee.com.br/1BONXYGiTV",
      "ml_preco": 62.99,
      "shopee_preco": 54.99,
-     "shopee_visto_em": "2026-12-31T08:36:15-03:00",
-     "ml_visto_em": "2026-12-31T08:32:03-03:00",
+     "shopee_visto_em": "2027-01-01T08:36:55-03:00",
+     "ml_visto_em": "2027-01-01T08:32:14-03:00",
      "shopee_item_id": "58210307709"
     },
     {
@@ -347,9 +336,9 @@
      "ml_link": "https://meli.la/2jS8omc",
      "shopee_link": "https://s.shopee.com.br/1LiUSUGONu",
      "ml_preco": 52.9,
-     "shopee_preco": 59.9,
-     "shopee_visto_em": "2026-12-31T08:36:23-03:00",
-     "ml_visto_em": "2026-12-31T08:33:34-03:00",
+     "shopee_preco": 59.99,
+     "shopee_visto_em": "2027-01-01T08:37:41-03:00",
+     "ml_visto_em": "2027-01-01T08:33:53-03:00",
      "shopee_item_id": "22197697652"
     },
     {
@@ -357,11 +346,22 @@
      "titulo": "Calça Jeans Feminina Wide Leg Marmorizada 100% Algodão",
      "ml_link": "https://meli.la/1Dk9UYn",
      "shopee_link": "https://s.shopee.com.br/30qiS9LQlL",
-     "ml_preco": 58.9,
+     "ml_preco": 59.9,
      "shopee_preco": 57.99,
-     "shopee_visto_em": "2026-12-31T08:36:25-03:00",
-     "ml_visto_em": "2026-12-31T08:35:56-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:07-03:00",
+     "ml_visto_em": "2027-01-01T08:36:23-03:00",
      "shopee_item_id": "23293981425"
+    },
+    {
+     "id": "ca63b55f49",
+     "titulo": "Calça Jeans Feminina Wide Leg Cintura Alta Cargo Pantalona",
+     "ml_link": "https://meli.la/2Fn1SQa",
+     "shopee_link": "https://s.shopee.com.br/1D6sizDZN",
+     "ml_preco": 119.9,
+     "shopee_preco": 120.0,
+     "shopee_visto_em": "2027-01-01T08:36:55-03:00",
+     "ml_visto_em": "2027-01-01T08:30:09-03:00",
+     "shopee_item_id": "23697365380"
     },
     {
      "id": "96cd3c17a3",
@@ -370,7 +370,7 @@
      "shopee_link": "https://s.shopee.com.br/2BHbRoQn0R",
      "ml_preco": null,
      "shopee_preco": 34.9,
-     "shopee_visto_em": "2026-12-31T08:36:30-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:12-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "46412846242"
     },
@@ -381,7 +381,7 @@
      "shopee_link": "https://s.shopee.com.br/9fNcNayEmZ",
      "ml_preco": null,
      "shopee_preco": 39.89,
-     "shopee_visto_em": "2026-12-31T08:36:32-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:12-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "23698781271"
     },
@@ -392,7 +392,7 @@
      "shopee_link": "https://s.shopee.com.br/3g6PEm7VeW",
      "ml_preco": null,
      "shopee_preco": 45.0,
-     "shopee_visto_em": "2026-12-31T08:36:32-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:14-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "23195153059"
     }
@@ -401,9 +401,9 @@
   {
    "arq": "melhores-calcas-jeans-femininas.html",
    "slug": "melhores-calcas-jeans-femininas",
-   "titulo": "As 10 melhores calças jeans femininas de 2026: Shopee ou Mercado Livre?",
+   "titulo": "As 10 melhores calças jeans femininas de 2027: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-05T08:34:32-03:00",
-   "atualizado_em": "2026-12-31T08:37:13-03:00",
+   "atualizado_em": "2027-01-01T08:41:50-03:00",
    "itens": [
     {
      "id": "d94fdda036",
@@ -412,31 +412,31 @@
      "shopee_link": "https://s.shopee.com.br/qlX8vn7R8",
      "ml_preco": 51.95,
      "shopee_preco": 38.9,
-     "shopee_visto_em": "2026-12-31T08:36:15-03:00",
-     "ml_visto_em": "2026-12-31T08:30:33-03:00",
+     "shopee_visto_em": "2027-01-01T08:36:55-03:00",
+     "ml_visto_em": "2027-01-01T08:30:38-03:00",
      "shopee_item_id": "58269122644"
-    },
-    {
-     "id": "ca63b55f49",
-     "titulo": "Calça Jeans Feminina Wide Leg Cintura Alta Cargo Pantalona",
-     "ml_link": "https://meli.la/2Fn1SQa",
-     "shopee_link": "https://s.shopee.com.br/1D6sizDZN",
-     "ml_preco": 119.9,
-     "shopee_preco": 57.0,
-     "shopee_visto_em": "2026-12-31T08:36:15-03:00",
-     "ml_visto_em": "2026-12-31T08:30:08-03:00",
-     "shopee_item_id": "23697365380"
     },
     {
      "id": "6f4be2ef56",
      "titulo": "Calça Jeans Flare Feminina Cintura Alta Elastano Blogueira",
      "ml_link": "https://meli.la/2tccxUP",
      "shopee_link": "https://s.shopee.com.br/60UK14tkom",
-     "ml_preco": 78.9,
+     "ml_preco": 69.99,
      "shopee_preco": 48.0,
-     "shopee_visto_em": "2026-12-31T08:36:15-03:00",
-     "ml_visto_em": "2026-12-31T08:34:50-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:41-03:00",
+     "ml_visto_em": "2027-01-01T08:35:13-03:00",
      "shopee_item_id": "22099043339"
+    },
+    {
+     "id": "fc1e142c9f",
+     "titulo": "Calça Jeans Mom Stillger Feminina Cintura Alta Cor Clara",
+     "ml_link": "https://meli.la/2zj8YyS",
+     "shopee_link": "https://s.shopee.com.br/5frTcSv1Ug",
+     "ml_preco": 74.9,
+     "shopee_preco": 56.2,
+     "shopee_visto_em": "2027-01-01T08:37:41-03:00",
+     "ml_visto_em": "2027-01-01T08:33:12-03:00",
+     "shopee_item_id": "22096426333"
     },
     {
      "id": "83c36e6436",
@@ -445,20 +445,9 @@
      "shopee_link": "https://s.shopee.com.br/30qiRYA30K",
      "ml_preco": 69.9,
      "shopee_preco": 59.89,
-     "shopee_visto_em": "2026-12-31T08:36:23-03:00",
-     "ml_visto_em": "2026-12-31T08:30:25-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:32-03:00",
+     "ml_visto_em": "2027-01-01T08:30:28-03:00",
      "shopee_item_id": "2923336344"
-    },
-    {
-     "id": "fc1e142c9f",
-     "titulo": "Calça Jeans Mom Stillger Feminina Cintura Alta Cor Clara",
-     "ml_link": "https://meli.la/2zj8YyS",
-     "shopee_link": "https://s.shopee.com.br/5frTcSv1Ug",
-     "ml_preco": 59.9,
-     "shopee_preco": 69.9,
-     "shopee_visto_em": "2026-12-31T08:36:23-03:00",
-     "ml_visto_em": "2026-12-31T08:32:56-03:00",
-     "shopee_item_id": "22096426333"
     },
     {
      "id": "f6857a5865",
@@ -467,8 +456,8 @@
      "shopee_link": "https://s.shopee.com.br/1BONXYGiTV",
      "ml_preco": 62.99,
      "shopee_preco": 54.99,
-     "shopee_visto_em": "2026-12-31T08:36:15-03:00",
-     "ml_visto_em": "2026-12-31T08:32:03-03:00",
+     "shopee_visto_em": "2027-01-01T08:36:55-03:00",
+     "ml_visto_em": "2027-01-01T08:32:14-03:00",
      "shopee_item_id": "58210307709"
     },
     {
@@ -477,9 +466,9 @@
      "ml_link": "https://meli.la/2jS8omc",
      "shopee_link": "https://s.shopee.com.br/1LiUSUGONu",
      "ml_preco": 52.9,
-     "shopee_preco": 59.9,
-     "shopee_visto_em": "2026-12-31T08:36:23-03:00",
-     "ml_visto_em": "2026-12-31T08:33:34-03:00",
+     "shopee_preco": 59.99,
+     "shopee_visto_em": "2027-01-01T08:37:41-03:00",
+     "ml_visto_em": "2027-01-01T08:33:53-03:00",
      "shopee_item_id": "22197697652"
     },
     {
@@ -489,8 +478,8 @@
      "shopee_link": "https://s.shopee.com.br/8poVOtl9Eo",
      "ml_preco": 57.99,
      "shopee_preco": 59.99,
-     "shopee_visto_em": "2026-12-31T08:36:25-03:00",
-     "ml_visto_em": "2026-12-31T08:30:44-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:07-03:00",
+     "ml_visto_em": "2027-01-01T08:30:50-03:00",
      "shopee_item_id": "53268278858"
     },
     {
@@ -498,31 +487,42 @@
      "titulo": "Calça Jeans Feminina Wide Leg Marmorizada 100% Algodão",
      "ml_link": "https://meli.la/1Dk9UYn",
      "shopee_link": "https://s.shopee.com.br/30qiS9LQlL",
-     "ml_preco": 58.9,
+     "ml_preco": 59.9,
      "shopee_preco": 57.99,
-     "shopee_visto_em": "2026-12-31T08:36:25-03:00",
-     "ml_visto_em": "2026-12-31T08:35:56-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:07-03:00",
+     "ml_visto_em": "2027-01-01T08:36:23-03:00",
      "shopee_item_id": "23293981425"
     },
     {
-     "id": "4cfb8b7370",
-     "titulo": "Calça jeans feminina preta grafite de alta qualidade cintura alta empina",
+     "id": "ca63b55f49",
+     "titulo": "Calça Jeans Feminina Wide Leg Cintura Alta Cargo Pantalona",
+     "ml_link": "https://meli.la/2Fn1SQa",
+     "shopee_link": "https://s.shopee.com.br/1D6sizDZN",
+     "ml_preco": 119.9,
+     "shopee_preco": 120.0,
+     "shopee_visto_em": "2027-01-01T08:36:55-03:00",
+     "ml_visto_em": "2027-01-01T08:30:09-03:00",
+     "shopee_item_id": "23697365380"
+    },
+    {
+     "id": "e461874a96",
+     "titulo": "Calça jeans feminina marmorizada com Lycra empina bumbum",
      "ml_link": null,
-     "shopee_link": "https://s.shopee.com.br/6AnkDNt7Tp",
+     "shopee_link": "https://s.shopee.com.br/5LEdDqwIAa",
      "ml_preco": null,
-     "shopee_preco": 33.84,
-     "shopee_visto_em": "2026-12-31T08:36:32-03:00",
+     "shopee_preco": 47.51,
+     "shopee_visto_em": "2027-01-01T08:37:41-03:00",
      "ml_visto_em": null,
-     "shopee_item_id": "22697559457"
+     "shopee_item_id": "20297975696"
     }
    ]
   },
   {
    "arq": "melhores-vestidos-femininos.html",
    "slug": "melhores-vestidos-femininos",
-   "titulo": "Os 10 melhores vestidos femininos de 2026: Shopee ou Mercado Livre?",
+   "titulo": "Os 10 melhores vestidos femininos de 2027: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-06T08:33:37-03:00",
-   "atualizado_em": "2026-12-31T08:37:13-03:00",
+   "atualizado_em": "2027-01-01T08:41:50-03:00",
    "itens": [
     {
      "id": "2e5593b0b6",
@@ -531,7 +531,7 @@
      "shopee_link": "https://s.shopee.com.br/AAJsykdQ3u",
      "ml_preco": null,
      "shopee_preco": 29.99,
-     "shopee_visto_em": "2026-12-31T08:36:32-03:00",
+     "shopee_visto_em": "2027-01-01T08:38:54-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "22092986251"
     },
@@ -542,7 +542,7 @@
      "shopee_link": "https://s.shopee.com.br/5qArwR4B9a",
      "ml_preco": null,
      "shopee_preco": 29.99,
-     "shopee_visto_em": "2026-12-31T08:36:32-03:00",
+     "shopee_visto_em": "2027-01-01T08:38:54-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "22410204340"
     },
@@ -553,7 +553,7 @@
      "shopee_link": "https://s.shopee.com.br/1BP4GDBgK3",
      "ml_preco": null,
      "shopee_preco": 32.48,
-     "shopee_visto_em": "2026-12-31T08:36:32-03:00",
+     "shopee_visto_em": "2027-01-01T08:38:23-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "58255945749"
     },
@@ -564,7 +564,7 @@
      "shopee_link": "https://s.shopee.com.br/9ph2a8egjs",
      "ml_preco": null,
      "shopee_preco": 37.99,
-     "shopee_visto_em": "2026-12-31T08:36:32-03:00",
+     "shopee_visto_em": "2027-01-01T08:38:23-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "23299009697"
     },
@@ -575,7 +575,7 @@
      "shopee_link": "https://s.shopee.com.br/3g5Ar1ITwA",
      "ml_preco": null,
      "shopee_preco": 39.9,
-     "shopee_visto_em": "2026-12-31T08:36:32-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:14-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "54807278999"
     },
@@ -586,7 +586,7 @@
      "shopee_link": "https://s.shopee.com.br/2qXIFj2tVK",
      "ml_preco": null,
      "shopee_preco": 39.93,
-     "shopee_visto_em": "2026-12-31T08:36:33-03:00",
+     "shopee_visto_em": "2027-01-01T08:38:54-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "23594087525"
     },
@@ -597,7 +597,7 @@
      "shopee_link": "https://s.shopee.com.br/Lp6Z7NsJk",
      "ml_preco": null,
      "shopee_preco": 39.97,
-     "shopee_visto_em": "2026-12-31T08:36:33-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:16-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "22494496950"
     },
@@ -608,9 +608,20 @@
      "shopee_link": "https://s.shopee.com.br/9fNAx819Bc",
      "ml_preco": null,
      "shopee_preco": 41.75,
-     "shopee_visto_em": "2026-12-31T08:36:33-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:16-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "23792898557"
+    },
+    {
+     "id": "7fd89baa43",
+     "titulo": "Vestido Feminino de Alça com Babado Elegante, Delicado e Super",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/6q2SZlRY4f",
+     "ml_preco": null,
+     "shopee_preco": 41.93,
+     "shopee_visto_em": "2027-01-01T08:38:23-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "58253187121"
     },
     {
      "id": "40b2b07eae",
@@ -619,29 +630,18 @@
      "shopee_link": "https://s.shopee.com.br/9fNcNpfK4r",
      "ml_preco": null,
      "shopee_preco": 43.0,
-     "shopee_visto_em": "2026-12-31T08:36:33-03:00",
+     "shopee_visto_em": "2027-01-01T08:38:23-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "23299180161"
-    },
-    {
-     "id": "a3a29cf55d",
-     "titulo": "Vestido Feminino Midi Rodado Detalhe Botão e Blazer Embutido",
-     "ml_link": null,
-     "shopee_link": "https://s.shopee.com.br/1qdl9vka97",
-     "ml_preco": null,
-     "shopee_preco": 44.9,
-     "shopee_visto_em": "2026-12-31T08:36:33-03:00",
-     "ml_visto_em": null,
-     "shopee_item_id": "58208265472"
     }
    ]
   },
   {
    "arq": "melhores-shorts-femininos.html",
    "slug": "melhores-shorts-femininos",
-   "titulo": "Os 10 melhores shorts femininos de 2026: Shopee ou Mercado Livre?",
+   "titulo": "Os 10 melhores shorts femininos de 2027: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-07T08:34:10-03:00",
-   "atualizado_em": "2026-12-31T08:37:13-03:00",
+   "atualizado_em": "2027-01-01T08:41:50-03:00",
    "itens": [
     {
      "id": "8dc68bc4eb",
@@ -650,9 +650,20 @@
      "shopee_link": "https://s.shopee.com.br/6VQaccGAQh",
      "ml_preco": 50.05,
      "shopee_preco": 100.0,
-     "shopee_visto_em": "2026-12-31T08:36:25-03:00",
-     "ml_visto_em": "2026-12-31T08:33:02-03:00",
+     "shopee_visto_em": "2027-01-01T08:36:55-03:00",
+     "ml_visto_em": "2027-01-01T08:33:19-03:00",
      "shopee_item_id": "58210245516"
+    },
+    {
+     "id": "08de14c3ca",
+     "titulo": "Short Jeans Feminino Cintura Alta Cargo Com Lycra Hot Pants",
+     "ml_link": "https://meli.la/2byKsuF",
+     "shopee_link": "https://s.shopee.com.br/3LSs7YGnMh",
+     "ml_preco": 69.9,
+     "shopee_preco": 44.99,
+     "shopee_visto_em": "2027-01-01T08:36:57-03:00",
+     "ml_visto_em": "2027-01-01T08:32:12-03:00",
+     "shopee_item_id": "23998408891"
     },
     {
      "id": "6ee5c76eb3",
@@ -661,8 +672,8 @@
      "shopee_link": "https://s.shopee.com.br/6L7AQJGnle",
      "ml_preco": 54.9,
      "shopee_preco": 84.99,
-     "shopee_visto_em": "2026-12-31T08:36:25-03:00",
-     "ml_visto_em": "2026-12-31T08:34:30-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:07-03:00",
+     "ml_visto_em": "2027-01-01T08:34:54-03:00",
      "shopee_item_id": "51707340435"
     },
     {
@@ -670,22 +681,22 @@
      "titulo": "Bermuda Jeans Feminina Comprida Jorts Cintura Alta Casual",
      "ml_link": "https://meli.la/1rFUBHR",
      "shopee_link": "https://s.shopee.com.br/4qIMdYMVoS",
-     "ml_preco": 74.9,
+     "ml_preco": 71.3,
      "shopee_preco": 100.0,
-     "shopee_visto_em": "2026-12-31T08:36:25-03:00",
-     "ml_visto_em": "2026-12-31T08:32:52-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:07-03:00",
+     "ml_visto_em": "2027-01-01T08:33:08-03:00",
      "shopee_item_id": "23899432219"
     },
     {
-     "id": "08de14c3ca",
-     "titulo": "Short Jeans Feminino Cintura Alta Cargo Com Lycra Hot Pants",
-     "ml_link": "https://meli.la/2byKsuF",
-     "shopee_link": "https://s.shopee.com.br/3LSs7YGnMh",
-     "ml_preco": 49.99,
-     "shopee_preco": 44.99,
-     "shopee_visto_em": "2026-12-31T08:36:15-03:00",
-     "ml_visto_em": "2026-12-31T08:32:01-03:00",
-     "shopee_item_id": "23998408891"
+     "id": "8f46436134",
+     "titulo": "Bermuda Ciclista Jeans Feminina Cintura Alta Com Elastano",
+     "ml_link": "https://meli.la/2iueaSC",
+     "shopee_link": "https://s.shopee.com.br/908073FZbj",
+     "ml_preco": 47.29,
+     "shopee_preco": 39.99,
+     "shopee_visto_em": "2027-01-01T08:39:27-03:00",
+     "ml_visto_em": "2027-01-01T08:36:42-03:00",
+     "shopee_item_id": "46105245681"
     },
     {
      "id": "e0bb91da1c",
@@ -694,7 +705,7 @@
      "shopee_link": "https://s.shopee.com.br/3g6PEs90KA",
      "ml_preco": null,
      "shopee_preco": 19.9,
-     "shopee_visto_em": "2026-12-31T08:36:33-03:00",
+     "shopee_visto_em": "2027-01-01T08:38:36-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "22494695299"
     },
@@ -705,7 +716,7 @@
      "shopee_link": "https://s.shopee.com.br/4LM6266SyE",
      "ml_preco": null,
      "shopee_preco": 22.79,
-     "shopee_visto_em": "2026-12-31T08:36:33-03:00",
+     "shopee_visto_em": "2027-01-01T08:38:36-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "58266496440"
     },
@@ -716,61 +727,50 @@
      "shopee_link": "https://s.shopee.com.br/7AgHPIvgE0",
      "ml_preco": null,
      "shopee_preco": 27.48,
-     "shopee_visto_em": "2026-12-31T08:36:33-03:00",
+     "shopee_visto_em": "2027-01-01T08:38:36-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "22594717494"
     },
     {
-     "id": "ed6f30736f",
-     "titulo": "Short Alfaiataria Feminino Premium Cintura Alta com Cinto e Ziper Lateral",
+     "id": "756a0b3d5e",
+     "titulo": "Short Saia Alfaiataria Feminino com Zíper e Laço Cintura Alta",
      "ml_link": null,
-     "shopee_link": "https://s.shopee.com.br/4VfWEP5pdH",
+     "shopee_link": "https://s.shopee.com.br/2BHfyR3L3x",
      "ml_preco": null,
-     "shopee_preco": 36.99,
-     "shopee_visto_em": "2026-12-31T08:36:35-03:00",
+     "shopee_preco": 29.3,
+     "shopee_visto_em": "2027-01-01T08:38:36-03:00",
      "ml_visto_em": null,
-     "shopee_item_id": "58215770318"
+     "shopee_item_id": "23094515580"
     },
     {
-     "id": "6f6e3f776e",
-     "titulo": "Short Feminino Marrante Reto Em Dominique Cintura Alta Com Botão Frontal E",
+     "id": "d90fdc1fdc",
+     "titulo": "Bermuda Feminino Social LInho Alfaiataria Rústico Elegante com Bolso",
      "ml_link": null,
-     "shopee_link": "https://s.shopee.com.br/2qXIFLCB13",
+     "shopee_link": "https://s.shopee.com.br/2gDs32CoM0",
      "ml_preco": null,
-     "shopee_preco": 37.99,
-     "shopee_visto_em": "2026-12-31T08:36:35-03:00",
+     "shopee_preco": 34.99,
+     "shopee_visto_em": "2027-01-01T08:38:36-03:00",
      "ml_visto_em": null,
-     "shopee_item_id": "58254242708"
-    },
-    {
-     "id": "c1c51323cf",
-     "titulo": "Short Feminino Alfaiataria Neoprene Premium Cintura Alta com Cinto Grosso",
-     "ml_link": null,
-     "shopee_link": "https://s.shopee.com.br/7Kzhbbv2t1",
-     "ml_preco": null,
-     "shopee_preco": 39.9,
-     "shopee_visto_em": "2026-12-29T12:36:45-03:00",
-     "ml_visto_em": null,
-     "shopee_item_id": "43408872782"
+     "shopee_item_id": "22893541408"
     }
    ]
   },
   {
    "arq": "melhores-calcas-de-alfaiataria.html",
    "slug": "melhores-calcas-de-alfaiataria",
-   "titulo": "As 10 melhores calças de alfaiataria de 2026: Shopee ou Mercado Livre?",
+   "titulo": "As 10 melhores calças de alfaiataria de 2027: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-08T08:34:31-03:00",
-   "atualizado_em": "2026-12-31T08:37:13-03:00",
+   "atualizado_em": "2027-01-01T08:41:50-03:00",
    "itens": [
     {
      "id": "8bd46fe3b4",
      "titulo": "Calça Alfaiataria Feminina Wide Leg Social Cintura Alta",
      "ml_link": "https://meli.la/1kZQq5q",
      "shopee_link": "https://s.shopee.com.br/4LLPJNQWSk",
-     "ml_preco": 49.9,
+     "ml_preco": 46.99,
      "shopee_preco": 34.9,
-     "shopee_visto_em": "2026-12-31T08:36:15-03:00",
-     "ml_visto_em": "2026-12-31T08:31:39-03:00",
+     "shopee_visto_em": "2027-01-01T08:36:55-03:00",
+     "ml_visto_em": "2027-01-01T08:31:49-03:00",
      "shopee_item_id": "23198467171"
     },
     {
@@ -780,7 +780,7 @@
      "shopee_link": "https://s.shopee.com.br/2BHbRoQn0R",
      "ml_preco": null,
      "shopee_preco": 34.9,
-     "shopee_visto_em": "2026-12-31T08:36:30-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:12-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "46412846242"
     },
@@ -791,7 +791,7 @@
      "shopee_link": "https://s.shopee.com.br/1BP4FyUb25",
      "ml_preco": null,
      "shopee_preco": 35.99,
-     "shopee_visto_em": "2026-12-31T08:36:35-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:17-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "29787449408"
     },
@@ -802,7 +802,7 @@
      "shopee_link": "https://s.shopee.com.br/AKdJAovhQl",
      "ml_preco": null,
      "shopee_preco": 39.78,
-     "shopee_visto_em": "2026-12-31T08:36:35-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:17-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "20099603380"
     },
@@ -813,7 +813,7 @@
      "shopee_link": "https://s.shopee.com.br/BWX48YP3r",
      "ml_preco": null,
      "shopee_preco": 39.84,
-     "shopee_visto_em": "2026-12-31T08:36:35-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:17-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "58254927126"
     },
@@ -824,7 +824,7 @@
      "shopee_link": "https://s.shopee.com.br/9fNcNayEmZ",
      "ml_preco": null,
      "shopee_preco": 39.89,
-     "shopee_visto_em": "2026-12-31T08:36:32-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:12-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "23698781271"
     },
@@ -835,7 +835,7 @@
      "shopee_link": "https://s.shopee.com.br/AUwjN7v45m",
      "ml_preco": null,
      "shopee_preco": 49.9,
-     "shopee_visto_em": "2026-12-31T08:36:35-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:17-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "23194374313"
     },
@@ -846,7 +846,7 @@
      "shopee_link": "https://s.shopee.com.br/2VuRqQPWKT",
      "ml_preco": null,
      "shopee_preco": 49.99,
-     "shopee_visto_em": "2026-12-31T08:36:35-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:17-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "58200475144"
     },
@@ -857,7 +857,7 @@
      "shopee_link": "https://s.shopee.com.br/LpxGRXliq",
      "ml_preco": null,
      "shopee_preco": 54.99,
-     "shopee_visto_em": "2026-12-31T08:36:37-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:17-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "58250157929"
     },
@@ -867,8 +867,8 @@
      "ml_link": null,
      "shopee_link": "https://s.shopee.com.br/2gDs2jOsza",
      "ml_preco": null,
-     "shopee_preco": 67.99,
-     "shopee_visto_em": "2026-12-31T08:36:37-03:00",
+     "shopee_preco": 61.19,
+     "shopee_visto_em": "2027-01-01T08:37:19-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "23897904339"
     }
@@ -877,9 +877,9 @@
   {
    "arq": "melhores-vestidos-longos.html",
    "slug": "melhores-vestidos-longos",
-   "titulo": "Os 10 melhores vestidos longos de 2026: Shopee ou Mercado Livre?",
+   "titulo": "Os 10 melhores vestidos longos de 2027: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-09T08:35:36-03:00",
-   "atualizado_em": "2026-12-31T08:37:13-03:00",
+   "atualizado_em": "2027-01-01T08:41:50-03:00",
    "itens": [
     {
      "id": "2e5593b0b6",
@@ -888,7 +888,7 @@
      "shopee_link": "https://s.shopee.com.br/AAJsykdQ3u",
      "ml_preco": null,
      "shopee_preco": 29.99,
-     "shopee_visto_em": "2026-12-31T08:36:32-03:00",
+     "shopee_visto_em": "2027-01-01T08:38:54-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "22092986251"
     },
@@ -899,7 +899,7 @@
      "shopee_link": "https://s.shopee.com.br/1BP4GDBgK3",
      "ml_preco": null,
      "shopee_preco": 32.48,
-     "shopee_visto_em": "2026-12-31T08:36:32-03:00",
+     "shopee_visto_em": "2027-01-01T08:38:23-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "58255945749"
     },
@@ -910,7 +910,7 @@
      "shopee_link": "https://s.shopee.com.br/9ph2a8egjs",
      "ml_preco": null,
      "shopee_preco": 37.99,
-     "shopee_visto_em": "2026-12-31T08:36:32-03:00",
+     "shopee_visto_em": "2027-01-01T08:38:23-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "23299009697"
     },
@@ -921,20 +921,9 @@
      "shopee_link": "https://s.shopee.com.br/9fNcNpfK4r",
      "ml_preco": null,
      "shopee_preco": 43.0,
-     "shopee_visto_em": "2026-12-31T08:36:33-03:00",
+     "shopee_visto_em": "2027-01-01T08:38:23-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "23299180161"
-    },
-    {
-     "id": "c9908a2d0d",
-     "titulo": "Vestido Feminino Longo Festa Um Ombro Só Gola Alta Fenda Suplex Elegante",
-     "ml_link": null,
-     "shopee_link": "https://s.shopee.com.br/3LTYqe0zUV",
-     "ml_preco": null,
-     "shopee_preco": 46.7,
-     "shopee_visto_em": "2026-12-31T08:36:37-03:00",
-     "ml_visto_em": null,
-     "shopee_item_id": "58252280133"
     },
     {
      "id": "a07578ac2a",
@@ -943,20 +932,9 @@
      "shopee_link": "https://s.shopee.com.br/7fbYAY1Po8",
      "ml_preco": null,
      "shopee_preco": 49.99,
-     "shopee_visto_em": "2026-12-31T08:36:16-03:00",
+     "shopee_visto_em": "2027-01-01T08:36:57-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "58214472436"
-    },
-    {
-     "id": "6b5844ad67",
-     "titulo": "Vestido Feminino Longo de Alças ajustáveis Lastex Elegante",
-     "ml_link": null,
-     "shopee_link": "https://s.shopee.com.br/3B98oGwTkS",
-     "ml_preco": null,
-     "shopee_preco": 49.99,
-     "shopee_visto_em": "2026-12-31T08:36:37-03:00",
-     "ml_visto_em": null,
-     "shopee_item_id": "20197101586"
     },
     {
      "id": "2418f1a138",
@@ -965,20 +943,20 @@
      "shopee_link": "https://s.shopee.com.br/6VPamOjmym",
      "ml_preco": null,
      "shopee_preco": 49.99,
-     "shopee_visto_em": "2026-12-31T08:36:37-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:19-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "58205132641"
     },
     {
-     "id": "41dba2a93d",
-     "titulo": "Vestido Feminino Longo com Babado Com Forro Elegante Gola V",
+     "id": "b4dab22766",
+     "titulo": "Vestido Longo Feminino Elegante Fresquinho Natal Festa",
      "ml_link": null,
-     "shopee_link": "https://s.shopee.com.br/2La1kW4IAN",
+     "shopee_link": "https://s.shopee.com.br/9V3OSvCE58",
      "ml_preco": null,
-     "shopee_preco": 52.9,
-     "shopee_visto_em": "2026-12-31T08:36:37-03:00",
+     "shopee_preco": 61.99,
+     "shopee_visto_em": "2027-01-01T08:37:19-03:00",
      "ml_visto_em": null,
-     "shopee_item_id": "18998282252"
+     "shopee_item_id": "58220708715"
     },
     {
      "id": "d430363bd7",
@@ -986,19 +964,41 @@
      "ml_link": null,
      "shopee_link": "https://s.shopee.com.br/4VfWEmwY7k",
      "ml_preco": null,
-     "shopee_preco": 58.5,
-     "shopee_visto_em": "2026-12-31T08:36:37-03:00",
+     "shopee_preco": 64.99,
+     "shopee_visto_em": "2027-01-01T08:38:54-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "28393955868"
+    },
+    {
+     "id": "e87b0083bd",
+     "titulo": "Vestido Longo Liso Feminina Bicolor com forrto Casual Tecido Duna H-11",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/115e3uCJf0",
+     "ml_preco": null,
+     "shopee_preco": 66.8,
+     "shopee_visto_em": "2027-01-01T08:38:23-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "20199832540"
+    },
+    {
+     "id": "d6ddc6e93e",
+     "titulo": "Vestido Longo Feminino Tomara que Caia Alfaiataria Elegante Festa Formatura",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/4B2fqAxoni",
+     "ml_preco": null,
+     "shopee_preco": 67.0,
+     "shopee_visto_em": "2027-01-01T08:38:54-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "58256459079"
     }
    ]
   },
   {
    "arq": "melhores-vestidos-de-festa.html",
    "slug": "melhores-vestidos-de-festa",
-   "titulo": "Os 10 melhores vestidos de festa de 2026: Shopee ou Mercado Livre?",
+   "titulo": "Os 10 melhores vestidos de festa de 2027: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-10T08:35:37-03:00",
-   "atualizado_em": "2026-12-31T08:37:13-03:00",
+   "atualizado_em": "2027-01-01T08:41:50-03:00",
    "itens": [
     {
      "id": "2e5593b0b6",
@@ -1007,7 +1007,7 @@
      "shopee_link": "https://s.shopee.com.br/AAJsykdQ3u",
      "ml_preco": null,
      "shopee_preco": 29.99,
-     "shopee_visto_em": "2026-12-31T08:36:32-03:00",
+     "shopee_visto_em": "2027-01-01T08:38:54-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "22092986251"
     },
@@ -1018,7 +1018,7 @@
      "shopee_link": "https://s.shopee.com.br/2qXIFj2tVK",
      "ml_preco": null,
      "shopee_preco": 39.93,
-     "shopee_visto_em": "2026-12-31T08:36:33-03:00",
+     "shopee_visto_em": "2027-01-01T08:38:54-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "23594087525"
     },
@@ -1029,20 +1029,9 @@
      "shopee_link": "https://s.shopee.com.br/Lp6Z7NsJk",
      "ml_preco": null,
      "shopee_preco": 39.97,
-     "shopee_visto_em": "2026-12-31T08:36:33-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:16-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "22494496950"
-    },
-    {
-     "id": "c9908a2d0d",
-     "titulo": "Vestido Feminino Longo Festa Um Ombro Só Gola Alta Fenda Suplex Elegante",
-     "ml_link": null,
-     "shopee_link": "https://s.shopee.com.br/3LTYqe0zUV",
-     "ml_preco": null,
-     "shopee_preco": 46.7,
-     "shopee_visto_em": "2026-12-31T08:36:37-03:00",
-     "ml_visto_em": null,
-     "shopee_item_id": "58252280133"
     },
     {
      "id": "2418f1a138",
@@ -1051,7 +1040,7 @@
      "shopee_link": "https://s.shopee.com.br/6VPamOjmym",
      "ml_preco": null,
      "shopee_preco": 49.99,
-     "shopee_visto_em": "2026-12-31T08:36:37-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:19-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "58205132641"
     },
@@ -1062,20 +1051,9 @@
      "shopee_link": "https://s.shopee.com.br/3Vmz2x0M9W",
      "ml_preco": null,
      "shopee_preco": 56.0,
-     "shopee_visto_em": "2026-12-31T08:36:37-03:00",
+     "shopee_visto_em": "2027-01-01T08:38:54-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "22294356129"
-    },
-    {
-     "id": "d430363bd7",
-     "titulo": "Vestido Feminino Longo Um Ombro Só Festa Elegante",
-     "ml_link": null,
-     "shopee_link": "https://s.shopee.com.br/4VfWEmwY7k",
-     "ml_preco": null,
-     "shopee_preco": 58.5,
-     "shopee_visto_em": "2026-12-31T08:36:37-03:00",
-     "ml_visto_em": null,
-     "shopee_item_id": "28393955868"
     },
     {
      "id": "b4dab22766",
@@ -1083,10 +1061,21 @@
      "ml_link": null,
      "shopee_link": "https://s.shopee.com.br/9V3OSvCE58",
      "ml_preco": null,
-     "shopee_preco": 61.9,
-     "shopee_visto_em": "2026-12-31T08:36:29-03:00",
+     "shopee_preco": 61.99,
+     "shopee_visto_em": "2027-01-01T08:37:19-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "58220708715"
+    },
+    {
+     "id": "d430363bd7",
+     "titulo": "Vestido Feminino Longo Um Ombro Só Festa Elegante",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/4VfWEmwY7k",
+     "ml_preco": null,
+     "shopee_preco": 64.99,
+     "shopee_visto_em": "2027-01-01T08:38:54-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "28393955868"
     },
     {
      "id": "d6ddc6e93e",
@@ -1095,7 +1084,7 @@
      "shopee_link": "https://s.shopee.com.br/4B2fqAxoni",
      "ml_preco": null,
      "shopee_preco": 67.0,
-     "shopee_visto_em": "2026-12-31T08:36:38-03:00",
+     "shopee_visto_em": "2027-01-01T08:38:54-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "58256459079"
     },
@@ -1106,18 +1095,29 @@
      "shopee_link": "https://s.shopee.com.br/3LSZ0iN4Fy",
      "ml_preco": null,
      "shopee_preco": 71.9,
-     "shopee_visto_em": "2026-12-31T08:36:38-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:21-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "22299306203"
+    },
+    {
+     "id": "440a78f2b8",
+     "titulo": "Vestido longo com laço no ombro, alça única regulável, cinto, forro e bojo |",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/9KklzDgakp",
+     "ml_preco": null,
+     "shopee_preco": 79.8,
+     "shopee_visto_em": "2027-01-01T08:38:54-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "22499172822"
     }
    ]
   },
   {
    "arq": "melhores-bolsas-de-ombro.html",
    "slug": "melhores-bolsas-de-ombro",
-   "titulo": "As 10 melhores bolsas de ombro de 2026: Shopee ou Mercado Livre?",
+   "titulo": "As 10 melhores bolsas de ombro de 2027: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-11T08:35:08-03:00",
-   "atualizado_em": "2026-12-31T08:37:13-03:00",
+   "atualizado_em": "2027-01-01T08:41:50-03:00",
    "itens": [
     {
      "id": "38fe17c362",
@@ -1126,8 +1126,8 @@
      "shopee_link": "https://s.shopee.com.br/1gKIvdLNyQ",
      "ml_preco": 39.9,
      "shopee_preco": 33.9,
-     "shopee_visto_em": "2026-12-31T08:36:23-03:00",
-     "ml_visto_em": "2026-12-31T08:30:23-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:06-03:00",
+     "ml_visto_em": "2027-01-01T08:30:26-03:00",
      "shopee_item_id": "50052464135"
     },
     {
@@ -1135,10 +1135,10 @@
      "titulo": "Bolsa Feminina Baguete De Ombro Com Detalhes Em Dourado",
      "ml_link": "https://meli.la/1ax4btB",
      "shopee_link": "https://s.shopee.com.br/W8gkUFDNS",
-     "ml_preco": 32.21,
-     "shopee_preco": 34.68,
-     "shopee_visto_em": "2026-12-31T08:36:15-03:00",
-     "ml_visto_em": "2026-12-31T08:30:04-03:00",
+     "ml_preco": 69.9,
+     "shopee_preco": 68.0,
+     "shopee_visto_em": "2027-01-01T08:36:57-03:00",
+     "ml_visto_em": "2027-01-01T08:30:06-03:00",
      "shopee_item_id": "23694059682"
     },
     {
@@ -1148,7 +1148,7 @@
      "shopee_link": "https://s.shopee.com.br/7fbjYEWIi4",
      "ml_preco": null,
      "shopee_preco": 27.99,
-     "shopee_visto_em": "2026-12-31T08:36:30-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:12-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "22498949317"
     },
@@ -1159,7 +1159,7 @@
      "shopee_link": "https://s.shopee.com.br/BVxj8qEhg",
      "ml_preco": null,
      "shopee_preco": 27.99,
-     "shopee_visto_em": "2026-12-31T08:36:38-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:21-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "58268139469"
     },
@@ -1170,7 +1170,7 @@
      "shopee_link": "https://s.shopee.com.br/40ibmSCYTj",
      "ml_preco": null,
      "shopee_preco": 30.9,
-     "shopee_visto_em": "2026-12-31T08:36:30-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:12-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "44361327818"
     },
@@ -1181,7 +1181,7 @@
      "shopee_link": "https://s.shopee.com.br/6q3OiXtVg9",
      "ml_preco": null,
      "shopee_preco": 32.36,
-     "shopee_visto_em": "2026-12-31T08:36:30-03:00",
+     "shopee_visto_em": "2027-01-01T08:38:29-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "23298047888"
     },
@@ -1192,7 +1192,7 @@
      "shopee_link": "https://s.shopee.com.br/3VmAZ1lLRS",
      "ml_preco": null,
      "shopee_preco": 34.99,
-     "shopee_visto_em": "2026-12-31T08:36:38-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:21-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "23699136916"
     },
@@ -1203,7 +1203,7 @@
      "shopee_link": "https://s.shopee.com.br/60TVXbOgiw",
      "ml_preco": null,
      "shopee_preco": 38.98,
-     "shopee_visto_em": "2026-12-31T08:36:38-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:21-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "22399135434"
     },
@@ -1213,30 +1213,30 @@
      "ml_link": null,
      "shopee_link": "https://s.shopee.com.br/5fqf8zPxOu",
      "ml_preco": null,
-     "shopee_preco": 39.15,
-     "shopee_visto_em": "2026-12-31T08:36:38-03:00",
+     "shopee_preco": 39.9,
+     "shopee_visto_em": "2027-01-01T08:37:21-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "54651903300"
     },
     {
-     "id": "ce2b81b920",
-     "titulo": "ROMANTIC CROWN Bolsa Feminina Pequena de Ombro Impermeável, Mini Tiracolo de",
+     "id": "4f02442034",
+     "titulo": "ROMANTIC CROWN Boisa de Ombro Feminino com Alça Ajustável, Bolsa Feminina",
      "ml_link": null,
-     "shopee_link": "https://s.shopee.com.br/5VY185yaNl",
+     "shopee_link": "https://s.shopee.com.br/60UHj0wgMu",
      "ml_preco": null,
      "shopee_preco": 69.98,
-     "shopee_visto_em": "2026-12-31T08:36:38-03:00",
+     "shopee_visto_em": "2027-01-01T08:38:29-03:00",
      "ml_visto_em": null,
-     "shopee_item_id": "21099546181"
+     "shopee_item_id": "22693513091"
     }
    ]
   },
   {
    "arq": "melhores-conjuntos-femininos.html",
    "slug": "melhores-conjuntos-femininos",
-   "titulo": "Os 10 melhores conjuntos femininos de 2026: Shopee ou Mercado Livre?",
+   "titulo": "Os 10 melhores conjuntos femininos de 2027: Shopee ou Mercado Livre?",
    "criado_em": "2026-12-15T08:35:59-03:00",
-   "atualizado_em": "2026-12-31T08:37:13-03:00",
+   "atualizado_em": "2027-01-01T08:41:50-03:00",
    "itens": [
     {
      "id": "a8b70b7c96",
@@ -1245,8 +1245,8 @@
      "shopee_link": "https://s.shopee.com.br/1qe33WRccr",
      "ml_preco": 66.25,
      "shopee_preco": 41.99,
-     "shopee_visto_em": "2026-12-31T08:36:23-03:00",
-     "ml_visto_em": "2026-12-31T08:34:16-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:06-03:00",
+     "ml_visto_em": "2027-01-01T08:34:38-03:00",
      "shopee_item_id": "58204579915"
     },
     {
@@ -1255,8 +1255,8 @@
      "ml_link": null,
      "shopee_link": "https://s.shopee.com.br/5frTcwI5s9",
      "ml_preco": null,
-     "shopee_preco": 54.89,
-     "shopee_visto_em": "2026-12-31T08:36:38-03:00",
+     "shopee_preco": 54.94,
+     "shopee_visto_em": "2027-01-01T08:39:01-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "58256770467"
     },
@@ -1267,20 +1267,9 @@
      "shopee_link": "https://s.shopee.com.br/9Kk3uIxBPr",
      "ml_preco": null,
      "shopee_preco": 54.99,
-     "shopee_visto_em": "2026-12-31T08:36:29-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:23-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "58265673766"
-    },
-    {
-     "id": "3003a34424",
-     "titulo": "Conjunto Colete e Short Alfaiataria Feminino Elegante Trabalho Evento Moda",
-     "ml_link": null,
-     "shopee_link": "https://s.shopee.com.br/5VY3QdIjD8",
-     "ml_preco": null,
-     "shopee_preco": 55.99,
-     "shopee_visto_em": "2026-12-31T08:36:40-03:00",
-     "ml_visto_em": null,
-     "shopee_item_id": "23594633836"
     },
     {
      "id": "ae38f88c25",
@@ -1289,7 +1278,7 @@
      "shopee_link": "https://s.shopee.com.br/40jFdsORFi",
      "ml_preco": null,
      "shopee_preco": 64.88,
-     "shopee_visto_em": "2026-12-31T08:36:40-03:00",
+     "shopee_visto_em": "2027-01-01T08:39:01-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "20097808963"
     },
@@ -1300,7 +1289,7 @@
      "shopee_link": "https://s.shopee.com.br/7pvyCWt8s4",
      "ml_preco": null,
      "shopee_preco": 64.99,
-     "shopee_visto_em": "2026-12-31T08:36:40-03:00",
+     "shopee_visto_em": "2027-01-01T08:39:01-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "58252572995"
     },
@@ -1311,7 +1300,7 @@
      "shopee_link": "https://s.shopee.com.br/6AnkDrGBrK",
      "ml_preco": null,
      "shopee_preco": 68.99,
-     "shopee_visto_em": "2026-12-31T08:36:40-03:00",
+     "shopee_visto_em": "2027-01-01T08:39:01-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "53266360618"
     },
@@ -1322,7 +1311,7 @@
      "shopee_link": "https://s.shopee.com.br/30qiReBXg6",
      "ml_preco": null,
      "shopee_preco": 69.97,
-     "shopee_visto_em": "2026-12-31T08:36:40-03:00",
+     "shopee_visto_em": "2027-01-01T08:39:01-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "58261931915"
     },
@@ -1333,7 +1322,7 @@
      "shopee_link": "https://s.shopee.com.br/6L7AQAFYWL",
      "ml_preco": null,
      "shopee_preco": 69.97,
-     "shopee_visto_em": "2026-12-31T08:36:40-03:00",
+     "shopee_visto_em": "2027-01-01T08:39:01-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "58262992055"
     },
@@ -1344,18 +1333,29 @@
      "shopee_link": "https://s.shopee.com.br/5qAtpFHSXA",
      "ml_preco": null,
      "shopee_preco": 69.99,
-     "shopee_visto_em": "2026-12-31T08:36:40-03:00",
+     "shopee_visto_em": "2027-01-01T08:39:01-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "43567880903"
+    },
+    {
+     "id": "5d2fb3d1f1",
+     "titulo": "Conjunto Feminino Alfaiataria Short e Blusa Peplum Elegante",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/5qABoFfguG",
+     "ml_preco": null,
+     "shopee_preco": 79.5,
+     "shopee_visto_em": "2027-01-01T08:39:01-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "46957304505"
     }
    ]
   },
   {
    "arq": "ar-condicionado-inverter-12000-btus.html",
    "slug": "ar-condicionado-inverter-12000-btus",
-   "titulo": "Ar-condicionado inverter 12.000 BTUs: opções e preços (2026)",
-   "criado_em": "2026-12-31T08:37:13-03:00",
-   "atualizado_em": "2026-12-31T08:37:13-03:00",
+   "titulo": "Ar-condicionado inverter 12.000 BTUs: opções e preços (2027)",
+   "criado_em": "2027-01-01T08:41:50-03:00",
+   "atualizado_em": "2027-01-01T08:41:50-03:00",
    "itens": [
     {
      "id": "5dd9991f1a",
@@ -1364,20 +1364,9 @@
      "shopee_link": "https://s.shopee.com.br/AKdJTGDYY8",
      "ml_preco": null,
      "shopee_preco": 3998.91,
-     "shopee_visto_em": "2026-12-31T08:36:21-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:03-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "58266067736"
-    },
-    {
-     "id": "e64d8ef146",
-     "titulo": "Ar Condicionado Bi Split Inverter Philco 9000 e 12000 BTU/h Quente e Frio",
-     "ml_link": null,
-     "shopee_link": "https://s.shopee.com.br/20yChcRckv",
-     "ml_preco": null,
-     "shopee_preco": 4798.0,
-     "shopee_visto_em": "2026-12-31T08:36:21-03:00",
-     "ml_visto_em": null,
-     "shopee_item_id": "58253762679"
     },
     {
      "id": "b0f541e8b0",
@@ -1386,9 +1375,20 @@
      "shopee_link": "https://s.shopee.com.br/1W1w6hTWlk",
      "ml_preco": null,
      "shopee_preco": 3177.89,
-     "shopee_visto_em": "2026-12-31T08:36:20-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:03-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "22295086445"
+    },
+    {
+     "id": "e64d8ef146",
+     "titulo": "Ar Condicionado Bi Split Inverter Philco 9000 e 12000 BTU/h Quente e Frio",
+     "ml_link": null,
+     "shopee_link": "https://s.shopee.com.br/20yChcRckv",
+     "ml_preco": null,
+     "shopee_preco": 4798.0,
+     "shopee_visto_em": "2027-01-01T08:37:03-03:00",
+     "ml_visto_em": null,
+     "shopee_item_id": "58253762679"
     },
     {
      "id": "f7cdedbf41",
@@ -1397,7 +1397,7 @@
      "shopee_link": "https://s.shopee.com.br/gSp7AWhSX",
      "ml_preco": null,
      "shopee_preco": 2172.83,
-     "shopee_visto_em": "2026-12-30T10:28:54-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:01-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "52468625726"
     },
@@ -1428,9 +1428,9 @@
   {
    "arq": "robo-aspirador-ate-2000.html",
    "slug": "robo-aspirador-ate-2000",
-   "titulo": "Robô aspirador até R$ 2.000: qual escolher (2026)",
-   "criado_em": "2026-12-31T08:37:13-03:00",
-   "atualizado_em": "2026-12-31T08:37:13-03:00",
+   "titulo": "Robô aspirador até R$ 2.000: qual escolher (2027)",
+   "criado_em": "2027-01-01T08:41:50-03:00",
+   "atualizado_em": "2027-01-01T08:41:50-03:00",
    "itens": [
     {
      "id": "6a37d951f5",
@@ -1438,8 +1438,8 @@
      "ml_link": null,
      "shopee_link": "https://s.shopee.com.br/50boH8gbMi",
      "ml_preco": null,
-     "shopee_preco": 1519.0,
-     "shopee_visto_em": "2026-12-31T08:36:20-03:00",
+     "shopee_preco": 1594.0,
+     "shopee_visto_em": "2027-01-01T08:37:01-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "23499427738"
     },
@@ -1486,26 +1486,15 @@
      "shopee_visto_em": "2026-12-30T10:29:02-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "29141542981"
-    },
-    {
-     "id": "94387b9ef6",
-     "titulo": "Robô Aspirador Positivo PRA90 3 em 1 Varre Aspira Passa Pano Wi-Fi Alexa",
-     "ml_link": "https://meli.la/2TsAZsh",
-     "shopee_link": null,
-     "ml_preco": 272.8,
-     "shopee_preco": null,
-     "shopee_visto_em": null,
-     "ml_visto_em": "2026-12-29T08:35:28-03:00",
-     "shopee_item_id": null
     }
    ]
   },
   {
    "arq": "air-fryer-para-familia.html",
    "slug": "air-fryer-para-familia",
-   "titulo": "Air fryer para família: modelos oven e grandes (2026)",
-   "criado_em": "2026-12-31T08:37:13-03:00",
-   "atualizado_em": "2026-12-31T08:37:13-03:00",
+   "titulo": "Air fryer para família: modelos oven e grandes (2027)",
+   "criado_em": "2027-01-01T08:41:50-03:00",
+   "atualizado_em": "2027-01-01T08:41:50-03:00",
    "itens": [
     {
      "id": "a1f06857e7",
@@ -1578,9 +1567,9 @@
   {
    "arq": "smart-tv-50-polegadas-4k.html",
    "slug": "smart-tv-50-polegadas-4k",
-   "titulo": "Smart TV 50 polegadas 4K: opções e preços (2026)",
-   "criado_em": "2026-12-31T08:37:13-03:00",
-   "atualizado_em": "2026-12-31T08:37:13-03:00",
+   "titulo": "Smart TV 50 polegadas 4K: opções e preços (2027)",
+   "criado_em": "2027-01-01T08:41:50-03:00",
+   "atualizado_em": "2027-01-01T08:41:50-03:00",
    "itens": [
     {
      "id": "9d500ccd27",
@@ -1589,7 +1578,7 @@
      "shopee_link": "https://s.shopee.com.br/907x2VIeV0",
      "ml_preco": null,
      "shopee_preco": 2799.9,
-     "shopee_visto_em": "2026-12-31T08:36:20-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:01-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "58216580529"
     },
@@ -1600,7 +1589,7 @@
      "shopee_link": "https://s.shopee.com.br/AUwkpGCwSR",
      "ml_preco": null,
      "shopee_preco": 2452.9,
-     "shopee_visto_em": "2026-12-31T08:36:20-03:00",
+     "shopee_visto_em": "2027-01-01T08:37:01-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "58212353241"
     },
@@ -1610,8 +1599,8 @@
      "ml_link": null,
      "shopee_link": "https://s.shopee.com.br/2BHctwifMY",
      "ml_preco": null,
-     "shopee_preco": 2299.9,
-     "shopee_visto_em": "2026-12-31T08:36:20-03:00",
+     "shopee_preco": 2139.9,
+     "shopee_visto_em": "2027-01-01T08:37:01-03:00",
      "ml_visto_em": null,
      "shopee_item_id": "58266566152"
     },
@@ -1642,9 +1631,9 @@
   {
    "arq": "ventilador-ou-climatizador.html",
    "slug": "ventilador-ou-climatizador",
-   "titulo": "Ventilador e climatizador para o verão: opções e preços (2026)",
-   "criado_em": "2026-12-31T08:37:13-03:00",
-   "atualizado_em": "2026-12-31T08:37:13-03:00",
+   "titulo": "Ventilador e climatizador para o verão: opções e preços (2027)",
+   "criado_em": "2027-01-01T08:41:50-03:00",
+   "atualizado_em": "2027-01-01T08:41:50-03:00",
    "itens": [
     {
      "id": "634e97b865",
@@ -1676,7 +1665,7 @@
      "ml_preco": 357.2,
      "shopee_preco": null,
      "shopee_visto_em": null,
-     "ml_visto_em": "2026-12-31T08:34:14-03:00",
+     "ml_visto_em": "2027-01-01T08:34:35-03:00",
      "shopee_item_id": null
     },
     {
@@ -1717,9 +1706,9 @@
   {
    "arq": "air-fryer-ate-500.html",
    "slug": "air-fryer-ate-500",
-   "titulo": "Air fryer até R$ 500: opções e preços (2026)",
-   "criado_em": "2026-12-31T08:37:13-03:00",
-   "atualizado_em": "2026-12-31T08:37:13-03:00",
+   "titulo": "Air fryer até R$ 500: opções e preços (2027)",
+   "criado_em": "2027-01-01T08:41:50-03:00",
+   "atualizado_em": "2027-01-01T08:41:50-03:00",
    "itens": [
     {
      "id": "798dbe372b",
@@ -1759,10 +1748,10 @@
      "titulo": "Fritadeira Air Fryer 5,5l Widemax Com Interior De Alumínio 1900w Midea",
      "ml_link": "https://meli.la/1R4KZMp",
      "shopee_link": null,
-     "ml_preco": 319.0,
+     "ml_preco": 293.48,
      "shopee_preco": null,
      "shopee_visto_em": null,
-     "ml_visto_em": "2026-12-31T08:31:55-03:00",
+     "ml_visto_em": "2027-01-01T08:32:05-03:00",
      "shopee_item_id": null
     },
     {
@@ -1773,7 +1762,7 @@
      "ml_preco": 284.56,
      "shopee_preco": null,
      "shopee_visto_em": null,
-     "ml_visto_em": "2026-12-31T08:31:31-03:00",
+     "ml_visto_em": "2027-01-01T08:31:41-03:00",
      "shopee_item_id": null
     }
    ]
@@ -1808,32 +1797,6 @@
  ],
  "itens": [
   {
-   "id": "80170ada4a",
-   "categoria": "moda",
-   "titulo": "Conjunto Feminino Linho Calça Pantalona E Blusa Regata",
-   "nivel": "equivalente",
-   "ml_preco": 189.99,
-   "ml_link": "https://meli.la/2UFkWvZ",
-   "shopee_preco": 55.9,
-   "shopee_link": "https://s.shopee.com.br/4fyFhzkuPi",
-   "shopee_visto_em": "2026-12-31T08:36:16-03:00",
-   "ml_visto_em": "2026-12-31T08:31:37-03:00",
-   "shopee_item_id": "44326279238"
-  },
-  {
-   "id": "ca63b55f49",
-   "categoria": "moda",
-   "titulo": "Calça Jeans Feminina Wide Leg Cintura Alta Cargo Pantalona",
-   "nivel": "equivalente",
-   "ml_preco": 119.9,
-   "ml_link": "https://meli.la/2Fn1SQa",
-   "shopee_preco": 57.0,
-   "shopee_link": "https://s.shopee.com.br/1D6sizDZN",
-   "shopee_visto_em": "2026-12-31T08:36:15-03:00",
-   "ml_visto_em": "2026-12-31T08:30:08-03:00",
-   "shopee_item_id": "23697365380"
-  },
-  {
    "id": "8dc68bc4eb",
    "categoria": "moda",
    "titulo": "Short Saia Jeans Feminino Cintura Alta Com Lycra Stillger",
@@ -1842,21 +1805,60 @@
    "ml_link": "https://meli.la/2de7GA8",
    "shopee_preco": 100.0,
    "shopee_link": "https://s.shopee.com.br/6VQaccGAQh",
-   "shopee_visto_em": "2026-12-31T08:36:25-03:00",
-   "ml_visto_em": "2026-12-31T08:33:02-03:00",
+   "shopee_visto_em": "2027-01-01T08:36:55-03:00",
+   "ml_visto_em": "2027-01-01T08:33:19-03:00",
    "shopee_item_id": "58210245516"
+  },
+  {
+   "id": "80170ada4a",
+   "categoria": "moda",
+   "titulo": "Conjunto Feminino Linho Calça Pantalona E Blusa Regata",
+   "nivel": "equivalente",
+   "ml_preco": 189.99,
+   "ml_link": "https://meli.la/2UFkWvZ",
+   "shopee_preco": 120.0,
+   "shopee_link": "https://s.shopee.com.br/4fyFhzkuPi",
+   "shopee_visto_em": "2027-01-01T08:36:55-03:00",
+   "ml_visto_em": "2027-01-01T08:31:47-03:00",
+   "shopee_item_id": "44326279238"
+  },
+  {
+   "id": "08de14c3ca",
+   "categoria": "moda",
+   "titulo": "Short Jeans Feminino Cintura Alta Cargo Com Lycra Hot Pants",
+   "nivel": "equivalente",
+   "ml_preco": 69.9,
+   "ml_link": "https://meli.la/2byKsuF",
+   "shopee_preco": 44.99,
+   "shopee_link": "https://s.shopee.com.br/3LSs7YGnMh",
+   "shopee_visto_em": "2027-01-01T08:36:57-03:00",
+   "ml_visto_em": "2027-01-01T08:32:12-03:00",
+   "shopee_item_id": "23998408891"
+  },
+  {
+   "id": "6ee5c76eb3",
+   "categoria": "moda",
+   "titulo": "Short Jeans Feminino Com Lycra Cintura Alta",
+   "nivel": "equivalente",
+   "ml_preco": 54.9,
+   "ml_link": "https://meli.la/1kUwLk4",
+   "shopee_preco": 84.99,
+   "shopee_link": "https://s.shopee.com.br/6L7AQJGnle",
+   "shopee_visto_em": "2027-01-01T08:37:07-03:00",
+   "ml_visto_em": "2027-01-01T08:34:54-03:00",
+   "shopee_item_id": "51707340435"
   },
   {
    "id": "6f4be2ef56",
    "categoria": "moda",
    "titulo": "Calça Jeans Flare Feminina Cintura Alta Elastano Blogueira",
    "nivel": "equivalente",
-   "ml_preco": 78.9,
+   "ml_preco": 69.99,
    "ml_link": "https://meli.la/2tccxUP",
    "shopee_preco": 48.0,
    "shopee_link": "https://s.shopee.com.br/60UK14tkom",
-   "shopee_visto_em": "2026-12-31T08:36:15-03:00",
-   "ml_visto_em": "2026-12-31T08:34:50-03:00",
+   "shopee_visto_em": "2027-01-01T08:37:41-03:00",
+   "ml_visto_em": "2027-01-01T08:35:13-03:00",
    "shopee_item_id": "22099043339"
   },
   {
@@ -1864,26 +1866,13 @@
    "categoria": "moda",
    "titulo": "Calça Alfaiataria Feminina Wide Leg Social Cintura Alta",
    "nivel": "equivalente",
-   "ml_preco": 49.9,
+   "ml_preco": 46.99,
    "ml_link": "https://meli.la/1kZQq5q",
    "shopee_preco": 34.9,
    "shopee_link": "https://s.shopee.com.br/4LLPJNQWSk",
-   "shopee_visto_em": "2026-12-31T08:36:15-03:00",
-   "ml_visto_em": "2026-12-31T08:31:39-03:00",
+   "shopee_visto_em": "2027-01-01T08:36:55-03:00",
+   "ml_visto_em": "2027-01-01T08:31:49-03:00",
    "shopee_item_id": "23198467171"
-  },
-  {
-   "id": "8225ce9759",
-   "categoria": "moda",
-   "titulo": "Calça Jeans Flare Feminina Cintura Alta Com Elastano",
-   "nivel": "equivalente",
-   "ml_preco": 69.99,
-   "ml_link": "https://meli.la/25RDqEg",
-   "shopee_preco": 49.9,
-   "shopee_link": "https://s.shopee.com.br/1W1DwLFKqu",
-   "shopee_visto_em": "2026-12-31T08:36:15-03:00",
-   "ml_visto_em": "2026-12-31T08:30:06-03:00",
-   "shopee_item_id": "42824594905"
   },
   {
    "id": "d94fdda036",
@@ -1894,9 +1883,22 @@
    "ml_link": "https://meli.la/18j9zE6",
    "shopee_preco": 38.9,
    "shopee_link": "https://s.shopee.com.br/qlX8vn7R8",
-   "shopee_visto_em": "2026-12-31T08:36:15-03:00",
-   "ml_visto_em": "2026-12-31T08:30:33-03:00",
+   "shopee_visto_em": "2027-01-01T08:36:55-03:00",
+   "ml_visto_em": "2027-01-01T08:30:38-03:00",
    "shopee_item_id": "58269122644"
+  },
+  {
+   "id": "8225ce9759",
+   "categoria": "moda",
+   "titulo": "Calça Jeans Flare Feminina Cintura Alta Com Elastano",
+   "nivel": "equivalente",
+   "ml_preco": 69.99,
+   "ml_link": "https://meli.la/25RDqEg",
+   "shopee_preco": 59.9,
+   "shopee_link": "https://s.shopee.com.br/1W1DwLFKqu",
+   "shopee_visto_em": "2027-01-01T08:36:55-03:00",
+   "ml_visto_em": "2027-01-01T08:30:07-03:00",
+   "shopee_item_id": "42824594905"
   },
   {
    "id": "f6857a5865",
@@ -1907,48 +1909,35 @@
    "ml_link": "https://meli.la/2m6i3eG",
    "shopee_preco": 54.99,
    "shopee_link": "https://s.shopee.com.br/1BONXYGiTV",
-   "shopee_visto_em": "2026-12-31T08:36:15-03:00",
-   "ml_visto_em": "2026-12-31T08:32:03-03:00",
+   "shopee_visto_em": "2027-01-01T08:36:55-03:00",
+   "ml_visto_em": "2027-01-01T08:32:14-03:00",
    "shopee_item_id": "58210307709"
-  },
-  {
-   "id": "08de14c3ca",
-   "categoria": "moda",
-   "titulo": "Short Jeans Feminino Cintura Alta Cargo Com Lycra Hot Pants",
-   "nivel": "equivalente",
-   "ml_preco": 49.99,
-   "ml_link": "https://meli.la/2byKsuF",
-   "shopee_preco": 44.99,
-   "shopee_link": "https://s.shopee.com.br/3LSs7YGnMh",
-   "shopee_visto_em": "2026-12-31T08:36:15-03:00",
-   "ml_visto_em": "2026-12-31T08:32:01-03:00",
-   "shopee_item_id": "23998408891"
   },
   {
    "id": "55a6b5bb11",
    "categoria": "moda",
    "titulo": "Bolsa Feminina Baguete De Ombro Com Detalhes Em Dourado",
    "nivel": "equivalente",
-   "ml_preco": 32.21,
+   "ml_preco": 69.9,
    "ml_link": "https://meli.la/1ax4btB",
-   "shopee_preco": 34.68,
+   "shopee_preco": 68.0,
    "shopee_link": "https://s.shopee.com.br/W8gkUFDNS",
-   "shopee_visto_em": "2026-12-31T08:36:15-03:00",
-   "ml_visto_em": "2026-12-31T08:30:04-03:00",
+   "shopee_visto_em": "2027-01-01T08:36:57-03:00",
+   "ml_visto_em": "2027-01-01T08:30:06-03:00",
    "shopee_item_id": "23694059682"
   },
   {
-   "id": "a07578ac2a",
+   "id": "ca63b55f49",
    "categoria": "moda",
-   "titulo": "Vestido longo de verão com lastex",
-   "nivel": "so_shopee",
-   "ml_preco": null,
-   "ml_link": null,
-   "shopee_preco": 49.99,
-   "shopee_link": "https://s.shopee.com.br/7fbYAY1Po8",
-   "shopee_visto_em": "2026-12-31T08:36:16-03:00",
-   "ml_visto_em": null,
-   "shopee_item_id": "58214472436"
+   "titulo": "Calça Jeans Feminina Wide Leg Cintura Alta Cargo Pantalona",
+   "nivel": "equivalente",
+   "ml_preco": 119.9,
+   "ml_link": "https://meli.la/2Fn1SQa",
+   "shopee_preco": 120.0,
+   "shopee_link": "https://s.shopee.com.br/1D6sizDZN",
+   "shopee_visto_em": "2027-01-01T08:36:55-03:00",
+   "ml_visto_em": "2027-01-01T08:30:09-03:00",
+   "shopee_item_id": "23697365380"
   },
   {
    "id": "1d5f1ec3dd",
@@ -1959,9 +1948,22 @@
    "ml_link": null,
    "shopee_preco": 69.0,
    "shopee_link": "https://s.shopee.com.br/1qdlDq1HwL",
-   "shopee_visto_em": "2026-12-31T08:36:16-03:00",
+   "shopee_visto_em": "2027-01-01T08:36:57-03:00",
    "ml_visto_em": null,
    "shopee_item_id": "23798891761"
+  },
+  {
+   "id": "b26ca1ab37",
+   "categoria": "casa",
+   "titulo": "Jogo Toalhas Banho Grossas Macias Algodão 4pç Absorventes",
+   "nivel": "equivalente",
+   "ml_preco": 139.9,
+   "ml_link": "https://meli.la/2tuQt6X",
+   "shopee_preco": 55.99,
+   "shopee_link": "https://s.shopee.com.br/9KkForN6QE",
+   "shopee_visto_em": "2027-01-01T08:36:57-03:00",
+   "ml_visto_em": "2027-01-01T08:30:55-03:00",
+   "shopee_item_id": "53852467339"
   },
   {
    "id": "d2cd0672b1",
@@ -1972,22 +1974,35 @@
    "ml_link": "https://meli.la/1rnCWhd",
    "shopee_preco": 99.9,
    "shopee_link": "https://s.shopee.com.br/9ph2aLV2MJ",
-   "shopee_visto_em": "2026-12-31T08:36:16-03:00",
-   "ml_visto_em": "2026-12-31T08:35:10-03:00",
+   "shopee_visto_em": "2027-01-01T08:40:39-03:00",
+   "ml_visto_em": "2027-01-01T08:35:32-03:00",
    "shopee_item_id": "22298783904"
   },
   {
-   "id": "b26ca1ab37",
+   "id": "8168313de9",
    "categoria": "casa",
-   "titulo": "Jogo Toalhas Banho Grossas Macias Algodão 4pç Absorventes",
+   "titulo": "Jogo De Panelas 8 Peças Teflon Antiaderente C Tampa De Vidro",
    "nivel": "equivalente",
-   "ml_preco": 74.79,
-   "ml_link": "https://meli.la/2tuQt6X",
-   "shopee_preco": 55.99,
-   "shopee_link": "https://s.shopee.com.br/9KkForN6QE",
-   "shopee_visto_em": "2026-12-31T08:36:16-03:00",
-   "ml_visto_em": "2026-12-31T08:30:48-03:00",
-   "shopee_item_id": "53852467339"
+   "ml_preco": 148.99,
+   "ml_link": "https://meli.la/144CQTW",
+   "shopee_preco": 128.79,
+   "shopee_link": "https://s.shopee.com.br/2qXIFXyXT0",
+   "shopee_visto_em": "2027-01-01T08:36:58-03:00",
+   "ml_visto_em": "2027-01-01T08:31:45-03:00",
+   "shopee_item_id": "23893963553"
+  },
+  {
+   "id": "64029f9f48",
+   "categoria": "casa",
+   "titulo": "Lixeira Smart Automática com Sensor Infravermelho Tampa Silenciosa",
+   "nivel": "equivalente",
+   "ml_preco": 59.39,
+   "ml_link": "https://meli.la/1LMRpU6",
+   "shopee_preco": 68.4,
+   "shopee_link": "https://s.shopee.com.br/AKdJBGT8LK",
+   "shopee_visto_em": "2027-01-01T08:40:39-03:00",
+   "ml_visto_em": "2027-01-01T08:33:06-03:00",
+   "shopee_item_id": "22695171659"
   },
   {
    "id": "cb317436c5",
@@ -1996,10 +2011,10 @@
    "nivel": "equivalente",
    "ml_preco": 114.48,
    "ml_link": "https://meli.la/18tmLva",
-   "shopee_preco": 139.9,
+   "shopee_preco": 129.9,
    "shopee_link": "https://s.shopee.com.br/7fbrHYqDbF",
-   "shopee_visto_em": "2026-12-31T08:36:16-03:00",
-   "ml_visto_em": "2026-12-31T08:31:11-03:00",
+   "shopee_visto_em": "2027-01-01T08:36:57-03:00",
+   "ml_visto_em": "2027-01-01T08:31:19-03:00",
    "shopee_item_id": "58218099135"
   },
   {
@@ -2011,22 +2026,9 @@
    "ml_link": "https://meli.la/13bPRNk",
    "shopee_preco": 68.4,
    "shopee_link": "https://s.shopee.com.br/AAJsyxTlgH",
-   "shopee_visto_em": "2026-12-31T08:36:16-03:00",
-   "ml_visto_em": "2026-12-31T08:30:12-03:00",
+   "shopee_visto_em": "2027-01-01T08:40:39-03:00",
+   "ml_visto_em": "2027-01-01T08:30:15-03:00",
    "shopee_item_id": "22695171666"
-  },
-  {
-   "id": "8168313de9",
-   "categoria": "casa",
-   "titulo": "Jogo De Panelas 8 Peças Teflon Antiaderente C Tampa De Vidro",
-   "nivel": "equivalente",
-   "ml_preco": 141.52,
-   "ml_link": "https://meli.la/144CQTW",
-   "shopee_preco": 128.79,
-   "shopee_link": "https://s.shopee.com.br/2qXIFXyXT0",
-   "shopee_visto_em": "2026-12-31T08:36:23-03:00",
-   "ml_visto_em": "2026-12-31T08:31:35-03:00",
-   "shopee_item_id": "23893963553"
   },
   {
    "id": "8ea40add8b",
@@ -2037,22 +2039,9 @@
    "ml_link": "https://meli.la/2JaaUVs",
    "shopee_preco": 65.9,
    "shopee_link": "https://s.shopee.com.br/7pvyCaeKJf",
-   "shopee_visto_em": "2026-12-31T08:36:18-03:00",
-   "ml_visto_em": "2026-12-31T08:30:29-03:00",
+   "shopee_visto_em": "2027-01-01T08:36:58-03:00",
+   "ml_visto_em": "2027-01-01T08:30:33-03:00",
    "shopee_item_id": "23298516478"
-  },
-  {
-   "id": "46d62a674f",
-   "categoria": "casa",
-   "titulo": "Mixer elétrico portátil recarregável",
-   "nivel": "so_shopee",
-   "ml_preco": null,
-   "ml_link": null,
-   "shopee_preco": 16.99,
-   "shopee_link": "https://s.shopee.com.br/5LDQTNRazB",
-   "shopee_visto_em": "2026-12-31T08:36:18-03:00",
-   "ml_visto_em": null,
-   "shopee_item_id": "23794353497"
   },
   {
    "id": "2002a1a5d6",
@@ -2064,7 +2053,7 @@
    "shopee_preco": null,
    "shopee_link": null,
    "shopee_visto_em": null,
-   "ml_visto_em": "2026-12-31T08:30:35-03:00",
+   "ml_visto_em": "2027-01-01T08:30:40-03:00",
    "shopee_item_id": null
   },
   {
@@ -2076,8 +2065,8 @@
    "ml_link": "https://meli.la/1hJr9LB",
    "shopee_preco": 64.9,
    "shopee_link": "https://s.shopee.com.br/1CQ9SxTVO",
-   "shopee_visto_em": "2026-12-31T08:36:18-03:00",
-   "ml_visto_em": "2026-12-31T08:32:11-03:00",
+   "shopee_visto_em": "2027-01-01T08:36:58-03:00",
+   "ml_visto_em": "2027-01-01T08:32:23-03:00",
    "shopee_item_id": "23199661784"
   },
   {
@@ -2090,7 +2079,7 @@
    "shopee_preco": null,
    "shopee_link": null,
    "shopee_visto_em": null,
-   "ml_visto_em": "2026-12-31T08:31:53-03:00",
+   "ml_visto_em": "2027-01-01T08:32:03-03:00",
    "shopee_item_id": null
   },
   {
@@ -2103,7 +2092,7 @@
    "shopee_preco": null,
    "shopee_link": null,
    "shopee_visto_em": null,
-   "ml_visto_em": "2026-12-31T08:32:05-03:00",
+   "ml_visto_em": "2027-01-01T08:32:16-03:00",
    "shopee_item_id": null
   },
   {
@@ -2116,7 +2105,7 @@
    "shopee_preco": null,
    "shopee_link": null,
    "shopee_visto_em": null,
-   "ml_visto_em": "2026-12-31T08:30:37-03:00",
+   "ml_visto_em": "2027-01-01T08:30:42-03:00",
    "shopee_item_id": null
   },
   {
@@ -2129,7 +2118,7 @@
    "shopee_preco": null,
    "shopee_link": null,
    "shopee_visto_em": null,
-   "ml_visto_em": "2026-12-31T08:33:36-03:00",
+   "ml_visto_em": "2027-01-01T08:33:55-03:00",
    "shopee_item_id": null
   },
   {
@@ -2142,7 +2131,7 @@
    "shopee_preco": null,
    "shopee_link": null,
    "shopee_visto_em": null,
-   "ml_visto_em": "2026-12-31T08:32:37-03:00",
+   "ml_visto_em": "2027-01-01T08:32:51-03:00",
    "shopee_item_id": null
   },
   {
@@ -2154,9 +2143,22 @@
    "ml_link": "https://meli.la/1KNvZvr",
    "shopee_preco": 53.47,
    "shopee_link": "https://s.shopee.com.br/4fyFi126U6",
-   "shopee_visto_em": "2026-12-31T08:36:18-03:00",
-   "ml_visto_em": "2026-12-31T08:31:26-03:00",
+   "shopee_visto_em": "2027-01-01T08:36:58-03:00",
+   "ml_visto_em": "2027-01-01T08:31:36-03:00",
    "shopee_item_id": "58212803473"
+  },
+  {
+   "id": "9f880d90a7",
+   "categoria": "beleza",
+   "titulo": "NIVEA Creme Hidratante Lata 145g",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 25.19,
+   "shopee_link": "https://s.shopee.com.br/4qHfwMPmMI",
+   "shopee_visto_em": "2027-01-01T08:39:07-03:00",
+   "ml_visto_em": null,
+   "shopee_item_id": "13432704835"
   },
   {
    "id": "89ee9a3ec9",
@@ -2167,47 +2169,34 @@
    "ml_link": null,
    "shopee_preco": 43.9,
    "shopee_link": "https://s.shopee.com.br/qlXAzfLFZ",
-   "shopee_visto_em": "2026-12-31T08:36:18-03:00",
+   "shopee_visto_em": "2027-01-01T08:36:58-03:00",
    "ml_visto_em": null,
    "shopee_item_id": "22494522597"
   },
   {
-   "id": "9f880d90a7",
+   "id": "9bb2067153",
    "categoria": "beleza",
-   "titulo": "NIVEA Creme Hidratante Lata 145g",
+   "titulo": "Kit Dupla Renovadores Faciais Kokeshi Pele Porcelana Olhos Gueixa",
    "nivel": "so_shopee",
    "ml_preco": null,
    "ml_link": null,
-   "shopee_preco": 52.89,
-   "shopee_link": "https://s.shopee.com.br/4qHfwMPmMI",
-   "shopee_visto_em": "2026-12-31T08:36:18-03:00",
+   "shopee_preco": 45.52,
+   "shopee_link": "https://s.shopee.com.br/8fV4YRx0ar",
+   "shopee_visto_em": "2027-01-01T08:39:07-03:00",
    "ml_visto_em": null,
-   "shopee_item_id": "13432704835"
-  },
-  {
-   "id": "fa92b8b7a7",
-   "categoria": "beleza",
-   "titulo": "Kit Hidrabene clareador facial",
-   "nivel": "so_shopee",
-   "ml_preco": null,
-   "ml_link": null,
-   "shopee_preco": 79.9,
-   "shopee_link": "https://s.shopee.com.br/3B8vu64wLY",
-   "shopee_visto_em": "2026-12-31T08:36:18-03:00",
-   "ml_visto_em": null,
-   "shopee_item_id": "58264684239"
+   "shopee_item_id": "23994387054"
   },
   {
    "id": "7fc8ca9777",
    "categoria": "beleza",
    "titulo": "Escova Secadora Britânia 4 em 1 Cerâmica 1300W BES26SR Bivolt",
    "nivel": "so_ml",
-   "ml_preco": 122.92,
+   "ml_preco": 130.96,
    "ml_link": "https://meli.la/1ghU2a6",
    "shopee_preco": null,
    "shopee_link": null,
    "shopee_visto_em": null,
-   "ml_visto_em": "2026-12-31T08:30:14-03:00",
+   "ml_visto_em": "2027-01-01T08:30:17-03:00",
    "shopee_item_id": null
   },
   {
@@ -2220,7 +2209,7 @@
    "shopee_preco": null,
    "shopee_link": null,
    "shopee_visto_em": null,
-   "ml_visto_em": "2026-12-31T08:31:33-03:00",
+   "ml_visto_em": "2027-01-01T08:31:43-03:00",
    "shopee_item_id": null
   },
   {
@@ -2230,11 +2219,24 @@
    "nivel": "so_shopee",
    "ml_preco": null,
    "ml_link": null,
-   "shopee_preco": 1519.0,
+   "shopee_preco": 1594.0,
    "shopee_link": "https://s.shopee.com.br/50boH8gbMi",
-   "shopee_visto_em": "2026-12-31T08:36:20-03:00",
+   "shopee_visto_em": "2027-01-01T08:37:01-03:00",
    "ml_visto_em": null,
    "shopee_item_id": "23499427738"
+  },
+  {
+   "id": "fb05d21823",
+   "categoria": "eletronicos",
+   "titulo": "Smartphone Motorola Moto G Max 5G 8GB RAM 256GB Grafite",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 1833.1,
+   "shopee_link": "https://s.shopee.com.br/5frV4OQOsb",
+   "shopee_visto_em": "2027-01-01T08:37:01-03:00",
+   "ml_visto_em": null,
+   "shopee_item_id": "44234312572"
   },
   {
    "id": "80370a6ea8",
@@ -2245,9 +2247,22 @@
    "ml_link": null,
    "shopee_preco": 1996.4,
    "shopee_link": "https://s.shopee.com.br/60ULT0P8Cl",
-   "shopee_visto_em": "2026-12-31T08:36:20-03:00",
+   "shopee_visto_em": "2027-01-01T08:37:01-03:00",
    "ml_visto_em": null,
    "shopee_item_id": "58256288690"
+  },
+  {
+   "id": "d336423888",
+   "categoria": "eletronicos",
+   "titulo": "Smart TV Philips 50 Polegadas 4K 50PUG7300/78 UHD Titan OS Pixel Precise",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 2139.9,
+   "shopee_link": "https://s.shopee.com.br/2BHctwifMY",
+   "shopee_visto_em": "2027-01-01T08:37:01-03:00",
+   "ml_visto_em": null,
+   "shopee_item_id": "58266566152"
   },
   {
    "id": "f7cdedbf41",
@@ -2258,35 +2273,9 @@
    "ml_link": null,
    "shopee_preco": 2172.83,
    "shopee_link": "https://s.shopee.com.br/gSp7AWhSX",
-   "shopee_visto_em": "2026-12-30T10:28:54-03:00",
+   "shopee_visto_em": "2027-01-01T08:37:01-03:00",
    "ml_visto_em": null,
    "shopee_item_id": "52468625726"
-  },
-  {
-   "id": "fb05d21823",
-   "categoria": "eletronicos",
-   "titulo": "Smartphone Motorola Moto G Max 5G 8GB RAM 256GB Grafite",
-   "nivel": "so_shopee",
-   "ml_preco": null,
-   "ml_link": null,
-   "shopee_preco": 2254.93,
-   "shopee_link": "https://s.shopee.com.br/5frV4OQOsb",
-   "shopee_visto_em": "2026-12-31T08:36:20-03:00",
-   "ml_visto_em": null,
-   "shopee_item_id": "44234312572"
-  },
-  {
-   "id": "d336423888",
-   "categoria": "eletronicos",
-   "titulo": "Smart TV Philips 50 Polegadas 4K 50PUG7300/78 UHD Titan OS Pixel Precise",
-   "nivel": "so_shopee",
-   "ml_preco": null,
-   "ml_link": null,
-   "shopee_preco": 2299.9,
-   "shopee_link": "https://s.shopee.com.br/2BHctwifMY",
-   "shopee_visto_em": "2026-12-31T08:36:20-03:00",
-   "ml_visto_em": null,
-   "shopee_item_id": "58266566152"
   },
   {
    "id": "b2204c85fc",
@@ -2297,7 +2286,7 @@
    "ml_link": null,
    "shopee_preco": 2452.9,
    "shopee_link": "https://s.shopee.com.br/AUwkpGCwSR",
-   "shopee_visto_em": "2026-12-31T08:36:20-03:00",
+   "shopee_visto_em": "2027-01-01T08:37:01-03:00",
    "ml_visto_em": null,
    "shopee_item_id": "58212353241"
   },
@@ -2310,22 +2299,9 @@
    "ml_link": null,
    "shopee_preco": 2799.9,
    "shopee_link": "https://s.shopee.com.br/907x2VIeV0",
-   "shopee_visto_em": "2026-12-31T08:36:20-03:00",
+   "shopee_visto_em": "2027-01-01T08:37:01-03:00",
    "ml_visto_em": null,
    "shopee_item_id": "58216580529"
-  },
-  {
-   "id": "3ff2403b1f",
-   "categoria": "eletronicos",
-   "titulo": "Robô Aspirador 220V Wi-Fi Inteligente 20000Pa Autolimpante com Água Kuanttum",
-   "nivel": "so_shopee",
-   "ml_preco": null,
-   "ml_link": null,
-   "shopee_preco": 3099.0,
-   "shopee_link": "https://s.shopee.com.br/6VQc3tatJt",
-   "shopee_visto_em": "2026-12-31T08:36:20-03:00",
-   "ml_visto_em": null,
-   "shopee_item_id": "58208847719"
   },
   {
    "id": "b0f541e8b0",
@@ -2336,7 +2312,7 @@
    "ml_link": null,
    "shopee_preco": 3177.89,
    "shopee_link": "https://s.shopee.com.br/1W1w6hTWlk",
-   "shopee_visto_em": "2026-12-31T08:36:20-03:00",
+   "shopee_visto_em": "2027-01-01T08:37:03-03:00",
    "ml_visto_em": null,
    "shopee_item_id": "22295086445"
   },
@@ -2349,9 +2325,22 @@
    "ml_link": null,
    "shopee_preco": 3228.0,
    "shopee_link": "https://s.shopee.com.br/AUwjfZCvDB",
-   "shopee_visto_em": "2026-12-31T08:36:21-03:00",
+   "shopee_visto_em": "2027-01-01T08:37:03-03:00",
    "ml_visto_em": null,
    "shopee_item_id": "23599527856"
+  },
+  {
+   "id": "3ff2403b1f",
+   "categoria": "eletronicos",
+   "titulo": "Robô Aspirador 220V Wi-Fi Inteligente 20000Pa Autolimpante com Água Kuanttum",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 3253.0,
+   "shopee_link": "https://s.shopee.com.br/6VQc3tatJt",
+   "shopee_visto_em": "2027-01-01T08:37:01-03:00",
+   "ml_visto_em": null,
+   "shopee_item_id": "58208847719"
   },
   {
    "id": "82869b9cbe",
@@ -2362,7 +2351,7 @@
    "ml_link": null,
    "shopee_preco": 3730.0,
    "shopee_link": "https://s.shopee.com.br/AAJuQf9Gkg",
-   "shopee_visto_em": "2026-12-31T08:36:21-03:00",
+   "shopee_visto_em": "2027-01-01T08:37:03-03:00",
    "ml_visto_em": null,
    "shopee_item_id": "58218949978"
   },
@@ -2375,7 +2364,7 @@
    "ml_link": null,
    "shopee_preco": 3998.91,
    "shopee_link": "https://s.shopee.com.br/AKdJTGDYY8",
-   "shopee_visto_em": "2026-12-31T08:36:21-03:00",
+   "shopee_visto_em": "2027-01-01T08:37:03-03:00",
    "ml_visto_em": null,
    "shopee_item_id": "58266067736"
   },
@@ -2388,22 +2377,9 @@
    "ml_link": null,
    "shopee_preco": 4798.0,
    "shopee_link": "https://s.shopee.com.br/20yChcRckv",
-   "shopee_visto_em": "2026-12-31T08:36:21-03:00",
+   "shopee_visto_em": "2027-01-01T08:37:03-03:00",
    "ml_visto_em": null,
    "shopee_item_id": "58253762679"
-  },
-  {
-   "id": "0fee76634e",
-   "categoria": "eletronicos",
-   "titulo": "Smartphone Motorola Signature 5G - 256GB 12GB RAM + 12GB RAM Boost, 3 cameras",
-   "nivel": "so_shopee",
-   "ml_preco": null,
-   "ml_link": null,
-   "shopee_preco": 4999.0,
-   "shopee_link": "https://s.shopee.com.br/1W1w6jgGLC",
-   "shopee_visto_em": "2026-12-31T08:36:21-03:00",
-   "ml_visto_em": null,
-   "shopee_item_id": "58269183489"
   },
   {
    "id": "78c43f0370",
@@ -2414,9 +2390,22 @@
    "ml_link": null,
    "shopee_preco": 4999.0,
    "shopee_link": "https://s.shopee.com.br/7fcZS2WRwy",
-   "shopee_visto_em": "2026-12-31T08:36:21-03:00",
+   "shopee_visto_em": "2027-01-01T08:37:03-03:00",
    "ml_visto_em": null,
    "shopee_item_id": "23494734902"
+  },
+  {
+   "id": "0fee76634e",
+   "categoria": "eletronicos",
+   "titulo": "Smartphone Motorola Signature 5G - 256GB 12GB RAM + 12GB RAM Boost, 3 cameras",
+   "nivel": "so_shopee",
+   "ml_preco": null,
+   "ml_link": null,
+   "shopee_preco": 5999.0,
+   "shopee_link": "https://s.shopee.com.br/1W1w6jgGLC",
+   "shopee_visto_em": "2027-01-01T08:37:03-03:00",
+   "ml_visto_em": null,
+   "shopee_item_id": "58269183489"
   },
   {
    "id": "be63fbae37",
@@ -2427,7 +2416,7 @@
    "ml_link": null,
    "shopee_preco": 6599.0,
    "shopee_link": "https://s.shopee.com.br/4B2hHbjm3X",
-   "shopee_visto_em": "2026-12-31T08:36:21-03:00",
+   "shopee_visto_em": "2027-01-01T08:37:03-03:00",
    "ml_visto_em": null,
    "shopee_item_id": "58269762604"
   }
